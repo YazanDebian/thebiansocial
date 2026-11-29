@@ -42,9 +42,21 @@
 
   async function load(col) {
     const { data, error } = await client.from('studio_docs').select('id,data').eq('collection', col);
-    if (error) throw error;
+    if (error) { showErr(error); throw error; }
+    if (col === 'content' && data.length === 0) showErr({ message: 'empty' });
     cache[col] = data.map(r => ({ id: r.id, data: () => r.data || {} }));
     (listeners[col] || []).forEach(fn => fn({ docs: cache[col] }));
+  }
+
+  function showErr(e) {
+    const m = document.getElementById('main'); if (!m) return;
+    const msg = String(e && (e.message || e.code) || '');
+    let t = 'Could not load the studio: ' + msg;
+    if (msg === 'empty') t = 'You are signed in, but there is no data yet. Run studio.sql in this Supabase project (SQL Editor), then refresh.';
+    else if (/does not exist|42P01|schema cache/i.test(msg)) t = 'The studio table is missing. Run studio.sql in this Supabase project (SQL Editor), then refresh.';
+    else if (/api key|apikey|JWT|401/i.test(msg)) t = 'Supabase rejected the key. Check the key in config.js.';
+    const d = document.createElement('div'); d.className = 'box empty'; d.textContent = t;
+    m.innerHTML = ''; m.appendChild(d);
   }
 
   async function init() {
