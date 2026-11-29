@@ -40,12 +40,31 @@
     });
   }
 
+  // Content (posts, captions, videos, plan) comes from data/studio.json in the repo.
+  // Supabase only keeps what you do on the site: approvals, ticks, decisions and notes.
+  const STATE = ['status', 'done', 'decision', 'updated', 'notes'];
+  let base = null;
+  async function getBase() {
+    if (!base) base = fetch('data/studio.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.json());
+    return base;
+  }
+  function mergeNotes(a, b) {
+    const seen = new Set(), out = [];
+    [...(a || []), ...(b || [])].forEach(n => { const k = n.at + '|' + n.text; if (!seen.has(k)) { seen.add(k); out.push(n); } });
+    return out.sort((x, y) => String(x.at).localeCompare(String(y.at)));
+  }
   async function load(col) {
-    const { data, error } = await client.from('studio_docs').select('id,data').eq('collection', col);
-    if (error) { showErr(error); throw error; }
-    cache[col] = data.map(r => ({ id: r.id, data: () => r.data || {} }));
+    const [b, res] = await Promise.all([getBase(), client.from('studio_docs').select('id,data').eq('collection', col)]);
+    if (res.error) { showErr(res.error); throw res.error; }
+    const state = {}; res.data.forEach(r => { state[r.id] = r.data || {}; });
+    const docs = (b[col] || []).map(d => {
+      const st = state[d.id] || {}, out = Object.assign({}, d);
+      STATE.forEach(k => { if (k === 'notes') { if (st.notes) out.notes = mergeNotes(d.notes, st.notes); } else if (k in st) out[k] = st[k]; });
+      return out;
+    });
+    cache[col] = docs.map(d => { const { id, ...rest } = d; return { id, data: () => rest }; });
     (listeners[col] || []).forEach(fn => fn({ docs: cache[col] }));
-    if (col === 'content' && data.length === 0) setTimeout(() => showErr({ message: 'empty' }), 50);
+    const n = document.getElementById('studio-notice'); if (n) n.remove();
   }
 
   function showErr(e) {
@@ -74,7 +93,7 @@
     client.channel('studio').on('postgres_changes', { event: '*', schema: 'public', table: 'studio_docs' },
       p => { const col = (p.new && p.new.collection) || (p.old && p.old.collection); if (col && listeners[col]) load(col).catch(() => {}); }).subscribe();
     setInterval(() => Object.keys(listeners).forEach(c => load(c).catch(() => {})), 60000);
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) Object.keys(listeners).forEach(c => load(c).catch(() => {})); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) base = null; if (!document.hidden) Object.keys(listeners).forEach(c => load(c).catch(() => {})); });
     return db;
   }
 
@@ -92,10 +111,11 @@
       const [col, id] = path.split('/');
       return {
         async update(patch) {
-          const { data: row, error: e1 } = await client.from('studio_docs').select('data').eq('collection', col).eq('id', id).single();
+          const { data: rows, error: e1 } = await client.from('studio_docs').select('data').eq('collection', col).eq('id', id);
           if (e1) throw e1;
-          const merged = Object.assign({}, row.data, patch);
-          const { error } = await client.from('studio_docs').update({ data: merged, updated_at: new Date().toISOString() }).eq('collection', col).eq('id', id);
+          const cur = (rows[0] && rows[0].data) || {}, next = {};
+          STATE.forEach(k => { if (k in cur) next[k] = cur[k]; if (k in patch) next[k] = patch[k]; });
+          const { error } = await client.from('studio_docs').upsert({ collection: col, id, data: next, updated_at: new Date().toISOString() });
           if (error) throw error;
           load(col).catch(() => {});
         }

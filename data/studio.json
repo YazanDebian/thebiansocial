@@ -1,0 +1,942 @@
+{
+ "content": [
+  {
+   "id": "ask-01-sevenin1",
+   "title": "Ask Thebian 01: VP 7-in-1",
+   "objective": "Education: open the Ask Thebian series and invite car questions in the comments.",
+   "caption": "Ask Thebian 01: what does VP 7-in-1 actually do?\n\nOne bottle in your tank covers seven jobs: better fuel economy, ethanol protection, stabilized stored fuel, lower emissions, cleaner injectors, less engine wear and lower octane demand. Treat your tank right.\n\nGot a question about your car? Comment it below. The best ones become the next episodes.\n\nSend this to the friend who never treats his fuel.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "created": "2026-11-26 20:36",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "14.6s",
+   "platforms": "Instagram + TikTok",
+   "qc": [
+    {
+     "text": "1080x1920, 60fps, 14.6s; sound design at -14.3 LUFS, peak -2.0 dB"
+    },
+    {
+     "text": "Seven benefits in the caption match the ones shown in the video"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-26 20:14",
+     "text": "Final rendered (v5 series template)"
+    },
+    {
+     "at": "2026-11-29 14:46",
+     "text": "Marked as posted (owner said it is already uploaded)"
+    }
+   ],
+   "status": "posted",
+   "video": "media/ask-01-7in1.mp4",
+   "download": "media/ask-01-7in1.mp4",
+   "cover": "media/ask-01-7in1.jpg",
+   "file": "thebian-ask-01-7in1-1080p60.mp4"
+  },
+  {
+   "id": "ask-03-fuelsystemcleaner",
+   "title": "Ask Thebian 02: VP Fuel System Cleaner",
+   "objective": "Education: a simple maintenance routine (every 8,000 km) for drivers noticing higher fuel use.",
+   "caption": "Ask Thebian 02: burning more fuel than before?\n\nVP Fuel System Cleaner cleans your injectors for better fuel economy, with high-mileage care built in. Use it every 8,000 km. One 473 mL bottle treats 76 L.\n\nWhen did you last clean your fuel system? Comment below.\n\nSend this to the friend who always complains about fuel prices.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "created": "2026-11-26 20:35",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "14.6s",
+   "platforms": "Instagram + TikTok",
+   "qc": [
+    {
+     "text": "1080x1920, 60fps, 14.6s; -15.3 LUFS, no audio gaps"
+    },
+    {
+     "text": "Claims match the video: injectors, fuel economy, high-mileage care, 8,000 km, 473 mL / 76 L"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 11:39",
+     "text": "Approved for publishing"
+    },
+    {
+     "at": "2026-11-29 18:50",
+     "text": "Renumbered to episode 02 to match the posting order"
+    }
+   ],
+   "status": "approved",
+   "video": "media/ask-02-fuel-system-cleaner.mp4",
+   "download": "media/ask-02-fuel-system-cleaner.mp4",
+   "cover": "media/ask-02-fuel-system-cleaner.jpg",
+   "file": "thebian-ask-02-fuel-system-cleaner-1080p60.mp4"
+  },
+  {
+   "id": "ask-04-octanium",
+   "title": "Ask Thebian 03: VP Octanium",
+   "objective": "Product awareness for tuned and high-performance cars; follows up the E30 blend reel, your best for interactions.",
+   "caption": "Ask Thebian 03: need more octane?\n\nVP Octanium raises octane by up to 8 numbers, with no ethanol blending. It cleans injectors and removes varnish. One 946 mL bottle treats 38 L.\n\nRunning a tune? Tell us your car and we will tell you what it needs.\n\nSend this to the friend with the loudest tune in town.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "created": "2026-11-26 20:34",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "14.6s",
+   "platforms": "Instagram + TikTok",
+   "qc": [
+    {
+     "text": "1080x1920, 60fps, 14.6s; -14.6 LUFS, no audio gaps"
+    },
+    {
+     "text": "Check the label's road-use wording before posting and add it to the caption if it says off-road use only",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 11:39",
+     "text": "Approved for publishing"
+    },
+    {
+     "at": "2026-11-29 18:50",
+     "text": "Renumbered to episode 03 to match the posting order"
+    }
+   ],
+   "status": "approved",
+   "video": "media/ask-03-octanium.mp4",
+   "download": "media/ask-03-octanium.mp4",
+   "cover": "media/ask-03-octanium.jpg",
+   "file": "thebian-ask-03-octanium-1080p60.mp4"
+  },
+  {
+   "id": "ask-05-10w40",
+   "title": "Ask Thebian 04: VP Street Legal 10W-40",
+   "objective": "Trust: why VP's 10W-40 is better, using verified specs only and naming no competitor.",
+   "caption": "Ask Thebian 04: not all 10W-40 is equal.\n\nVP Street Legal 10W-40 is a synthetic blend rated API SQ. It resists sludge and varnish and protects against wear, built for Lebanese traffic. Made in the USA.\n\nWhich oil is in your car right now? Tell us below.\n\nSend this to the friend who just buys whatever oil is on the shelf.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "created": "2026-11-26 20:33",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "14.6s",
+   "platforms": "Instagram + TikTok",
+   "qc": [
+    {
+     "text": "1080x1920, 60fps, 14.6s; -15.2 LUFS, no audio gaps"
+    },
+    {
+     "text": "Specs match the bottle: synthetic blend, API SQ, made in USA; no rival named"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 11:39",
+     "text": "Approved for publishing"
+    },
+    {
+     "at": "2026-11-29 18:50",
+     "text": "Renumbered to episode 04 to match the posting order"
+    }
+   ],
+   "status": "approved",
+   "video": "media/ask-04-street-legal-10w40.mp4",
+   "download": "media/ask-04-street-legal-10w40.mp4",
+   "cover": "media/ask-04-street-legal-10w40.jpg",
+   "file": "thebian-ask-04-street-legal-10w40-1080p60.mp4"
+  },
+  {
+   "id": "ask-02-powerboost",
+   "title": "Ask Thebian 05: VP Power Boost",
+   "objective": "Product awareness: Power Boost's octane gain for drivers who feel their car has lost power.",
+   "caption": "Ask Thebian 05: lost your edge?\n\nVP Power Boost adds up to 4 octane points. It boosts horsepower, cleans deposits and reduces knock. One 473 mL bottle treats 68 L.\n\nWhat car would you try it in? Tell us below.\n\nSend this to the friend whose car feels slower than it used to.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "created": "2026-11-26 20:32",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "14.6s",
+   "platforms": "Instagram + TikTok",
+   "qc": [
+    {
+     "text": "1080x1920, 60fps, 14.6s; -14.3 LUFS"
+    },
+    {
+     "text": "Same product as the C43 and M5 reels: posted 12 days after the M5",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 14:46",
+     "text": "Scheduled a week after the M5 and two weeks after the C43"
+    },
+    {
+     "at": "2026-11-29 18:50",
+     "text": "Renumbered to episode 05 to match the posting order"
+    }
+   ],
+   "status": "approved",
+   "video": "media/ask-05-powerboost.mp4",
+   "download": "media/ask-05-powerboost.mp4",
+   "cover": "media/ask-05-powerboost.jpg",
+   "file": "thebian-ask-05-powerboost-1080p60.mp4"
+  },
+  {
+   "id": "ask-06-5w40",
+   "title": "Ask Thebian 06: VP Street Legal 5W-40",
+   "objective": "Trust: why VP's 5W-40 suits European engines, using verified specs only and naming no competitor.",
+   "caption": "Ask Thebian 06: not all 5W-40 is equal.\n\nVP Street Legal 5W-40 is a full synthetic built to European OEM standards, rated ACEA A3/B4 and API SN. It resists sludge in stop-and-go driving. Made in the USA, from a brand with 50 years of racing behind it.\n\nDriving a European car? Comment the model and we will confirm it fits.\n\nSend this to the friend with a German car.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "created": "2026-11-26 20:31",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "14.6s",
+   "platforms": "Instagram + TikTok",
+   "qc": [
+    {
+     "text": "1080x1920, 60fps, 14.6s; -14.6 LUFS, no audio gaps"
+    },
+    {
+     "text": "Specs match the bottle: full synthetic, ACEA A3/B4, API SN, made in USA; no rival named"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 11:39",
+     "text": "Approved for publishing"
+    }
+   ],
+   "status": "approved",
+   "video": "media/ask-06-street-legal-5w40.mp4",
+   "download": "media/ask-06-street-legal-5w40.mp4",
+   "cover": "media/ask-06-street-legal-5w40.jpg",
+   "file": "thebian-ask-06-street-legal-5w40-1080p60.mp4"
+  },
+  {
+   "id": "c43-powerboost",
+   "title": "C43 AMG runs on Power Boost",
+   "status": "approved",
+   "created": "2026-11-29 12:50",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "12.8s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Reach new drivers (product awareness) and test the moving-detail opener against the G37S skip rate of 44.6%.",
+   "caption": "This C43 runs on VP Power Boost.\n\nUp to 4 more octane points from one bottle in the tank. Built for drivers who feel every bit of response.\n\nSend this to the C43 owner you know.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "60fps, every frame present; soundtrack continuous, -14 LUFS"
+    },
+    {
+     "text": "Drop lands on the cut into the rolling shot; every cut on a beat"
+    },
+    {
+     "text": "Music comes from another creator's reel: Instagram may mute it; if so, pick the song in-app",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 12:50",
+     "text": "Final delivered after 7 preview rounds"
+    }
+   ],
+   "video": "media/c43-powerboost.mp4",
+   "download": "media/c43-powerboost.mp4",
+   "cover": "media/c43-powerboost.jpg",
+   "file": "thebian-c43-powerboost-1080p60.mp4"
+  },
+  {
+   "id": "clients-montage",
+   "title": "Every car here runs on VP (clients montage)",
+   "status": "approved",
+   "created": "2026-11-26 16:00",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "16.9s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Reach and leads: real client cars, then 'Yours next?' as a direct invitation to order.",
+   "caption": "Every car here runs on VP.\n\nC63, G37S, M240i, 335i, C43, 330i and more. Real cars, real owners, all on VP Racing.\n\nYours next? DM us your car model and we will tell you exactly what it needs.\n\nSend this to the friend whose car belongs in the next one.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "1080x1920 60fps, 16.9s; -14.1 LUFS; no audio dropouts; no frozen frames"
+    },
+    {
+     "text": "Your own soundtrack kept untouched"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 14:48",
+     "text": "Added to the schedule as the first post"
+    }
+   ],
+   "video": "media/clients-montage.mp4",
+   "download": "media/clients-montage.mp4",
+   "cover": "media/clients-montage.jpg",
+   "file": "thebian-clients-montage-1080p60.mp4"
+  },
+  {
+   "id": "m5-powerboost",
+   "title": "M5 runs on Power Boost",
+   "status": "approved",
+   "created": "2026-11-27 10:00",
+   "format": "Reel 9:16, 1080p 60fps",
+   "length": "16.8s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Product awareness with a premium client car; second test of the detail-first opener.",
+   "caption": "This M5 runs on VP Power Boost.\n\nUp to 4 more octane points from one bottle in the tank, for cleaner combustion and the response a V10 deserves.\n\nSend this to the friend whose car needs it. Would you run it in yours?\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "60fps final checked for frozen frames"
+    },
+    {
+     "text": "First dissolve lands on 'you and your body'; dissolves centred on beats"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-29 11:39",
+     "text": "Approved for publishing"
+    }
+   ],
+   "video": "media/m5-powerboost.mp4",
+   "download": "media/m5-powerboost.mp4",
+   "cover": "media/m5-powerboost.jpg",
+   "file": "thebian-m5-powerboost-1080p60.mp4"
+  }
+ ],
+ "metrics": [
+  {
+   "id": "e30-octanium",
+   "avg_watch": 6,
+   "comments": 8,
+   "follows": 3,
+   "length": 22,
+   "likes": 72,
+   "nonfollowers": 64.4,
+   "posted": "2026-11-23",
+   "saves": 3,
+   "share_rate": 0.4,
+   "shares": 10,
+   "short": "E30 blend",
+   "skip": 64.2,
+   "title": "E30 blend using VP Racing Octanium",
+   "viewers": 2550,
+   "views": 3405
+  },
+  {
+   "id": "g37s-oil",
+   "avg_watch": 6,
+   "comments": 5,
+   "follows": 2,
+   "length": 15,
+   "likes": 43,
+   "nonfollowers": 72,
+   "posted": "2026-11-25",
+   "saves": 2,
+   "share_rate": 0.3,
+   "shares": 9,
+   "short": "G37S oil change",
+   "skip": 44.6,
+   "title": "G37S oil change (VP Racing Street Legal)",
+   "viewers": 2872,
+   "views": 3704
+  }
+ ],
+ "tests": [
+  {
+   "id": "length",
+   "hypothesis": "With average watch time at 6s, shorter reels keep a larger share of viewers to the payoff.",
+   "method": "Compare completion and watch time of the 12.8s C43 cut with the 15-22s reels.",
+   "metric": "Average watch time as % of length",
+   "status": "Running",
+   "title": "Shorter reels (10-14s)"
+  },
+  {
+   "id": "opener-motion",
+   "hypothesis": "Opening on motion with one short line keeps more viewers than a static frame with several lines of text.",
+   "method": "Compare skip rate of the M5 and C43 reels with G37S (44.6%) and E30 (64.2%).",
+   "metric": "Skip rate, average watch time",
+   "status": "Running: waiting for M5 and C43 results",
+   "title": "Moving detail opener vs title over still car"
+  },
+  {
+   "id": "send-line",
+   "hypothesis": "A direct 'Send this to...' line raises shares, Instagram's strongest signal for new reach.",
+   "method": "Every caption carries a send line; compare share rate with the 0.3-0.4% baseline.",
+   "metric": "Share rate (shares / views)",
+   "status": "Running",
+   "title": "A reason to send in every caption"
+  }
+ ],
+ "plan": [
+  {
+   "id": "d01",
+   "type": "schedule",
+   "order": 1,
+   "date": "Mon 30 Nov",
+   "detail": "Client cars · Reel",
+   "kind": "client",
+   "title": "Every car here runs on VP",
+   "done": false,
+   "contentId": "clients-montage"
+  },
+  {
+   "id": "d02",
+   "type": "schedule",
+   "order": 2,
+   "date": "Wed 2 Dec",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 02: Fuel System Cleaner",
+   "done": false,
+   "contentId": "ask-03-fuelsystemcleaner"
+  },
+  {
+   "id": "d03",
+   "type": "schedule",
+   "order": 3,
+   "date": "Fri 4 Dec",
+   "detail": "Client car · Reel · Power Boost",
+   "kind": "client",
+   "title": "C43 AMG",
+   "done": false,
+   "contentId": "c43-powerboost"
+  },
+  {
+   "id": "d04",
+   "type": "schedule",
+   "order": 4,
+   "date": "Sun 6 Dec",
+   "detail": "Photo/carousel · needs product + delivery photos",
+   "kind": "sales",
+   "title": "How to order",
+   "done": false,
+   "footage": "Needs photos"
+  },
+  {
+   "id": "d05",
+   "type": "schedule",
+   "order": 5,
+   "date": "Mon 7 Dec",
+   "detail": "Client car · from Sat 5 Dec shoot",
+   "kind": "client",
+   "title": "New client car",
+   "done": false,
+   "footage": "Needs Sat 5 Dec shoot"
+  },
+  {
+   "id": "d06",
+   "type": "schedule",
+   "order": 6,
+   "date": "Wed 9 Dec",
+   "detail": "Ask Thebian · check label road-use wording",
+   "kind": "ask",
+   "title": "Ask Thebian 03: Octanium",
+   "done": false,
+   "contentId": "ask-04-octanium"
+  },
+  {
+   "id": "d07",
+   "type": "schedule",
+   "order": 7,
+   "date": "Fri 11 Dec",
+   "detail": "Client car · Reel · Power Boost",
+   "kind": "client",
+   "title": "M5",
+   "done": false,
+   "contentId": "m5-powerboost"
+  },
+  {
+   "id": "d08",
+   "type": "schedule",
+   "order": 8,
+   "date": "Sun 13 Dec",
+   "detail": "Repost a customer's photo or story (with permission)",
+   "kind": "community",
+   "title": "Customer repost",
+   "done": false,
+   "footage": "Pick a customer post"
+  },
+  {
+   "id": "d09",
+   "type": "schedule",
+   "order": 9,
+   "date": "Mon 14 Dec",
+   "detail": "Client car · from Sat 12 Dec shoot",
+   "kind": "client",
+   "title": "New client car",
+   "done": false,
+   "footage": "Needs Sat 12 Dec shoot"
+  },
+  {
+   "id": "d10",
+   "type": "schedule",
+   "order": 10,
+   "date": "Wed 16 Dec",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 04: 10W-40",
+   "done": false,
+   "contentId": "ask-05-10w40"
+  },
+  {
+   "id": "d11",
+   "type": "schedule",
+   "order": 11,
+   "date": "Fri 18 Dec",
+   "detail": "Proof · Reel from the week's deliveries",
+   "kind": "proof",
+   "title": "Delivery proof",
+   "done": false,
+   "footage": "Needs delivery clips"
+  },
+  {
+   "id": "d12",
+   "type": "schedule",
+   "order": 12,
+   "date": "Sun 20 Dec",
+   "detail": "Proof · Reel",
+   "kind": "proof",
+   "title": "Traffic test: day 0",
+   "done": false,
+   "footage": "Needs traffic test day 0"
+  },
+  {
+   "id": "d13",
+   "type": "schedule",
+   "order": 13,
+   "date": "Mon 21 Dec",
+   "detail": "Client car · from Sat 19 Dec shoot",
+   "kind": "client",
+   "title": "New client car",
+   "done": false,
+   "footage": "Needs Sat 19 Dec shoot"
+  },
+  {
+   "id": "d14",
+   "type": "schedule",
+   "order": 14,
+   "date": "Wed 23 Dec",
+   "detail": "Ask Thebian · 12 days after the M5",
+   "kind": "ask",
+   "title": "Ask Thebian 05: Power Boost",
+   "done": false,
+   "contentId": "ask-02-powerboost"
+  },
+  {
+   "id": "d15",
+   "type": "schedule",
+   "order": 15,
+   "date": "Fri 25 Dec",
+   "detail": "Client car · from Sat 19 Dec shoot",
+   "kind": "client",
+   "title": "New client car",
+   "done": false,
+   "footage": "Needs Sat 19 Dec shoot"
+  },
+  {
+   "id": "d16",
+   "type": "schedule",
+   "order": 16,
+   "date": "Sun 27 Dec",
+   "detail": "Photo/carousel",
+   "kind": "sales",
+   "title": "How to order",
+   "done": false,
+   "footage": "Needs photos"
+  },
+  {
+   "id": "d17",
+   "type": "schedule",
+   "order": 17,
+   "date": "Mon 28 Dec",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 06: 5W-40",
+   "done": false,
+   "contentId": "ask-06-5w40"
+  },
+  {
+   "id": "d18",
+   "type": "schedule",
+   "order": 18,
+   "date": "Wed 30 Dec",
+   "detail": "Client cars · uses existing footage",
+   "kind": "client",
+   "title": "2026 recap: all your client cars",
+   "done": false,
+   "footage": "Edit from existing footage"
+  },
+  {
+   "id": "c1",
+   "type": "concept",
+   "order": 1,
+   "title": "Lebanese Traffic Test (3 parts)",
+   "detail": "Proof VP holds up in Beirut traffic; each part ends with 'DM us your car model'",
+   "decision": ""
+  },
+  {
+   "id": "c2",
+   "type": "concept",
+   "order": 2,
+   "title": "Delivered today",
+   "detail": "Short real handover clips: proof you deliver across Lebanon",
+   "decision": ""
+  },
+  {
+   "id": "c3",
+   "type": "concept",
+   "order": 3,
+   "title": "Owner one-liners",
+   "detail": "Client says one line next to their car about why VP",
+   "decision": ""
+  },
+  {
+   "id": "c4",
+   "type": "concept",
+   "order": 4,
+   "title": "Myth or fact",
+   "detail": "One common oil or fuel myth answered in 10 s over client-car footage",
+   "decision": ""
+  },
+  {
+   "id": "h1",
+   "type": "shoot",
+   "order": 1,
+   "title": "By Thu 3 Dec: product + delivery photos",
+   "detail": "For the 'How to order' post: your VP range lined up, and one real delivery",
+   "done": false
+  },
+  {
+   "id": "h2",
+   "type": "shoot",
+   "order": 2,
+   "title": "Sat 5 Dec: 2 client cars",
+   "detail": "3-4 slow clips per car, 4K 60, VP product visible",
+   "done": false
+  },
+  {
+   "id": "h3",
+   "type": "shoot",
+   "order": 3,
+   "title": "Sat 12 Dec: 2 client cars + week's deliveries",
+   "detail": "Deliveries: 5-10 s handover each, with permission",
+   "done": false
+  },
+  {
+   "id": "h4",
+   "type": "shoot",
+   "order": 4,
+   "title": "By Fri 18 Dec: traffic test day 0",
+   "detail": "Oil change pour, dipstick on white towel, odometer, pulling into traffic; phone on a fixed stand",
+   "done": false
+  },
+  {
+   "id": "h5",
+   "type": "shoot",
+   "order": 5,
+   "title": "Sat 19 Dec: 2 client cars",
+   "detail": "3-4 slow clips per car, 4K 60, VP product visible",
+   "done": false
+  },
+  {
+   "id": "h6",
+   "type": "shoot",
+   "order": 6,
+   "title": "Traffic test 2,500 km and 5,000 km",
+   "detail": "Same towel shot, same spot and light, odometer",
+   "done": false
+  },
+  {
+   "id": "m1",
+   "type": "mix",
+   "order": 1,
+   "title": "Client-car reels",
+   "detail": "Reach",
+   "share": "40%"
+  },
+  {
+   "id": "m2",
+   "type": "mix",
+   "order": 2,
+   "title": "Proof",
+   "detail": "Trust",
+   "share": "25%"
+  },
+  {
+   "id": "m3",
+   "type": "mix",
+   "order": 3,
+   "title": "Ask Thebian",
+   "detail": "1 a week",
+   "share": "15%"
+  },
+  {
+   "id": "m4",
+   "type": "mix",
+   "order": 4,
+   "title": "How to order",
+   "detail": "Sales",
+   "share": "10%"
+  },
+  {
+   "id": "m5",
+   "type": "mix",
+   "order": 5,
+   "title": "Customer reposts",
+   "detail": "Community",
+   "share": "10%"
+  },
+  {
+   "id": "t1",
+   "type": "target",
+   "order": 1,
+   "title": "DMs per week",
+   "goal": "Start counting",
+   "now": "Not tracked"
+  },
+  {
+   "id": "t2",
+   "type": "target",
+   "order": 2,
+   "title": "Follows per 1,000 views",
+   "goal": "5",
+   "now": "About 1"
+  },
+  {
+   "id": "t3",
+   "type": "target",
+   "order": 3,
+   "title": "Share rate",
+   "goal": "1%",
+   "now": "0.3-0.4%"
+  }
+ ],
+ "research": [
+  {
+   "id": "motul",
+   "order": 1,
+   "brand": "Motul",
+   "presence": "Exclusive importer Mekaconsul since 1988; long rally ties (Roger Feghali)",
+   "takeaway": "Owns motorsport credibility locally. We win on real client cars and fast delivery, not on racing heritage claims"
+  },
+  {
+   "id": "rymax",
+   "order": 2,
+   "brand": "Rymax",
+   "presence": "Official distributor Abou Ibrahim Trading, Semkanieh (Chouf)",
+   "takeaway": "Sells in our Mount Lebanon area: our edge is the VP racing name and visible customer cars"
+  },
+  {
+   "id": "liquimoly",
+   "order": 3,
+   "brand": "Liqui Moly",
+   "presence": "Sold through retailers and online shops (e.g. Superdokan)",
+   "takeaway": "Bought off the shelf: our advantage is advice per car ('DM us your car model') plus delivery"
+  },
+  {
+   "id": "mobil",
+   "order": 4,
+   "brand": "Mobil",
+   "presence": "Official Lebanon product pages",
+   "takeaway": "Mass-market brand: we position as the enthusiast choice"
+  },
+  {
+   "id": "total",
+   "order": 5,
+   "brand": "TotalEnergies",
+   "presence": "Lebanon site and stations",
+   "takeaway": "Available everywhere: we compete on specialist knowledge, never by naming them"
+  }
+ ],
+ "media": [
+  {
+   "id": "golden",
+   "order": 1,
+   "name": "Golden-hour client shoot",
+   "contents": "G37 engine bay with jugs, C63 (4 clips), grey C-Class, white M340i, all with VP jugs",
+   "spec": "4K 60 HLG (Oct-Nov) + iPhone 60fps",
+   "used": "Ask openers"
+  },
+  {
+   "id": "m5",
+   "order": 2,
+   "name": "M5 garage",
+   "contents": "E60 M5: front, 3/4, headlight pan, side pass, Street Legal jug shot",
+   "spec": "4K 60 HLG, 6 clips",
+   "used": "M5 Power Boost reel"
+  },
+  {
+   "id": "c43",
+   "order": 3,
+   "name": "C43 night + tunnel",
+   "contents": "Power Boost pour, label close-up, taillights, rolling shot, pass-by",
+   "spec": "4K 30fps, 3 clips",
+   "used": "C43 Power Boost reel"
+  },
+  {
+   "id": "montage",
+   "order": 4,
+   "name": "Clients montage",
+   "contents": "C63, G37S, M240i, 335i, C43, 330i, yellow E9x, interior, gauges",
+   "spec": "4K 60, your edit",
+   "used": "Every car here runs on VP; Ask openers"
+  },
+  {
+   "id": "e92",
+   "order": 5,
+   "name": "E92 clips",
+   "contents": "335i rear, headlight, M3 front in sun",
+   "spec": "iPhone 60fps, engine sound",
+   "used": "Ask 01 opener"
+  },
+  {
+   "id": "studio",
+   "order": 6,
+   "name": "Studio product cutouts",
+   "contents": "7-in-1, Power Boost, Fuel System Cleaner, Octanium, 10W-40, 5W-40",
+   "spec": "Clean PNG cutouts from your photos",
+   "used": "All Ask Thebian episodes"
+  },
+  {
+   "id": "needed",
+   "order": 7,
+   "name": "Missing",
+   "contents": "New client cars, deliveries, traffic test, product range photo",
+   "spec": "See Video production",
+   "used": "December slots"
+  }
+ ],
+ "brand": [
+  {
+   "id": "c1",
+   "kind": "colour",
+   "name": "Royal blue",
+   "hex": "#1E4FD8",
+   "use": "Lead colour",
+   "order": 1
+  },
+  {
+   "id": "c2",
+   "kind": "colour",
+   "name": "Navy",
+   "hex": "#0A1A33",
+   "use": "Backgrounds",
+   "order": 2
+  },
+  {
+   "id": "c3",
+   "kind": "colour",
+   "name": "Signature yellow",
+   "hex": "#ECBC4A",
+   "use": "Sublines in videos",
+   "order": 3
+  },
+  {
+   "id": "c4",
+   "kind": "colour",
+   "name": "Racing red",
+   "hex": "#D7191F",
+   "use": "Accent only",
+   "order": 4
+  },
+  {
+   "id": "c5",
+   "kind": "colour",
+   "name": "White",
+   "hex": "#FFFFFF",
+   "use": "Headlines",
+   "order": 5
+  },
+  {
+   "id": "r1",
+   "kind": "rule",
+   "area": "Video text",
+   "text": "White line with a bold keyword, yellow tracked subline, Inter font",
+   "order": 1
+  },
+  {
+   "id": "r2",
+   "kind": "rule",
+   "area": "Intro",
+   "text": "THEBIAN × VP lockup on the opening shot",
+   "order": 2
+  },
+  {
+   "id": "r3",
+   "kind": "rule",
+   "area": "Editing",
+   "text": "Cinematic, ~3 s shots, soft dissolves or cuts on the beat. No swipes, no push-ins, no split screens",
+   "order": 3
+  },
+  {
+   "id": "r4",
+   "kind": "rule",
+   "area": "Quality",
+   "text": "60fps minimum, low-quality preview first, rendered file fully checked (incl. sound) before sending",
+   "order": 4
+  },
+  {
+   "id": "r5",
+   "kind": "rule",
+   "area": "Content",
+   "text": "Real footage, never AI-looking. Every post shows VP product or a result. No Canva",
+   "order": 5
+  },
+  {
+   "id": "r6",
+   "kind": "rule",
+   "area": "Claims",
+   "text": "Only what the label or VP data sheet says. Never name a competitor",
+   "order": 6
+  },
+  {
+   "id": "r7",
+   "kind": "rule",
+   "area": "Captions",
+   "text": "Hook, value, send line, DM your car model, phone numbers, then #foryou #fyp #lebanon #foryouシ #vpracing. No emojis",
+   "order": 7
+  },
+  {
+   "id": "r8",
+   "kind": "rule",
+   "area": "Endings",
+   "text": "No logo end card unless you ask for one",
+   "order": 8
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "order": 1,
+   "source": "Your posts, Nov 2026",
+   "text": "Real client-car reels get 3,400-3,700 views; designed posters 151-636"
+  },
+  {
+   "id": "i2",
+   "order": 2,
+   "source": "E30 and G37S insights",
+   "text": "About 1 follow per 1,000 views: reach is fine, turning viewers into customers is the problem"
+  },
+  {
+   "id": "i3",
+   "order": 3,
+   "source": "Insights + Mosseri's stated ranking signals",
+   "text": "Shares are our weakest number (0.3-0.4%); Instagram weighs sends heavily for reaching new people"
+  },
+  {
+   "id": "i4",
+   "order": 4,
+   "source": "E30 vs G37S",
+   "text": "Octane/tuning topics get the most interaction (E30 reel: 3.8% vs 2.1%)"
+  },
+  {
+   "id": "i5",
+   "order": 5,
+   "source": "G37S vs E30",
+   "text": "A short opener with one line held viewers better (skip 44.6% vs 64.2%)"
+  },
+  {
+   "id": "i6",
+   "order": 6,
+   "source": "Your feedback, 29 Nov",
+   "text": "Rejected: voting reels, split screens, cars without VP product"
+  },
+  {
+   "id": "i7",
+   "order": 7,
+   "source": "Your feedback, 29 Nov",
+   "text": "Ask Thebian is filler: one episode a week maximum"
+  },
+  {
+   "id": "i8",
+   "order": 8,
+   "source": "C43 audio cut-out, 28 Nov",
+   "text": "Heavy files (85 Mbps) stall on phones: deliver 1080p or ~30 Mbps 4K"
+  }
+ ]
+}
