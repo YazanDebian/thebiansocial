@@ -7,6 +7,8 @@ create table if not exists public.studio_docs (
   primary key (collection, id)
 );
 alter table public.studio_docs enable row level security;
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.studio_docs to authenticated;
 drop policy if exists "studio signed-in read" on public.studio_docs;
 drop policy if exists "studio signed-in write" on public.studio_docs;
 create policy "studio signed-in read" on public.studio_docs for select to authenticated using (true);
