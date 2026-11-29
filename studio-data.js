@@ -1,0 +1,109 @@
+/* Connects the Studio page to Supabase: sign-in, live data, saving and downloads. */
+(function () {
+  const cfg = window.STUDIO_CONFIG || {};
+  let client = null, ready;
+  const listeners = {};           // collection -> [callbacks]
+  const cache = {};               // collection -> docs
+
+  function css() {
+    const s = document.createElement('style');
+    s.textContent = `.gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#f4f6fa;padding:24px}
+.gate form{width:100%;max-width:360px;background:#fff;border:1px solid #e2e7f0;border-radius:18px;padding:28px 24px;box-shadow:0 10px 30px rgba(10,26,51,.08);font:16px/1.5 Inter,system-ui,sans-serif;color:#0a1a33}
+.gate img{width:190px;display:block;margin:0 auto 6px}.gate p{margin:0 0 20px;text-align:center;color:#66758f;font-size:14px}
+.gate label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.gate input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #d5dce8;border-radius:12px;background:#fff;color:#0a1a33}
+.gate input:focus{outline:3px solid rgba(30,79,216,.25);border-color:#1e4fd8}
+.gate button{width:100%;margin-top:20px;min-height:48px;border:0;border-radius:12px;background:#1e4fd8;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.gate .err{color:#d9363e;font-size:14px;margin-top:12px;text-align:center;min-height:1em}`;
+    document.head.appendChild(s);
+  }
+
+  function gate(msg) {
+    return new Promise(resolve => {
+      css();
+      const g = document.createElement('div'); g.className = 'gate';
+      g.innerHTML = `<form><img src="media/logo.png" alt="Thebian Oils"><p>Marketing Studio</p>
+        <label for="ge">Email</label><input id="ge" type="email" autocomplete="username" required>
+        <label for="gp">Password</label><input id="gp" type="password" autocomplete="current-password" required>
+        <button type="submit">Sign in</button><div class="err"></div></form>`;
+      document.body.appendChild(g);
+      const f = g.querySelector('form'), err = g.querySelector('.err');
+      if (msg) err.textContent = msg;
+      f.addEventListener('submit', async e => {
+        e.preventDefault(); err.textContent = '';
+        const b = f.querySelector('button'); b.disabled = true; b.textContent = 'Signing in…';
+        const { error } = await client.auth.signInWithPassword({ email: f.ge.value.trim(), password: f.gp.value });
+        b.disabled = false; b.textContent = 'Sign in';
+        if (error) { err.textContent = 'Wrong email or password'; return; }
+        g.remove(); resolve(true);
+      });
+    });
+  }
+
+  async function load(col) {
+    const { data, error } = await client.from('studio_docs').select('id,data').eq('collection', col);
+    if (error) throw error;
+    cache[col] = data.map(r => ({ id: r.id, data: () => r.data || {} }));
+    (listeners[col] || []).forEach(fn => fn({ docs: cache[col] }));
+  }
+
+  async function init() {
+    if (!window.supabase || !cfg.url || !cfg.anonKey) {
+      document.addEventListener('DOMContentLoaded', () => {});
+      setTimeout(() => { const m = document.getElementById('main'); if (m) m.innerHTML = '<div class="box empty">Add your Supabase URL and anon key in config.js.</div>'; }, 0);
+      return null;
+    }
+    client = window.supabase.createClient(cfg.url, cfg.anonKey);
+    const { data: { session } } = await client.auth.getSession();
+    if (!session) await gate();
+    // live updates from other devices
+    client.channel('studio').on('postgres_changes', { event: '*', schema: 'public', table: 'studio_docs' },
+      p => { const col = (p.new && p.new.collection) || (p.old && p.old.collection); if (col && listeners[col]) load(col).catch(() => {}); }).subscribe();
+    setInterval(() => Object.keys(listeners).forEach(c => load(c).catch(() => {})), 60000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) Object.keys(listeners).forEach(c => load(c).catch(() => {})); });
+    return db;
+  }
+
+  const db = {
+    collection(col) {
+      return {
+        onSnapshot(fn, onErr) {
+          (listeners[col] = listeners[col] || []).push(fn);
+          load(col).catch(e => onErr && onErr(e));
+          return () => { listeners[col] = listeners[col].filter(f => f !== fn); };
+        }
+      };
+    },
+    doc(path) {
+      const [col, id] = path.split('/');
+      return {
+        async update(patch) {
+          const { data: row, error: e1 } = await client.from('studio_docs').select('data').eq('collection', col).eq('id', id).single();
+          if (e1) throw e1;
+          const merged = Object.assign({}, row.data, patch);
+          const { error } = await client.from('studio_docs').update({ data: merged, updated_at: new Date().toISOString() }).eq('collection', col).eq('id', id);
+          if (error) throw error;
+          load(col).catch(() => {});
+        }
+      };
+    }
+  };
+
+  const downloads = {
+    async save({ filename, data }) {
+      const url = URL.createObjectURL(data instanceof Blob ? data : new Blob([data]));
+      const a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      return { status: 'saved' };
+    }
+  };
+
+  window.claude = {
+    use(name) {
+      if (name === 'db') return ready || (ready = init());
+      if (name === 'downloads') return Promise.resolve(downloads);
+      return Promise.resolve(null);
+    }
+  };
+  window.studioSignOut = async () => { if (client) { await client.auth.signOut(); location.reload(); } };
+})();

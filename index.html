@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thebian Marketing Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a real social-media manager app for one brand: calm, exact, built for the phone.
+   IDEA: the app a brand team opens every morning: what's next, what needs me, how we're doing.
+   PICTURE: the Up next post card with its reel, then the week's queue with thumbnails.
+   COLOUR and TYPE: white app surfaces on a soft grey ground, navy ink, royal blue actions, signature yellow for highlights; Inter throughout.
+   LAYOUT: app bar + bottom tab bar on phones, left sidebar on wide screens; every screen is a list of cards and rows. */
+:root{color-scheme:light;--bg:#f4f6fa;--surf:#ffffff;--surf2:#eef2f8;--line:#e2e7f0;--ink:#0a1a33;--mute:#66758f;--blue:#1e4fd8;--yel:#ecbc4a;--gold:#9a6b00;--red:#d9363e;--ok:#13894d;--r:16px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+button{font:inherit}
+a{color:inherit;text-decoration:none}
+svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column;gap:4px;background:#fff}
+.brand{padding:6px 10px 20px}.brand img{width:170px;height:auto;display:block}.brand small{display:block;color:var(--mute);font-size:12px;margin-top:6px}
+.logo{height:26px;width:auto;display:block}
+.mark{width:38px;height:38px;border-radius:11px;background:#0a1a33;display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.brand b{display:block;font-size:15px}.brand small{color:var(--mute);font-size:12px}
+.nav{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;color:var(--mute);font-weight:500;min-height:44px}
+.nav.on{background:rgba(30,79,216,.08);color:var(--blue);font-weight:600}
+.nav .badge{margin-left:auto}
+.badge{background:var(--yel);color:#1a1300;font-size:11px;font-weight:700;border-radius:999px;padding:1px 7px;min-width:20px;text-align:center}
+.side .grp{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;padding:16px 12px 6px}
+.main{padding:0 0 110px}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(14px + env(safe-area-inset-top)) max(4vw,16px) 14px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar h1{font-size:17px;margin:0;font-weight:700;line-height:1.2;color:var(--ink)}
+.ttl{padding-left:12px;border-left:1px solid var(--line)}
+.bar .sub{color:var(--mute);font-size:12px}
+.chans{margin-left:auto;display:flex;gap:8px}
+.chan{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px 5px 7px;font:inherit;font-size:12px;color:var(--mute);cursor:pointer;min-height:40px;min-width:44px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.chan:active{background:var(--surf2)}
+.chan i{width:7px;height:7px;border-radius:50%;background:var(--red)}
+.chan svg{width:16px;height:16px;pointer-events:none}.chan i,.chan span{pointer-events:none}
+.pad{padding:18px max(4vw,16px);max-width:1080px}
+.sect{font-size:13px;font-weight:600;color:var(--mute);margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.sect a{margin-left:auto;color:var(--blue);font-weight:600}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 1px 2px rgba(10,26,51,.04)}
+.hero{display:grid;grid-template-columns:minmax(0,132px) minmax(0,1fr);gap:16px;padding:14px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--yel);border-radius:20px;box-shadow:0 6px 24px rgba(10,26,51,.06)}
+.thumb{aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000;position:relative}
+.thumb video,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.k{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--gold)}
+.hero h2{font-size:21px;line-height:1.2;margin:6px 0}
+.cappre{color:var(--mute);font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-wrap}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+a.btn{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 15px;border-radius:12px;border:0;background:var(--blue);color:#fff;font-weight:600;cursor:pointer}
+.btn.g{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn.r{background:var(--red)}
+.btn svg{width:18px;height:18px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpi{padding:14px}
+.kpi b{display:block;font-size:26px;line-height:1.1;font-weight:800}
+.kpi small{color:var(--mute);font-size:12px}
+.list{display:flex;flex-direction:column}
+.row{display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);min-height:64px}
+.row:last-child{border-bottom:0}
+.date{width:44px;text-align:center;flex:none}
+.date b{display:block;font-size:19px;line-height:1}
+.date small{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.mini{width:40px;height:56px;border-radius:8px;overflow:hidden;background:var(--surf2);flex:none;display:grid;place-items:center;color:var(--mute)}
+.mini img{width:100%;height:100%;object-fit:cover}
+.mini svg{width:18px;height:18px}
+.rt{flex:1}
+.rt b{display:block;font-weight:600;line-height:1.3}
+.rt small{color:var(--mute);font-size:12.5px}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap}
+.k-client{background:rgba(30,79,216,.1);color:#1e4fd8}.k-ask{background:rgba(236,188,74,.25);color:#7a5400}.k-proof{background:rgba(19,137,77,.12);color:#0f7a43}.k-sales{background:rgba(217,54,62,.1);color:#b4232a}.k-community{background:#eef1f6;color:#4a5872}
+.st{font-size:11px;font-weight:700;color:var(--mute)}
+.st.warn{color:var(--gold)}.st.ok{color:var(--ok)}
+.chk{width:26px;height:26px;accent-color:var(--blue);cursor:pointer;flex:none}
+.row.done{opacity:.5}
+.wk{font-size:12px;font-weight:700;color:var(--mute);padding:14px 14px 6px;text-transform:uppercase;letter-spacing:.06em}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{display:flex;align-items:center;gap:12px;padding:14px;min-height:64px}
+.tile svg{color:var(--blue)}
+.tile small{display:block;color:var(--mute);font-size:12px}
+.post{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:18px;padding:14px;margin-bottom:14px}
+.post h3{font-size:18px;margin:0;line-height:1.25}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.s-review{background:var(--yel);color:#1a1300}.s-revision{background:var(--red);color:#fff}.s-approved{background:var(--ok);color:#fff}.s-posted{background:var(--surf2);color:var(--mute)}
+.lbl{font-size:12px;color:var(--mute);font-weight:600;margin:12px 0 4px}
+.cap{white-space:pre-wrap;background:var(--surf2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px}
+ul.qc{list-style:none;padding:0;margin:0;font-size:13px;display:grid;gap:3px}
+ul.qc li::before{content:"✓";color:var(--ok);font-weight:700;margin-right:8px}
+ul.qc li.warn::before{content:"!";color:var(--gold)}
+textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;min-height:80px;margin-top:10px}
+.yn{display:flex;gap:6px;flex:none}
+.yn .btn{min-height:38px;padding:0 13px}
+.yn .on{outline:3px solid var(--yel)}
+.bars{display:grid;gap:12px;padding:14px}
+.barr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:13px}
+.barr i{display:block;height:10px;border-radius:5px;background:var(--blue)}.barr i.y{background:var(--yel)}
+.barr span:last-child{text-align:right;font-weight:600}
+.sw{width:30px;height:30px;border-radius:9px;flex:none;border:1px solid var(--line)}
+.empty{color:var(--mute);padding:24px;text-align:center}
+.ringwrap{display:flex;align-items:center;gap:16px;padding:16px}
+.ring{--p:0;width:74px;height:74px;border-radius:50%;background:conic-gradient(var(--yel) calc(var(--p)*1%),var(--surf2) 0);display:grid;place-items:center;flex:none}
+.ring b{width:58px;height:58px;border-radius:50%;background:var(--surf);display:grid;place-items:center;font-size:16px}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+.day{background:var(--surf2);border:1px solid var(--line);border-radius:12px;padding:8px 0 10px;text-align:center;font-size:11px;color:var(--mute);position:relative;min-height:62px}
+.day b{display:block;font-size:17px;color:var(--ink);margin-top:2px}
+.day.today{border-color:var(--blue)}
+.dots{display:flex;gap:3px;justify-content:center;margin-top:5px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.dots i.ask{background:#d9a21e}.dots i.proof{background:var(--ok)}.dots i.sales{background:var(--red)}.dots i.community{background:#8f9bb3}.dots i.done{opacity:.35}
+.feed .row{gap:12px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;background:var(--yel)}
+.dot.r{background:var(--red)}.dot.b{background:var(--blue)}
+.mini.need{border:1.5px dashed #b7c3d8;background:transparent}
+.row[data-open]{cursor:pointer}
+.row[data-open]:hover{background:#f8fafd}
+.scrim{position:fixed;inset:0;background:rgba(10,26,51,.35);z-index:30;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:31;max-height:88vh;overflow:auto;background:var(--surf);border-top-left-radius:22px;border-top-right-radius:22px;border:1px solid var(--line);padding:10px 16px calc(20px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .28s ease,visibility 0s .28s}
+.sheet.on{transform:none;visibility:visible;transition:transform .28s ease}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 12px}
+.sheet .thumb{max-width:220px;margin:0 auto 12px}
+.igbar{display:flex;align-items:center;gap:8px;margin:12px 0 6px;font-size:13px}
+.igbar .mark{width:28px;height:28px;border-radius:50%;font-size:13px}
+@media(min-width:901px){.sheet{left:auto;right:24px;bottom:24px;width:420px;border-radius:22px;max-height:calc(100vh - 48px)}}
+@media (prefers-reduced-motion:reduce){.sheet,.scrim{transition:none}}
+.tabs{display:none}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--yel);color:#1a1300;font-weight:700;padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .3s;z-index:20}
+.toast.on{opacity:1}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(min-width:901px){#blogo{display:none}.ttl{border-left:0;padding-left:0}}
+@media(max-width:900px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ .side{display:none}
+ .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+ .tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;color:var(--mute);padding:6px 0;min-height:48px;position:relative}
+ .tabs a.on{color:var(--blue);font-weight:600}
+ .tabs a.on svg{color:var(--blue)}
+ .tabs .badge{position:absolute;top:0;left:calc(50% + 6px);font-size:10px;padding:0 5px}
+ .post{grid-template-columns:minmax(0,1fr)}
+ .post .thumb{max-width:240px;width:100%;margin:auto}
+ .chan span{display:none}
+}
+@media(max-width:420px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi b{font-size:22px}.grid2{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,110px) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="bar">
+      <img class="logo" id="blogo" src="media/logo.png" alt="Thebian Oils and Lubricants">
+      <div class="ttl"><h1 id="title">Home</h1></div>
+      <div class="chans">
+        <button type="button" class="chan" data-ch="ig" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span>Instagram</span></button>
+        <button type="button" class="chan" data-ch="tt" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.5 2.5 4.5 5 4.7"/></svg><span>TikTok</span></button>
+      </div>
+    </header>
+    <main class="pad" id="main"><div class="empty">Loading…</div></main>
+  </div>
+</div>
+<nav class="tabs" id="tabs"></nav>
+<div class="scrim" id="scrim"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Post details"></section>
+<div class="toast" id="toast" role="status"></div>
+<script src="supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="studio-data.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>{u=String(u||'');return (u.startsWith('media/')||u.startsWith('/_blob/')||u.startsWith('https://'))?u:''};
+const safeColor=c=>/^#[0-9a-fA-F]{3,8}$/.test(String(c||''))?c:'#000';
+let db=null,content=[],metrics=[],tests=[],plan=[],research=[],media=[],brand=[],insights=[];
+const P={
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ approval:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 13l2 2 4-4"/>',
+ analytics:'<path d="M4 20V14M9 20V9M14 20V12M19 20V5"/>',
+ more:'<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+ ideas:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',
+ production:'<rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 8l2.5-5h4L7 8M10 8l2.5-5h4L14 8M17 8l2.5-5H21"/>',
+ media:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+ published:'<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/>',
+ competitors:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',
+ brand:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/><path d="M9 15.5c1.8 1.4 4.2 1.4 6 0"/>',
+ intelligence:'<path d="M12 2l2.4 5.6L20 10l-5.6 2.4L12 18l-2.4-5.6L4 10l5.6-2.4z"/>',
+ down:'<path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/>',
+ copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
+ check:'<path d="M5 12l5 5 9-10"/>',
+ film:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+ photo:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>'
+};
+const ic=(k,c='i')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${P[k]}</svg>`;
+const TABS=[['home','Home'],['calendar','Calendar'],['approval','Approvals'],['analytics','Analytics'],['more','More']];
+const MORE=[['ideas','Content ideas','Yes or no on next concepts'],['production','Video production','Shoots and edits'],['published','Published content','Ready and posted'],['media','Media library','All footage we have'],['competitors','Competitor research','Who sells what in Lebanon'],['brand','Brand guidelines','Colours and rules'],['intelligence','Marketing intelligence','Lessons and tests']];
+const TITLES=Object.fromEntries([...TABS,...MORE.map(m=>[m[0],m[1]])]);
+const route=()=>{const h=location.hash.slice(1);return TITLES[h]?h:'home'};
+const by=t=>plan.filter(p=>p.type===t).sort((a,b)=>(a.order||0)-(b.order||0));
+const labels={review:'Awaiting review',revision:'Changes requested',approved:'Ready to post',posted:'Posted'};
+const KIND={client:'Client car',ask:'Ask Thebian',proof:'Proof',sales:'How to order',community:'Community'};
+const now=()=>new Date().toISOString().slice(0,16).replace('T',' ');
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2000)}
+const pending=()=>content.filter(c=>c.status==='review'||c.status==='revision').length;
+const cById=id=>content.find(x=>x.id===id);
+function chrome(r){
+  const tabOn=TABS.some(t=>t[0]===r)?r:'more';
+  const pb=n=>n?`<span class="badge">${n}</span>`:'';
+  $('#tabs').innerHTML=TABS.map(([k,t])=>`<a href="#${k}" class="${k===tabOn?'on':''}">${ic(k)}${esc(t)}${k==='approval'?pb(pending()):''}</a>`).join('');
+  $('#side').innerHTML=`<div class="brand"><img src="media/logo.png" alt="Thebian Oils and Lubricants"><small>Marketing Studio</small></div>`+
+    TABS.filter(t=>t[0]!=='more').map(([k,t])=>`<a class="nav ${k===r?'on':''}" href="#${k}">${ic(k)}${esc(t)}${k==='approval'?pb(pending()):''}</a>`).join('')+
+    `<div class="grp">Workspace</div>`+MORE.map(([k,t])=>`<a class="nav ${k===r?'on':''}" href="#${k}">${ic(k)}${esc(t)}</a>`).join('');
+  $('#title').textContent=TITLES[r]||'Home';
+}
+function thumbOf(p){const c=p.contentId?cById(p.contentId):null;const u=c?safeUrl(c.cover):'';return u?`<img src="${esc(u)}" alt="">`:ic(p.footage?'film':(p.kind==='sales'||p.kind==='community'?'photo':'film'))}
+function schedRow(p){
+  const [wd,dd]=String(p.date||'').split(' ');
+  const st=p.done?'<span class="st ok">Posted</span>':(p.footage?`<span class="st warn">${esc(p.footage)}</span>`:(p.contentId?'<span class="st ok">Ready</span>':'<span class="st">Planned</span>'));
+  return `<div class="row ${p.done?'done':''}" data-open="${esc(p.id)}"><div class="date"><b>${esc(dd||'')}</b><small>${esc(wd||'')}</small></div><div class="mini ${p.footage&&!p.contentId?'need':''}">${thumbOf(p)}</div>
+   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${st}</small></div>
+   <input type="checkbox" class="chk" data-p="${esc(p.id)}" ${p.done?'checked':''} aria-label="Posted"></div>`;
+}
+function weekOf(p){const n=parseInt(String(p.date||'').split(' ')[1])||0;const m=String(p.date||'').split(' ')[2]||'';return m==='Nov'?'30 Nov':(n<=6?'30 Nov':n<=13?'7 Dec':n<=20?'14 Dec':n<=27?'21 Dec':'28 Dec')}
+function home(){
+  const sch=by('schedule'),n=sch.find(p=>!p.done),c=n&&n.contentId?cById(n.contentId):null;
+  const v=c?safeUrl(c.video):'',pv=c?safeUrl(c.cover):'';
+  const hero=n?`<section class="hero"><div class="thumb">${v?`<video src="${esc(v)}" ${pv?`poster="${esc(pv)}"`:''} controls playsinline preload="metadata"></video>`:''}</div>
+    <div><span class="k">${ic('calendar')} Up next · ${esc(n.date)}</span><h2>${esc(n.title)}</h2><div class="cappre">${esc(c?c.caption:(n.detail||''))}</div>
+    <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}<button class="btn g" data-tick="${esc(n.id)}">${ic('check')}Mark as posted</button></div></div></section>`:'';
+  const left=sch.filter(p=>!p.done).length,shoots=by('shoot').filter(p=>!p.done).length;
+  const doneN=sch.filter(p=>p.done).length,pct=sch.length?Math.round(doneN/sch.length*100):0;
+  const ring=`<div class="box ringwrap"><div class="ring" style="--p:${pct}"><b>${pct}%</b></div><div><b style="font-size:17px">December plan</b><div class="rt"><small>${doneN} of ${sch.length} posts live · ${sch.filter(p=>!p.done&&p.contentId).length} ready to go</small></div>${strip(sch)}</div></div>`;
+  const kpis=ring+`<div style="height:10px"></div><div class="kpis"><a class="box kpi" href="#calendar"><b>${left}</b><small>Posts to go</small></a><a class="box kpi" href="#approval"><b>${pending()}</b><small>Need your OK</small></a><a class="box kpi" href="#production"><b>${shoots}</b><small>Shoots open</small></a></div>`;
+  const wkFirst=n?weekOf(n):'';
+  const week=sch.filter(p=>weekOf(p)===wkFirst);
+  const ideas=by('concept').filter(p=>!p.decision).length;
+  const needs=[];
+  content.filter(c=>c.status==='review').forEach(c=>needs.push(`<a class="row" href="#approval"><span class="dot"></span><div class="rt"><b>Approve “${esc(c.title)}”</b><small>Reel waiting for your OK</small></div></a>`));
+  by('shoot').filter(p=>!p.done).slice(0,2).forEach(p=>needs.push(`<a class="row" href="#production"><span class="dot b"></span><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail||'')}</small></div></a>`));
+  const iw=by('concept').filter(p=>!p.decision).length;if(iw)needs.push(`<a class="row" href="#ideas"><span class="dot r"></span><div class="rt"><b>${iw} ideas waiting for yes or no</b><small>Takes 30 seconds</small></div></a>`);
+  const feed=needs.length?`<div class="sect">Needs you</div><div class="box list feed">${needs.join('')}</div>`:'';
+  return hero+feed+`<div class="sect">Overview</div>`+kpis+
+   `<div class="sect">This week<a href="#calendar">Full calendar</a></div><div class="box list">${week.map(schedRow).join('')||'<div class="empty">Nothing this week.</div>'}</div>`+
+   `<div class="sect">Workspace</div><div class="grid2">${MORE.map(([k,t,d])=>`<a class="box tile" href="#${k}">${ic(k)}<div><b>${esc(t)}</b><small>${esc(k==='ideas'&&ideas?ideas+' waiting for you':d)}</small></div></a>`).join('')}</div>`;
+}
+function calendar(){
+  const sch=by('schedule');const weeks=[...new Set(sch.map(weekOf))];
+  return `<div class="box list">${weeks.map(w=>`<div class="wk">Week of ${esc(w)}</div>`+sch.filter(p=>weekOf(p)===w).map(schedRow).join('')).join('')}</div>
+   <div class="sect">Content mix</div><div class="box list">${by('mix').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div><b>${esc(p.share)}</b></div>`).join('')}</div>`;
+}
+function post(c){
+  const v=safeUrl(c.video),p=safeUrl(c.cover);
+  const qc=(c.qc||[]).map(q=>`<li class="${q.warn?'warn':''}">${esc(q.text)}</li>`).join('');
+  const last=(c.notes||[]).slice(-1)[0];
+  const acts=c.status==='posted'?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:
+   `${c.status!=='approved'?`<button class="btn" data-a="approve" data-id="${esc(c.id)}">${ic('check')}Approve</button>`:`<button class="btn" data-a="posted" data-id="${esc(c.id)}">${ic('check')}Mark as posted</button>`}
+    ${c&&c.download?`<button class="btn g" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button><button class="btn r" data-a="revise" data-id="${esc(c.id)}">Request changes</button>`;
+  return `<article class="box post"><div class="thumb">${v?`<video src="${esc(v)}" ${p?`poster="${esc(p)}"`:''} controls playsinline preload="metadata"></video>`:''}</div><div>
+   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><h3>${esc(c.title)}</h3><span class="pill s-${esc(c.status)}">${esc(labels[c.status]||c.status)}</span></div>
+   <div class="rt"><small>${esc(c.format)} · ${esc(c.length)} · ${esc(c.platforms)}</small></div>
+   <div class="lbl">Goal</div><div>${esc(c.objective)}</div>
+   <div class="lbl">Caption</div><div class="cap">${esc(c.caption)}</div>
+   <div class="lbl">Checks on the rendered file</div><ul class="qc">${qc}</ul>
+   ${last?`<div class="lbl">Latest</div><div class="rt"><small>${esc(last.at)} · ${esc(last.text)}</small></div>`:''}
+   <div class="btns">${acts}</div>
+   <div id="rv-${esc(c.id)}" hidden><textarea id="tx-${esc(c.id)}" placeholder="What should change?"></textarea><div class="btns"><button class="btn r" data-a="send" data-id="${esc(c.id)}">Send request</button><button class="btn g" data-a="cancel" data-id="${esc(c.id)}">Cancel</button></div></div>
+  </div></article>`;
+}
+function analytics(){
+  const tg=by('target').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>Now: ${esc(p.now)}</small></div><span class="chip k-ask">Goal ${esc(p.goal)}</span></div>`).join('');
+  if(!metrics.length)return `<div class="box list">${tg}</div>`;
+  const mx=Math.max(...metrics.map(m=>+m.views||0),1),tot=metrics.reduce((a,m)=>a+(+m.views||0),0);
+  const avgSkip=(metrics.reduce((a,m)=>a+(+m.skip||0),0)/metrics.length).toFixed(1);
+  const fol=metrics.reduce((a,m)=>a+(+m.follows||0),0);
+  return `<div class="kpis"><div class="box kpi"><b>${esc(tot.toLocaleString())}</b><small>Views, last ${metrics.length} reels</small></div><div class="box kpi"><b>${esc(avgSkip)}%</b><small>Average skip</small></div><div class="box kpi"><b>${esc(fol)}</b><small>Follows gained</small></div></div>
+  <div class="sect">Views per reel</div><div class="box bars">${metrics.map(m=>`<div class="barr"><span>${esc(m.short||m.title)}</span><i style="width:${Math.round((+m.views||0)/mx*100)}%"></i><span>${esc(Number(m.views).toLocaleString())}</span></div>`).join('')}</div>
+  <div class="sect">Skip rate (lower is better)</div><div class="box bars">${metrics.map(m=>`<div class="barr"><span>${esc(m.short||m.title)}</span><i class="y" style="width:${Math.round(+m.skip||0)}%"></i><span>${esc(m.skip)}%</span></div>`).join('')}</div>
+  <div class="sect">Targets</div><div class="box list">${tg}</div>
+  <p class="rt"><small>From your Instagram insights. Send me your insights screenshots each Sunday and I update these numbers.</small></p>`;
+}
+const V={
+ home,calendar,analytics,
+ approval:()=>{const q=content.filter(c=>c.status==='review'||c.status==='revision');return q.length?q.map(post).join(''):'<div class="box empty">You are all caught up.</div>'},
+ more:()=>`<div class="box list">${MORE.map(([k,t,d])=>`<a class="row" href="#${k}"><div class="mini">${ic(k)}</div><div class="rt"><b>${esc(t)}</b><small>${esc(d)}</small></div></a>`).join('')}</div>`,
+ ideas:()=>`<div class="box list">${by('concept').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail||'')}</small></div><div class="yn"><button class="btn ${p.decision==='yes'?'on':''}" data-d="yes" data-p="${esc(p.id)}">Yes</button><button class="btn g ${p.decision==='no'?'on':''}" data-d="no" data-p="${esc(p.id)}">No</button></div></div>`).join('')}</div>`,
+ production:()=>{const wip=content.filter(c=>c.status==='revision');
+  return `<div class="sect">Shoots · tick when you send the footage</div><div class="box list">${by('shoot').map(p=>`<div class="row ${p.done?'done':''}"><div class="mini">${ic('film')}</div><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail||'')}</small></div><input type="checkbox" class="chk" data-p="${esc(p.id)}" ${p.done?'checked':''} aria-label="Sent"></div>`).join('')}</div>
+  <div class="sect">In the edit</div><div class="box list">${wip.map(c=>`<div class="row"><div class="mini">${safeUrl(c.cover)?`<img src="${esc(safeUrl(c.cover))}" alt="">`:ic('film')}</div><div class="rt"><b>${esc(c.title)}</b><small>${esc(((c.notes||[]).slice(-1)[0]||{}).text||'')}</small></div></div>`).join('')||'<div class="empty">Nothing in the edit.</div>'}</div>`},
+ published:()=>{const r=content.filter(c=>c.status==='approved'),p=content.filter(c=>c.status==='posted');return `<div class="sect">Ready to post</div>`+(r.map(post).join('')||'<div class="box empty">None.</div>')+`<div class="sect">Posted</div>`+(p.map(post).join('')||'<div class="box empty">None yet.</div>')},
+ media:()=>`<div class="box list">${media.sort((a,b)=>(a.order||0)-(b.order||0)).map(m=>`<div class="row"><div class="mini">${ic('film')}</div><div class="rt"><b>${esc(m.name)}</b><small>${esc(m.contents)}</small><small>${esc(m.spec)} · Used in: ${esc(m.used)}</small></div></div>`).join('')}</div>`,
+ competitors:()=>`<div class="box list">${research.sort((a,b)=>(a.order||0)-(b.order||0)).map(r=>`<div class="row"><div class="rt"><b>${esc(r.brand)}</b><small>${esc(r.presence)}</small><small style="color:var(--ink)">${esc(r.takeaway)}</small></div></div>`).join('')}</div><p class="rt"><small>From public sources. Their social accounts get audited once we can sign in through Buffer.</small></p>`,
+ brand:()=>{const col=brand.filter(b=>b.kind==='colour').sort((a,b)=>(a.order||0)-(b.order||0)),rule=brand.filter(b=>b.kind==='rule').sort((a,b)=>(a.order||0)-(b.order||0));
+  return `<div class="sect">Colours</div><div class="box list">${col.map(c=>`<div class="row"><span class="sw" style="background:${safeColor(c.hex)}"></span><div class="rt"><b>${esc(c.name)}</b><small>${esc(c.hex)} · ${esc(c.use)}</small></div></div>`).join('')}</div>
+  <div class="sect">Rules</div><div class="box list">${rule.map(r=>`<div class="row"><div class="rt"><b>${esc(r.area)}</b><small style="color:var(--ink)">${esc(r.text)}</small></div></div>`).join('')}</div>`},
+ intelligence:()=>`<div class="sect">What we've learned</div><div class="box list">${insights.sort((a,b)=>(a.order||0)-(b.order||0)).map(i=>`<div class="row"><div class="mini">${ic('intelligence')}</div><div class="rt"><b style="font-weight:500">${esc(i.text)}</b><small>${esc(i.source||'')}</small></div></div>`).join('')}</div>
+  <div class="sect">Running tests</div><div class="box list">${tests.map(t=>`<div class="row"><div class="rt"><b>${esc(t.title)}</b><small>${esc(t.metric)} · ${esc(t.status)}</small></div></div>`).join('')}</div>`
+};
+function strip(sch){
+  const n=sch.find(p=>!p.done);if(!n)return '';
+  const w=weekOf(n),items=sch.filter(p=>weekOf(p)===w);
+  const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const start=items.length?String(items[0].date).split(' '):null;
+  let d0=start?parseInt(start[1]):1,mon=start?start[2]:'';
+  const dim={Nov:30,Dec:31};
+  const cells=days.map((dn,i)=>{let d=d0+i,m=mon;if(dim[m]&&d>dim[m]){d-=dim[m];m=m==='Nov'?'Dec':'Jan'}
+    const ps=sch.filter(p=>{const q=String(p.date).split(' ');return parseInt(q[1])===d&&q[2]===m});
+    return `<div class="day">${dn}<b>${d}</b><div class="dots">${ps.map(p=>`<i class="${esc(p.kind||'')} ${p.done?'done':''}"></i>`).join('')}</div></div>`});
+  return `<div class="strip">${cells.join('')}</div>`;
+}
+function openSheet(id){
+  const p=plan.find(x=>x.id===id);if(!p)return;
+  const c=p.contentId?cById(p.contentId):null,v=c?safeUrl(c.video):'',pv=c?safeUrl(c.cover):'';
+  $('#sheet').innerHTML=`<div class="grab"></div>${v?`<div class="thumb"><video src="${esc(v)}" ${pv?`poster="${esc(pv)}"`:''} controls playsinline preload="metadata"></video></div>`:''}
+   <span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span><span class="st">${esc(p.date)}</span>
+   <h3 style="font-size:20px;margin:8px 0 4px">${esc(p.title)}</h3>
+   ${c?`<div class="igbar"><div class="mark">T</div><b>thebian.oils</b></div><div class="cap">${esc(c.caption)}</div>`:`<div class="rt"><small>${esc(p.footage||p.detail||'')}</small></div>`}
+   <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}${p.done?'':`<button class="btn g" data-tick="${esc(p.id)}">${ic('check')}Mark as posted</button>`}<button class="btn g" data-close="1">Close</button></div>`;
+  $('#sheet').classList.add('on');$('#scrim').classList.add('on');
+}
+const CH={ig:{n:'Instagram',h:'@thebian.oils',u:'https://www.instagram.com/thebian.oils/'},tt:{n:'TikTok',h:'@thebian.oils',u:'https://www.tiktok.com/@thebian.oils'}};
+function openChan(k){const c=CH[k];if(!c)return;
+  $('#sheet').innerHTML=`<div class="grab"></div>
+   <h3 style="font-size:20px;margin:8px 0 4px">${c.n} · ${c.h}</h3>
+   <div class="rt"><small>To post: tap Download video on the post, copy the caption, then upload it in the ${c.n} app and tick Mark as posted here.</small></div>
+   <div class="btns"><a class="btn" href="${c.u}" target="_blank" rel="noopener">Open ${c.n}</a><button class="btn g" data-close="1">Close</button></div>`;
+  $('#sheet').classList.add('on');$('#scrim').classList.add('on')}
+function closeSheet(){$('#sheet').classList.remove('on');$('#scrim').classList.remove('on')}
+function render(){const r=route();chrome(r);$('#main').innerHTML=V[r]()}
+async function upd(path,data){if(!db){toast('Sign in first');return}try{await db.doc(path).update(data);toast('Saved')}catch(e){toast('Could not save')}}
+document.addEventListener('change',e=>{const c=e.target.closest('input.chk[data-p]');if(c)upd('plan/'+c.dataset.p,{done:c.checked,updated:now()})});
+document.addEventListener('click',async e=>{
+  const chb=e.target.closest('[data-ch]');if(chb){openChan(chb.dataset.ch);return}
+  if(e.target.closest('[data-close]')||e.target.id==='scrim'){closeSheet();return}
+  const t=e.target.closest('[data-tick]');if(t){upd('plan/'+t.dataset.tick,{done:true,updated:now()});closeSheet();return}
+  const o=e.target.closest('[data-open]');if(o&&!e.target.closest('input')){openSheet(o.dataset.open);return}
+  const d=e.target.closest('button[data-d]');if(d){upd('plan/'+d.dataset.p,{decision:d.dataset.d,updated:now()});return}
+  const b=e.target.closest('button[data-a]');if(!b)return;
+  const id=b.dataset.id,a=b.dataset.a,c=cById(id);
+  const note=txt=>({notes:[...((c&&c.notes)||[]),{at:now(),text:txt}],updated:now()});
+  if(a==='approve'&&c)upd('content/'+id,{...note('Approved for publishing'),status:'approved'});
+  if(a==='posted'&&c)upd('content/'+id,{...note('Marked as posted'),status:'posted'});
+  if(a==='revise'){$('#rv-'+id).hidden=false;$('#tx-'+id).focus()}
+  if(a==='cancel')$('#rv-'+id).hidden=true;
+  if(a==='send'&&c){const v=$('#tx-'+id).value.trim();if(!v){toast('Write what should change');return}upd('content/'+id,{...note('Changes: '+v),status:'revision'})}
+  if(a==='dl'&&c){const u=safeUrl(c.download);if(!u)return;const b=e.target.closest('button');b.disabled=true;const t0=b.innerHTML;b.innerHTML='Preparing video…';
+    try{const dl=await claude.use('downloads');if(!dl)throw{code:'unavailable'};const blob=await (await fetch(u)).blob();await dl.save({filename:c.file||(c.id+'.mp4'),data:blob});toast('Video saved')}
+    catch(err){const k=err&&err.code;if(k==='declined')toast('Download cancelled');else if(k==='host_unavailable'||k==='unavailable'){toast('Opening the video');const l=document.createElement('a');l.href=u;l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove()}else toast('Could not download, try again')}
+    finally{b.disabled=false;b.innerHTML=t0}return}
+  if(a==='copy'&&c){try{await navigator.clipboard.writeText(c.caption||'');toast('Caption copied')}catch{toast('Copy not allowed here')}}
+});
+addEventListener('hashchange',()=>{closeSheet();render();scrollTo(0,0)});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+render();
+(async()=>{
+  db=await claude.use('db');let got=false;const timer=setTimeout(()=>{if(!got)$('#main').innerHTML='<div class="box empty">The studio could not load its data. Check your connection and refresh.</div>'},15000);
+  if(!db){clearTimeout(timer);$('#main').innerHTML='<div class="box empty">Add your Supabase details in config.js.</div>';return}
+  const on=(col,fn)=>db.collection(col).onSnapshot(s=>{got=true;clearTimeout(timer);fn(s.docs.map(d=>({id:d.id,...d.data()})));render()},()=>{got=true;clearTimeout(timer)});
+  on('content',x=>content=x.sort((a,b)=>String(b.created).localeCompare(String(a.created))));
+  on('metrics',x=>metrics=x.sort((a,b)=>String(a.posted).localeCompare(String(b.posted))));
+  on('tests',x=>tests=x);on('plan',x=>plan=x);on('research',x=>research=x);on('media',x=>media=x);on('brand',x=>brand=x);on('insights',x=>insights=x);
+})();
+}
+</script>
+</body>
+</html>
