@@ -43,9 +43,9 @@
   async function load(col) {
     const { data, error } = await client.from('studio_docs').select('id,data').eq('collection', col);
     if (error) { showErr(error); throw error; }
-    if (col === 'content' && data.length === 0) showErr({ message: 'empty' });
     cache[col] = data.map(r => ({ id: r.id, data: () => r.data || {} }));
     (listeners[col] || []).forEach(fn => fn({ docs: cache[col] }));
+    if (col === 'content' && data.length === 0) setTimeout(() => showErr({ message: 'empty' }), 50);
   }
 
   function showErr(e) {
