@@ -49,14 +49,16 @@
   }
 
   function showErr(e) {
-    const m = document.getElementById('main'); if (!m) return;
-    const msg = String(e && (e.message || e.code) || '');
+        const msg = String(e && (e.message || e.code) || '');
     let t = 'Could not load the studio: ' + msg;
     if (msg === 'empty') t = 'You are signed in, but there is no data yet. Run studio.sql in this Supabase project (SQL Editor), then refresh.';
     else if (/does not exist|42P01|schema cache/i.test(msg)) t = 'The studio table is missing. Run studio.sql in this Supabase project (SQL Editor), then refresh.';
     else if (/api key|apikey|JWT|401/i.test(msg)) t = 'Supabase rejected the key. Check the key in config.js.';
-    const d = document.createElement('div'); d.className = 'box empty'; d.textContent = t;
-    m.innerHTML = ''; m.appendChild(d);
+    let d = document.getElementById('studio-notice');
+    if (!d) { d = document.createElement('div'); d.id = 'studio-notice';
+      d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;background:#fff;border:1px solid #e2e7f0;border-left:4px solid #d9363e;border-radius:12px;padding:14px 16px;font:15px/1.45 Inter,system-ui,sans-serif;color:#0a1a33;box-shadow:0 8px 24px rgba(10,26,51,.12)';
+      document.body.appendChild(d); }
+    d.textContent = t;
   }
 
   async function init() {
