@@ -778,15 +778,6 @@
    "detail": "Answer one DM or comment in a story. The best ones become Ask Thebian episodes."
   },
   {
-   "id": "sb1",
-   "type": "storyidea",
-   "order": 1,
-   "series": "Oil 101",
-   "title": "What 5W-40 means",
-   "detail": "The first number is cold flow, the second is thickness when hot.",
-   "kind": "ask"
-  },
-  {
    "id": "sb2",
    "type": "storyidea",
    "order": 2,
@@ -930,6 +921,213 @@
    "order": 4,
    "title": "Ask Thebian",
    "detail": "Episodes and your questions"
+  },
+  {
+   "id": "sc-oil101-02",
+   "type": "storycard",
+   "order": 1,
+   "series": "Oil 101",
+   "title": "Full synthetic or synthetic blend?",
+   "image": "media/stories/oil101-02.jpg",
+   "file": "thebian-story-oil101-02.jpg"
+  },
+  {
+   "id": "sc-oil101-03",
+   "type": "storycard",
+   "order": 2,
+   "series": "Oil 101",
+   "title": "How to check your oil",
+   "image": "media/stories/oil101-03.jpg",
+   "file": "thebian-story-oil101-03.jpg"
+  },
+  {
+   "id": "sc-oil101-04",
+   "type": "storycard",
+   "order": 3,
+   "series": "Oil 101",
+   "title": "Why does oil turn dark?",
+   "image": "media/stories/oil101-04.jpg",
+   "file": "thebian-story-oil101-04.jpg"
+  },
+  {
+   "id": "sc-myth-01a",
+   "type": "storycard",
+   "order": 4,
+   "series": "Myth or fact",
+   "title": "Thicker oil is always better (question)",
+   "image": "media/stories/myth-01a.jpg",
+   "file": "thebian-story-myth-01a.jpg"
+  },
+  {
+   "id": "sc-myth-01b",
+   "type": "storycard",
+   "order": 5,
+   "series": "Myth or fact",
+   "title": "Thicker oil (answer)",
+   "image": "media/stories/myth-01b.jpg",
+   "file": "thebian-story-myth-01b.jpg"
+  },
+  {
+   "id": "sc-myth-02a",
+   "type": "storycard",
+   "order": 6,
+   "series": "Myth or fact",
+   "title": "Can't switch from synthetic (question)",
+   "image": "media/stories/myth-02a.jpg",
+   "file": "thebian-story-myth-02a.jpg"
+  },
+  {
+   "id": "sc-myth-02b",
+   "type": "storycard",
+   "order": 7,
+   "series": "Myth or fact",
+   "title": "Can't switch (answer)",
+   "image": "media/stories/myth-02b.jpg",
+   "file": "thebian-story-myth-02b.jpg"
+  },
+  {
+   "id": "sc-myth-03a",
+   "type": "storycard",
+   "order": 8,
+   "series": "Myth or fact",
+   "title": "Higher octane = more power (question)",
+   "image": "media/stories/myth-03a.jpg",
+   "file": "thebian-story-myth-03a.jpg"
+  },
+  {
+   "id": "sc-myth-03b",
+   "type": "storycard",
+   "order": 9,
+   "series": "Myth or fact",
+   "title": "Higher octane (answer)",
+   "image": "media/stories/myth-03b.jpg",
+   "file": "thebian-story-myth-03b.jpg"
+  },
+  {
+   "id": "sc-label-01",
+   "type": "storycard",
+   "order": 10,
+   "series": "Read the label",
+   "title": "What API SQ means",
+   "image": "media/stories/label-01.jpg",
+   "file": "thebian-story-label-01.jpg"
+  },
+  {
+   "id": "sc-label-02",
+   "type": "storycard",
+   "order": 11,
+   "series": "Read the label",
+   "title": "What ACEA A3/B4 means",
+   "image": "media/stories/label-02.jpg",
+   "file": "thebian-story-label-02.jpg"
+  },
+  {
+   "id": "sc-warn-01",
+   "type": "storycard",
+   "order": 12,
+   "series": "Warning signs",
+   "title": "Oil light came on",
+   "image": "media/stories/warn-01.jpg",
+   "file": "thebian-story-warn-01.jpg"
+  },
+  {
+   "id": "sc-warn-02",
+   "type": "storycard",
+   "order": 13,
+   "series": "Warning signs",
+   "title": "Knocking when you accelerate",
+   "image": "media/stories/warn-02.jpg",
+   "file": "thebian-story-warn-02.jpg"
+  },
+  {
+   "id": "sc-fuel-01",
+   "type": "storycard",
+   "order": 14,
+   "series": "Fuel 101",
+   "title": "What octane really is",
+   "image": "media/stories/fuel-01.jpg",
+   "file": "thebian-story-fuel-01.jpg"
+  },
+  {
+   "id": "sc-fuel-02",
+   "type": "storycard",
+   "order": 15,
+   "series": "Fuel 101",
+   "title": "Ethanol and your fuel",
+   "image": "media/stories/fuel-02.jpg",
+   "file": "thebian-story-fuel-02.jpg"
+  },
+  {
+   "id": "sc-fuel-03",
+   "type": "storycard",
+   "order": 16,
+   "series": "Fuel 101",
+   "title": "When to use a fuel system cleaner",
+   "image": "media/stories/fuel-03.jpg",
+   "file": "thebian-story-fuel-03.jpg"
+  },
+  {
+   "id": "sc-quiz-01a",
+   "type": "storycard",
+   "order": 17,
+   "series": "Quick quiz",
+   "title": "The W in 5W-40 (question)",
+   "image": "media/stories/quiz-01a.jpg",
+   "file": "thebian-story-quiz-01a.jpg"
+  },
+  {
+   "id": "sc-quiz-01b",
+   "type": "storycard",
+   "order": 18,
+   "series": "Quick quiz",
+   "title": "The W in 5W-40 (answer)",
+   "image": "media/stories/quiz-01b.jpg",
+   "file": "thebian-story-quiz-01b.jpg"
+  },
+  {
+   "id": "sc-quiz-02a",
+   "type": "storycard",
+   "order": 19,
+   "series": "Quick quiz",
+   "title": "Higher octane means (question)",
+   "image": "media/stories/quiz-02a.jpg",
+   "file": "thebian-story-quiz-02a.jpg"
+  },
+  {
+   "id": "sc-quiz-02b",
+   "type": "storycard",
+   "order": 20,
+   "series": "Quick quiz",
+   "title": "Higher octane means (answer)",
+   "image": "media/stories/quiz-02b.jpg",
+   "file": "thebian-story-quiz-02b.jpg"
+  },
+  {
+   "id": "sc-quiz-03a",
+   "type": "storycard",
+   "order": 21,
+   "series": "Quick quiz",
+   "title": "Fuel system cleaner interval (question)",
+   "image": "media/stories/quiz-03a.jpg",
+   "file": "thebian-story-quiz-03a.jpg"
+  },
+  {
+   "id": "sc-quiz-03b",
+   "type": "storycard",
+   "order": 22,
+   "series": "Quick quiz",
+   "title": "Fuel system cleaner interval (answer)",
+   "image": "media/stories/quiz-03b.jpg",
+   "file": "thebian-story-quiz-03b.jpg"
+  },
+  {
+   "id": "sc-ask-template",
+   "type": "storycard",
+   "order": 23,
+   "series": "Your questions",
+   "title": "You asked: template",
+   "image": "media/stories/ask-template.jpg",
+   "file": "thebian-story-ask-template.jpg"
   }
  ],
  "research": [
