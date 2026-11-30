@@ -319,6 +319,42 @@
    "download": "media/customer-review-bmw.mp4",
    "cover": "media/customer-review-bmw.jpg",
    "file": "thebian-customer-review-bmw.mp4"
+  },
+  {
+   "id": "e92-his-words",
+   "title": "His words. Not ours. (E92 customer chat)",
+   "status": "approved",
+   "created": "2026-12-01 01:20",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "16.0s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Trust: a real customer's message noticing VP on his third Dragy run, then his E92 on the road.",
+   "caption": "His words. Not ours.\n\nThird Dragy run, and he noticed the difference straight away. Real customer, real E92, running on VP Racing.\n\nWant the same in your car? DM us your car model and we will tell you exactly what it needs.\n\nSend this to the friend with an N54.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps for Instagram, 16.0s, -13.9 LUFS, peak -1.3 dB; no gaps"
+    },
+    {
+     "text": "Cuts on the beat; music dims under the engine on both pulls"
+    },
+    {
+     "text": "Rear/front shots steadied; colour matched across all shots"
+    },
+    {
+     "text": "Confirm the customer is happy for his chat to be shown (name is blurred)",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-01 01:20",
+     "text": "Approved by you after 14 previews; scheduled for Mon 7 Dec"
+    }
+   ],
+   "video": "media/e92-his-words.mp4",
+   "download": "media/e92-his-words.mp4",
+   "cover": "media/e92-his-words.jpg",
+   "file": "thebian-e92-his-words.mp4"
   }
  ],
  "metrics": [
@@ -447,12 +483,12 @@
    "type": "schedule",
    "order": 5,
    "date": "Mon 7 Dec",
-   "detail": "Client car · from Sat 5 Dec shoot",
-   "kind": "client",
-   "title": "New client car",
+   "detail": "Customer proof · Reel · E92",
+   "kind": "proof",
+   "title": "His words. Not ours.",
    "done": false,
-   "footage": "Needs Sat 5 Dec shoot",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "contentId": "e92-his-words"
   },
   {
    "id": "d06",
