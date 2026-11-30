@@ -286,6 +286,39 @@
    "download": "media/m5-powerboost.mp4",
    "cover": "media/m5-powerboost.jpg",
    "file": "thebian-m5-powerboost-1080p60.mp4"
+  },
+  {
+   "id": "customer-review-bmw",
+   "title": "His BMW. His words. (customer review)",
+   "status": "approved",
+   "created": "2026-11-30 18:30",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "12.2s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Trust: a real customer's own voice note about VP Street Legal 10W-40, over his BMW.",
+   "caption": "His BMW. His words.\n\nA real customer's voice note after running VP Street Legal 10W-40 in his BMW. No script, just his own review.\n\nRunning a BMW? DM us your model and we will tell you exactly what it needs.\n\nSend this to the friend with an E36.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840, 60fps, 12.2s; -15 LUFS; no audio gaps, no frozen frames"
+    },
+    {
+     "text": "Your edit, kept as it is"
+    },
+    {
+     "text": "Confirm the customer is happy to have his voice note posted",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-11-30 18:30",
+     "text": "Added by you; scheduled for Sun 6 Dec"
+    }
+   ],
+   "video": "media/customer-review-bmw.mp4",
+   "download": "media/customer-review-bmw.mp4",
+   "cover": "media/customer-review-bmw.jpg",
+   "file": "thebian-customer-review-bmw.mp4"
   }
  ],
  "metrics": [
@@ -402,12 +435,12 @@
    "type": "schedule",
    "order": 4,
    "date": "Sun 6 Dec",
-   "detail": "Photo/carousel · needs product + delivery photos",
-   "kind": "sales",
-   "title": "How to order",
+   "detail": "Customer review · Reel · 10W-40",
+   "kind": "proof",
+   "title": "His BMW. His words.",
    "done": false,
-   "footage": "Needs photos",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "contentId": "customer-review-bmw"
   },
   {
    "id": "d05",
@@ -450,11 +483,11 @@
    "type": "schedule",
    "order": 8,
    "date": "Sun 13 Dec",
-   "detail": "Repost a customer's photo or story (with permission)",
-   "kind": "community",
-   "title": "Customer repost",
+   "detail": "Photo/carousel · needs product + delivery photos",
+   "kind": "sales",
+   "title": "How to order",
    "done": false,
-   "footage": "Pick a customer post",
+   "footage": "Needs photos",
    "time": "6:00 PM"
   },
   {
