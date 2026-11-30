@@ -720,6 +720,66 @@
    "title": "Share rate",
    "goal": "1%",
    "now": "0.3-0.4%"
+  },
+  {
+   "id": "s1",
+   "type": "story",
+   "order": 1,
+   "time": "9:00 AM",
+   "title": "Out for delivery",
+   "detail": "Photo or 5-second clip of today's orders or a bottle on the shelf. Text: \"Delivering today. DM to order.\""
+  },
+  {
+   "id": "s2",
+   "type": "story",
+   "order": 2,
+   "time": "3:00 PM",
+   "title": "Ask us",
+   "detail": "Question or poll sticker: \"Which oil is in your car?\" or \"Send your Ask Thebian question\". Good answers become episodes."
+  },
+  {
+   "id": "s3",
+   "type": "story",
+   "order": 3,
+   "time": "6:00 PM",
+   "title": "Share the reel",
+   "detail": "On post days, share the new reel to your Story with \"New\". On other days, repost a client car or a customer's story."
+  },
+  {
+   "id": "s4",
+   "type": "story",
+   "order": 4,
+   "time": "9:00 PM",
+   "title": "Proof",
+   "detail": "A delivery handover, a happy customer message (with permission) or a car being filled. Real, quick, no editing needed."
+  },
+  {
+   "id": "hl1",
+   "type": "highlight",
+   "order": 1,
+   "title": "Order",
+   "detail": "How to order, delivery areas, phone numbers"
+  },
+  {
+   "id": "hl2",
+   "type": "highlight",
+   "order": 2,
+   "title": "Clients",
+   "detail": "Every client car on VP"
+  },
+  {
+   "id": "hl3",
+   "type": "highlight",
+   "order": 3,
+   "title": "Ask Thebian",
+   "detail": "All episodes and your answers"
+  },
+  {
+   "id": "hl4",
+   "type": "highlight",
+   "order": 4,
+   "title": "Products",
+   "detail": "One story per product with its label"
   }
  ],
  "research": [
@@ -969,6 +1029,12 @@
    "order": 9,
    "source": "Your Instagram insights, 30 Nov",
    "text": "Followers are most active 6-9 PM, peaking Wednesday, Friday and Saturday; 3 PM is nearly as strong. Quietest 3-6 AM. Post at 6 PM."
+  },
+  {
+   "id": "i10",
+   "order": 10,
+   "source": "Dash Social, ContentStudio (2026)",
+   "text": "Stories: 3-5 a day, spread out, not posted all at once. 4 slots: 9 AM, 3 PM, 6 PM, 9 PM."
   }
  ]
 }

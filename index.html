@@ -250,6 +250,8 @@ function home(){
 function calendar(){
   const sch=by('schedule');const weeks=[...new Set(sch.map(weekOf))];
   return `<div class="box list">${weeks.map(w=>`<div class="wk">Week of ${esc(w)}</div>`+sch.filter(p=>weekOf(p)===w).map(schedRow).join('')).join('')}</div>
+   <div class="sect">Stories: every day</div><div class="box list">${by('story').map(p=>`<div class="row"><span class="st" style="min-width:64px;color:var(--mute)">${esc(p.time)}</span><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div></div>`).join('')}</div>
+   <div class="sect">Story highlights</div><div class="box list">${by('highlight').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div></div>`).join('')}</div>
    <div class="sect">Content mix</div><div class="box list">${by('mix').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div><b>${esc(p.share)}</b></div>`).join('')}</div>`;
 }
 function post(c){
