@@ -353,9 +353,9 @@
   },
   {
    "id": "post-time",
-   "title": "Evening 8 PM vs lunch 1 PM",
-   "hypothesis": "Lebanese followers scroll most after work; 8 PM posts should beat 1 PM posts on views in the first 24 hours.",
-   "method": "Client-car reels, proof and sales posts go out at 8 PM. Ask Thebian goes out at 1 PM. Compare views and watch time after 24 hours; switch everything to the winner after 4 weeks.",
+   "title": "6 PM vs 3 PM",
+   "hypothesis": "Your Instagram followers are most active 6-9 PM (Wed, Fri, Sat). Posting at 6 PM puts the reel in front of them as the peak starts.",
+   "method": "Client-car reels, proof and sales posts at 6 PM. Ask Thebian at 3 PM, your second-highest hour. Compare views and shares after 24 hours; after 4 weeks, move everything to the winner.",
    "metric": "Views and shares in the first 24 hours",
    "status": "Running from 30 Nov"
   }
@@ -371,7 +371,7 @@
    "title": "Every car here runs on VP",
    "done": false,
    "contentId": "clients-montage",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d02",
@@ -383,7 +383,7 @@
    "title": "Ask Thebian 02: Fuel System Cleaner",
    "done": false,
    "contentId": "ask-03-fuelsystemcleaner",
-   "time": "1:00 PM"
+   "time": "3:00 PM"
   },
   {
    "id": "d03",
@@ -395,7 +395,7 @@
    "title": "C43 AMG",
    "done": false,
    "contentId": "c43-powerboost",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d04",
@@ -407,7 +407,7 @@
    "title": "How to order",
    "done": false,
    "footage": "Needs photos",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d05",
@@ -419,7 +419,7 @@
    "title": "New client car",
    "done": false,
    "footage": "Needs Sat 5 Dec shoot",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d06",
@@ -431,7 +431,7 @@
    "title": "Ask Thebian 03: Octanium",
    "done": false,
    "contentId": "ask-04-octanium",
-   "time": "1:00 PM"
+   "time": "3:00 PM"
   },
   {
    "id": "d07",
@@ -443,7 +443,7 @@
    "title": "M5",
    "done": false,
    "contentId": "m5-powerboost",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d08",
@@ -455,7 +455,7 @@
    "title": "Customer repost",
    "done": false,
    "footage": "Pick a customer post",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d09",
@@ -467,7 +467,7 @@
    "title": "New client car",
    "done": false,
    "footage": "Needs Sat 12 Dec shoot",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d10",
@@ -479,7 +479,7 @@
    "title": "Ask Thebian 04: 10W-40",
    "done": false,
    "contentId": "ask-05-10w40",
-   "time": "1:00 PM"
+   "time": "3:00 PM"
   },
   {
    "id": "d11",
@@ -491,7 +491,7 @@
    "title": "Delivery proof",
    "done": false,
    "footage": "Needs delivery clips",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d12",
@@ -503,7 +503,7 @@
    "title": "Traffic test: day 0",
    "done": false,
    "footage": "Needs traffic test day 0",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d13",
@@ -515,7 +515,7 @@
    "title": "New client car",
    "done": false,
    "footage": "Needs Sat 19 Dec shoot",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d14",
@@ -527,7 +527,7 @@
    "title": "Ask Thebian 05: Power Boost",
    "done": false,
    "contentId": "ask-02-powerboost",
-   "time": "1:00 PM"
+   "time": "3:00 PM"
   },
   {
    "id": "d15",
@@ -539,7 +539,7 @@
    "title": "New client car",
    "done": false,
    "footage": "Needs Sat 19 Dec shoot",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d16",
@@ -551,7 +551,7 @@
    "title": "How to order",
    "done": false,
    "footage": "Needs photos",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "d17",
@@ -563,7 +563,7 @@
    "title": "Ask Thebian 06: 5W-40",
    "done": false,
    "contentId": "ask-06-5w40",
-   "time": "1:00 PM"
+   "time": "3:00 PM"
   },
   {
    "id": "d18",
@@ -575,7 +575,7 @@
    "title": "2026 recap: all your client cars",
    "done": false,
    "footage": "Edit from existing footage",
-   "time": "8:00 PM"
+   "time": "6:00 PM"
   },
   {
    "id": "c1",
@@ -967,8 +967,8 @@
   {
    "id": "i9",
    "order": 9,
-   "source": "Sprout Social, Metricool, Buffer, Meltwater (2026)",
-   "text": "Studies disagree, but Middle East Reels peak around 7-9 PM and TikTok peaks around 8 PM. Default: post at 8 PM Beirut time. Avoid 2-6 AM."
+   "source": "Your Instagram insights, 30 Nov",
+   "text": "Followers are most active 6-9 PM, peaking Wednesday, Friday and Saturday; 3 PM is nearly as strong. Quietest 3-6 AM. Post at 6 PM."
   }
  ]
 }
