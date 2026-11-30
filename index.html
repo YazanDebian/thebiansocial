@@ -221,7 +221,7 @@ function schedRow(p){
   const [wd,dd]=String(p.date||'').split(' ');
   const st=p.done?'<span class="st ok">Posted</span>':(p.footage?`<span class="st warn">${esc(p.footage)}</span>`:(p.contentId?'<span class="st ok">Ready</span>':'<span class="st">Planned</span>'));
   return `<div class="row ${p.done?'done':''}" data-open="${esc(p.id)}"><div class="date"><b>${esc(dd||'')}</b><small>${esc(wd||'')}</small></div><div class="mini ${p.footage&&!p.contentId?'need':''}">${thumbOf(p)}</div>
-   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${p.time?`<span class="st">${esc(p.time)}</span>`:''}${st}</small></div>
+   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${p.time?`<span class="st" style="color:var(--mute);margin-right:8px">${esc(p.time)}</span>`:''}${st}</small></div>
    <input type="checkbox" class="chk" data-p="${esc(p.id)}" ${p.done?'checked':''} aria-label="Posted"></div>`;
 }
 function weekOf(p){const n=parseInt(String(p.date||'').split(' ')[1])||0;const m=String(p.date||'').split(' ')[2]||'';return m==='Nov'?'30 Nov':(n<=6?'30 Nov':n<=13?'7 Dec':n<=20?'14 Dec':n<=27?'21 Dec':'28 Dec')}
