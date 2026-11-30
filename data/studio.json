@@ -725,61 +725,211 @@
    "id": "s1",
    "type": "story",
    "order": 1,
-   "time": "9:00 AM",
-   "title": "Out for delivery",
-   "detail": "Photo or 5-second clip of today's orders or a bottle on the shelf. Text: \"Delivering today. DM to order.\""
+   "time": "Mon",
+   "title": "Oil 101",
+   "detail": "One card explaining one oil basic. Bold keyword, one line, a bottle in the shot."
   },
   {
    "id": "s2",
    "type": "story",
    "order": 2,
-   "time": "3:00 PM",
-   "title": "Ask us",
-   "detail": "Question or poll sticker: \"Which oil is in your car?\" or \"Send your Ask Thebian question\". Good answers become episodes."
+   "time": "Tue",
+   "title": "Myth or fact",
+   "detail": "One common belief, then the answer on the next story. Use the quiz sticker."
   },
   {
    "id": "s3",
    "type": "story",
    "order": 3,
-   "time": "6:00 PM",
-   "title": "Share the reel",
-   "detail": "On post days, share the new reel to your Story with \"New\". On other days, repost a client car or a customer's story."
+   "time": "Wed",
+   "title": "Read the label",
+   "detail": "Close-up of a VP bottle; circle one spec (API SN, ACEA A3/B4) and say what it means in one line."
   },
   {
    "id": "s4",
    "type": "story",
    "order": 4,
-   "time": "9:00 PM",
-   "title": "Proof",
-   "detail": "A delivery handover, a happy customer message (with permission) or a car being filled. Real, quick, no editing needed."
+   "time": "Thu",
+   "title": "Warning signs",
+   "detail": "One symptom your car shows (knocking, smoke, oil light) and what it usually means. End with: \"DM us your car model.\""
+  },
+  {
+   "id": "s5",
+   "type": "story",
+   "order": 5,
+   "time": "Fri",
+   "title": "Fuel 101",
+   "detail": "One fuel fact: what octane is, why higher octane prevents knock, when an additive helps."
+  },
+  {
+   "id": "s6",
+   "type": "story",
+   "order": 6,
+   "time": "Sat",
+   "title": "Quick quiz",
+   "detail": "One question with the quiz sticker, answer revealed the next morning."
+  },
+  {
+   "id": "s7",
+   "type": "story",
+   "order": 7,
+   "time": "Sun",
+   "title": "Your questions",
+   "detail": "Answer one DM or comment in a story. The best ones become Ask Thebian episodes."
+  },
+  {
+   "id": "sb1",
+   "type": "storyidea",
+   "order": 1,
+   "series": "Oil 101",
+   "title": "What 5W-40 means",
+   "detail": "The first number is cold flow, the second is thickness when hot.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb2",
+   "type": "storyidea",
+   "order": 2,
+   "series": "Oil 101",
+   "title": "Synthetic vs synthetic blend",
+   "detail": "Full synthetic vs blend in one line each; who each one suits.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb3",
+   "type": "storyidea",
+   "order": 3,
+   "series": "Oil 101",
+   "title": "How to check your oil",
+   "detail": "Engine off, on flat ground; pull, wipe, dip again, read between the marks.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb4",
+   "type": "storyidea",
+   "order": 4,
+   "series": "Oil 101",
+   "title": "Why oil gets dark",
+   "detail": "Dark oil is doing its job of carrying dirt; the change interval matters more than the colour.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb5",
+   "type": "storyidea",
+   "order": 5,
+   "series": "Myth or fact",
+   "title": "\"Thicker oil is always better\"",
+   "detail": "Answer: use the grade your owner's manual allows.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb6",
+   "type": "storyidea",
+   "order": 6,
+   "series": "Myth or fact",
+   "title": "\"You can't switch to synthetic later\"",
+   "detail": "Answer: you can, as long as the grade and spec match your manual.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb7",
+   "type": "storyidea",
+   "order": 7,
+   "series": "Myth or fact",
+   "title": "\"Higher octane gives every car more power\"",
+   "detail": "Answer: only engines that need it or are tuned benefit.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb8",
+   "type": "storyidea",
+   "order": 8,
+   "series": "Read the label",
+   "title": "API SN / SQ",
+   "detail": "What the API rating on the bottle means.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb9",
+   "type": "storyidea",
+   "order": 9,
+   "series": "Read the label",
+   "title": "ACEA A3/B4",
+   "detail": "Why European cars ask for this spec.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb10",
+   "type": "storyidea",
+   "order": 10,
+   "series": "Warning signs",
+   "title": "Oil light on",
+   "detail": "Pull over and check the level; never keep driving with it on.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb11",
+   "type": "storyidea",
+   "order": 11,
+   "series": "Warning signs",
+   "title": "Knocking under load",
+   "detail": "Often low octane or carbon build-up; an octane booster or cleaner may help.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb12",
+   "type": "storyidea",
+   "order": 12,
+   "series": "Fuel 101",
+   "title": "What octane actually is",
+   "detail": "Resistance to knock, not energy content.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb13",
+   "type": "storyidea",
+   "order": 13,
+   "series": "Fuel 101",
+   "title": "Ethanol in fuel",
+   "detail": "What ethanol does to fuel systems and why treatment helps stored cars.",
+   "kind": "ask"
+  },
+  {
+   "id": "sb14",
+   "type": "storyidea",
+   "order": 14,
+   "series": "Fuel 101",
+   "title": "When to use a fuel system cleaner",
+   "detail": "Rough idle, higher fuel use, every 8,000 km as the bottle says.",
+   "kind": "ask"
   },
   {
    "id": "hl1",
    "type": "highlight",
    "order": 1,
-   "title": "Order",
-   "detail": "How to order, delivery areas, phone numbers"
+   "title": "Oil 101",
+   "detail": "All the oil basics"
   },
   {
    "id": "hl2",
    "type": "highlight",
    "order": 2,
-   "title": "Clients",
-   "detail": "Every client car on VP"
+   "title": "Myth or fact",
+   "detail": "Every myth answered"
   },
   {
    "id": "hl3",
    "type": "highlight",
    "order": 3,
-   "title": "Ask Thebian",
-   "detail": "All episodes and your answers"
+   "title": "Read the label",
+   "detail": "Specs explained"
   },
   {
    "id": "hl4",
    "type": "highlight",
    "order": 4,
-   "title": "Products",
-   "detail": "One story per product with its label"
+   "title": "Ask Thebian",
+   "detail": "Episodes and your questions"
   }
  ],
  "research": [
@@ -1034,7 +1184,7 @@
    "id": "i10",
    "order": 10,
    "source": "Dash Social, ContentStudio (2026)",
-   "text": "Stories: 3-5 a day, spread out, not posted all at once. 4 slots: 9 AM, 3 PM, 6 PM, 9 PM."
+   "text": "Stories are for quick lessons too small for a reel: one educational story a day, saved into highlights. 3-5 stories a day, spread out."
   }
  ]
 }
