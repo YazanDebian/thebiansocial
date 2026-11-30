@@ -221,7 +221,7 @@ function schedRow(p){
   const [wd,dd]=String(p.date||'').split(' ');
   const st=p.done?'<span class="st ok">Posted</span>':(p.footage?`<span class="st warn">${esc(p.footage)}</span>`:(p.contentId?'<span class="st ok">Ready</span>':'<span class="st">Planned</span>'));
   return `<div class="row ${p.done?'done':''}" data-open="${esc(p.id)}"><div class="date"><b>${esc(dd||'')}</b><small>${esc(wd||'')}</small></div><div class="mini ${p.footage&&!p.contentId?'need':''}">${thumbOf(p)}</div>
-   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${st}</small></div>
+   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${p.time?`<span class="st">${esc(p.time)}</span>`:''}${st}</small></div>
    <input type="checkbox" class="chk" data-p="${esc(p.id)}" ${p.done?'checked':''} aria-label="Posted"></div>`;
 }
 function weekOf(p){const n=parseInt(String(p.date||'').split(' ')[1])||0;const m=String(p.date||'').split(' ')[2]||'';return m==='Nov'?'30 Nov':(n<=6?'30 Nov':n<=13?'7 Dec':n<=20?'14 Dec':n<=27?'21 Dec':'28 Dec')}
@@ -229,7 +229,7 @@ function home(){
   const sch=by('schedule'),n=sch.find(p=>!p.done),c=n&&n.contentId?cById(n.contentId):null;
   const v=c?safeUrl(c.video):'',pv=c?safeUrl(c.cover):'';
   const hero=n?`<section class="hero"><div class="thumb">${v?`<video src="${esc(v)}" ${pv?`poster="${esc(pv)}"`:''} controls playsinline preload="metadata"></video>`:''}</div>
-    <div><span class="k">${ic('calendar')} Up next · ${esc(n.date)}</span><h2>${esc(n.title)}</h2><div class="cappre">${esc(c?c.caption:(n.detail||''))}</div>
+    <div><span class="k">${ic('calendar')} Up next · ${esc(n.date)}${n.time?' · '+esc(n.time):''}</span><h2>${esc(n.title)}</h2><div class="cappre">${esc(c?c.caption:(n.detail||''))}</div>
     <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}<button class="btn g" data-tick="${esc(n.id)}">${ic('check')}Mark as posted</button></div></div></section>`:'';
   const left=sch.filter(p=>!p.done).length,shoots=by('shoot').filter(p=>!p.done).length;
   const doneN=sch.filter(p=>p.done).length,pct=sch.length?Math.round(doneN/sch.length*100):0;
@@ -315,7 +315,7 @@ function openSheet(id){
   const p=plan.find(x=>x.id===id);if(!p)return;
   const c=p.contentId?cById(p.contentId):null,v=c?safeUrl(c.video):'',pv=c?safeUrl(c.cover):'';
   $('#sheet').innerHTML=`<div class="grab"></div>${v?`<div class="thumb"><video src="${esc(v)}" ${pv?`poster="${esc(pv)}"`:''} controls playsinline preload="metadata"></video></div>`:''}
-   <span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span><span class="st">${esc(p.date)}</span>
+   <span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span><span class="st">${esc(p.date)}${p.time?' · '+esc(p.time):''}</span>
    <h3 style="font-size:20px;margin:8px 0 4px">${esc(p.title)}</h3>
    ${c?`<div class="igbar"><div class="mark">T</div><b>thebian.oils</b></div><div class="cap">${esc(c.caption)}</div>`:`<div class="rt"><small>${esc(p.footage||p.detail||'')}</small></div>`}
    <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}${p.done?'':`<button class="btn g" data-tick="${esc(p.id)}">${ic('check')}Mark as posted</button>`}<button class="btn g" data-close="1">Close</button></div>`;

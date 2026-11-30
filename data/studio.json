@@ -350,6 +350,14 @@
    "metric": "Share rate (shares / views)",
    "status": "Running",
    "title": "A reason to send in every caption"
+  },
+  {
+   "id": "post-time",
+   "title": "Evening 8 PM vs lunch 1 PM",
+   "hypothesis": "Lebanese followers scroll most after work; 8 PM posts should beat 1 PM posts on views in the first 24 hours.",
+   "method": "Client-car reels, proof and sales posts go out at 8 PM. Ask Thebian goes out at 1 PM. Compare views and watch time after 24 hours; switch everything to the winner after 4 weeks.",
+   "metric": "Views and shares in the first 24 hours",
+   "status": "Running from 30 Nov"
   }
  ],
  "plan": [
@@ -362,7 +370,8 @@
    "kind": "client",
    "title": "Every car here runs on VP",
    "done": false,
-   "contentId": "clients-montage"
+   "contentId": "clients-montage",
+   "time": "8:00 PM"
   },
   {
    "id": "d02",
@@ -373,7 +382,8 @@
    "kind": "ask",
    "title": "Ask Thebian 02: Fuel System Cleaner",
    "done": false,
-   "contentId": "ask-03-fuelsystemcleaner"
+   "contentId": "ask-03-fuelsystemcleaner",
+   "time": "1:00 PM"
   },
   {
    "id": "d03",
@@ -384,7 +394,8 @@
    "kind": "client",
    "title": "C43 AMG",
    "done": false,
-   "contentId": "c43-powerboost"
+   "contentId": "c43-powerboost",
+   "time": "8:00 PM"
   },
   {
    "id": "d04",
@@ -395,7 +406,8 @@
    "kind": "sales",
    "title": "How to order",
    "done": false,
-   "footage": "Needs photos"
+   "footage": "Needs photos",
+   "time": "8:00 PM"
   },
   {
    "id": "d05",
@@ -406,7 +418,8 @@
    "kind": "client",
    "title": "New client car",
    "done": false,
-   "footage": "Needs Sat 5 Dec shoot"
+   "footage": "Needs Sat 5 Dec shoot",
+   "time": "8:00 PM"
   },
   {
    "id": "d06",
@@ -417,7 +430,8 @@
    "kind": "ask",
    "title": "Ask Thebian 03: Octanium",
    "done": false,
-   "contentId": "ask-04-octanium"
+   "contentId": "ask-04-octanium",
+   "time": "1:00 PM"
   },
   {
    "id": "d07",
@@ -428,7 +442,8 @@
    "kind": "client",
    "title": "M5",
    "done": false,
-   "contentId": "m5-powerboost"
+   "contentId": "m5-powerboost",
+   "time": "8:00 PM"
   },
   {
    "id": "d08",
@@ -439,7 +454,8 @@
    "kind": "community",
    "title": "Customer repost",
    "done": false,
-   "footage": "Pick a customer post"
+   "footage": "Pick a customer post",
+   "time": "8:00 PM"
   },
   {
    "id": "d09",
@@ -450,7 +466,8 @@
    "kind": "client",
    "title": "New client car",
    "done": false,
-   "footage": "Needs Sat 12 Dec shoot"
+   "footage": "Needs Sat 12 Dec shoot",
+   "time": "8:00 PM"
   },
   {
    "id": "d10",
@@ -461,7 +478,8 @@
    "kind": "ask",
    "title": "Ask Thebian 04: 10W-40",
    "done": false,
-   "contentId": "ask-05-10w40"
+   "contentId": "ask-05-10w40",
+   "time": "1:00 PM"
   },
   {
    "id": "d11",
@@ -472,7 +490,8 @@
    "kind": "proof",
    "title": "Delivery proof",
    "done": false,
-   "footage": "Needs delivery clips"
+   "footage": "Needs delivery clips",
+   "time": "8:00 PM"
   },
   {
    "id": "d12",
@@ -483,7 +502,8 @@
    "kind": "proof",
    "title": "Traffic test: day 0",
    "done": false,
-   "footage": "Needs traffic test day 0"
+   "footage": "Needs traffic test day 0",
+   "time": "8:00 PM"
   },
   {
    "id": "d13",
@@ -494,7 +514,8 @@
    "kind": "client",
    "title": "New client car",
    "done": false,
-   "footage": "Needs Sat 19 Dec shoot"
+   "footage": "Needs Sat 19 Dec shoot",
+   "time": "8:00 PM"
   },
   {
    "id": "d14",
@@ -505,7 +526,8 @@
    "kind": "ask",
    "title": "Ask Thebian 05: Power Boost",
    "done": false,
-   "contentId": "ask-02-powerboost"
+   "contentId": "ask-02-powerboost",
+   "time": "1:00 PM"
   },
   {
    "id": "d15",
@@ -516,7 +538,8 @@
    "kind": "client",
    "title": "New client car",
    "done": false,
-   "footage": "Needs Sat 19 Dec shoot"
+   "footage": "Needs Sat 19 Dec shoot",
+   "time": "8:00 PM"
   },
   {
    "id": "d16",
@@ -527,7 +550,8 @@
    "kind": "sales",
    "title": "How to order",
    "done": false,
-   "footage": "Needs photos"
+   "footage": "Needs photos",
+   "time": "8:00 PM"
   },
   {
    "id": "d17",
@@ -538,7 +562,8 @@
    "kind": "ask",
    "title": "Ask Thebian 06: 5W-40",
    "done": false,
-   "contentId": "ask-06-5w40"
+   "contentId": "ask-06-5w40",
+   "time": "1:00 PM"
   },
   {
    "id": "d18",
@@ -549,7 +574,8 @@
    "kind": "client",
    "title": "2026 recap: all your client cars",
    "done": false,
-   "footage": "Edit from existing footage"
+   "footage": "Edit from existing footage",
+   "time": "8:00 PM"
   },
   {
    "id": "c1",
@@ -937,6 +963,12 @@
    "order": 8,
    "source": "C43 audio cut-out, 28 Nov",
    "text": "Heavy files (85 Mbps) stall on phones: deliver 1080p or ~30 Mbps 4K"
+  },
+  {
+   "id": "i9",
+   "order": 9,
+   "source": "Sprout Social, Metricool, Buffer, Meltwater (2026)",
+   "text": "Studies disagree, but Middle East Reels peak around 7-9 PM and TikTok peaks around 8 PM. Default: post at 8 PM Beirut time. Avoid 2-6 AM."
   }
  ]
 }
