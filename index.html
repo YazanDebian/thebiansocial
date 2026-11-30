@@ -420,7 +420,7 @@ document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-tick]');if(t){upd('plan/'+t.dataset.tick,{done:true,updated:now()});closeSheet();if(VW)vwClose();return}
   const o=e.target.closest('[data-open]');if(o&&!e.target.closest('input')){const pp=plan.find(x=>x.id===o.dataset.open);if(pp&&pp.contentId&&cById(pp.contentId)){vwOpen({kind:'reel',id:pp.contentId});return}openSheet(o.dataset.open);return}
   const d=e.target.closest('button[data-d]');if(d){upd('plan/'+d.dataset.p,{decision:d.dataset.d,updated:now()});return}
-  const sd=e.target.closest('[data-sdl]');if(sd){const it=plan.find(x=>x.id===sd.dataset.sdl);if(it){const u=safeUrl(it.image);try{const dl=await claude.use('downloads');const blob=await (await fetch(u)).blob();await dl.save({filename:it.file,data:blob});toast('Saved')}catch(err){toast('Could not download, try again')}}return}
+  const sd=e.target.closest('[data-sdl]');if(sd){const it=plan.find(x=>x.id===sd.dataset.sdl);if(it){const u=safeUrl(it.download||it.image);try{const dl=await claude.use('downloads');const blob=await (await fetch(u)).blob();await dl.save({filename:it.file,data:blob});toast('Saved')}catch(err){toast('Could not download, try again')}}return}
   const b=e.target.closest('button[data-a]');if(!b)return;
   const id=b.dataset.id,a=b.dataset.a,c=cById(id);
   const note=txt=>({notes:[...((c&&c.notes)||[]),{at:now(),text:txt}],updated:now()});
