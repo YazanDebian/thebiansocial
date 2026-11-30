@@ -271,7 +271,7 @@ function home(){
   const v=c?safeUrl(c.video):'',pv=c?safeUrl(c.cover):'';
   const hero=n?`<section class="hero">${c&&v?reelThumb(c):'<div class="thumb"></div>'}
     <div><span class="k">${ic('calendar')} Up next · ${esc(n.date)}${n.time?' · '+esc(n.time):''}</span><h2>${esc(n.title)}</h2><div class="cappre">${esc(c?c.caption:(n.detail||''))}</div>
-    <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}<button class="btn g" data-tick="${esc(n.id)}">${ic('check')}Mark as posted</button></div></div></section>`:'';
+    <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download in Claude</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}<button class="btn g" data-tick="${esc(n.id)}">${ic('check')}Mark as posted</button></div></div></section>`:'';
   const left=sch.filter(p=>!p.done).length,shoots=by('shoot').filter(p=>!p.done).length;
   const doneN=sch.filter(p=>p.done).length,pct=sch.length?Math.round(doneN/sch.length*100):0;
   const ring=`<div class="box ringwrap"><div class="ring" style="--p:${pct}"><b>${pct}%</b></div><div><b style="font-size:17px">December plan</b><div class="rt"><small>${doneN} of ${sch.length} posts live · ${sch.filter(p=>!p.done&&p.contentId).length} ready to go</small></div>${strip(sch)}</div></div>`;
@@ -293,6 +293,8 @@ function calendar(){
   return `<div class="box list">${weeks.map(w=>`<div class="wk">Week of ${esc(w)}</div>`+sch.filter(p=>weekOf(p)===w).map(schedRow).join('')).join('')}</div>
    <div class="sect">Content mix</div><div class="box list">${by('mix').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div><b>${esc(p.share)}</b></div>`).join('')}</div>`;
 }
+const CLAUDE_URL='https://claude.ai/code/session_01LGtsrsPA2P8JNVfXk9d6Gs';
+function openClaude(){const l=document.createElement('a');l.href=CLAUDE_URL;l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove()}
 let storyFilter='All';
 const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function stories(){
@@ -316,13 +318,13 @@ function vwDraw(){
     el.innerHTML=`<div class="vtop"><div class="bars">${list.map((_,k)=>`<i class="${k<i?'full':k===i?'cur':''}"></i>`).join('')}</div>
       <div class="vhead"><div><small>${esc(c.series)} · ${i+1} of ${list.length}</small><b>${esc(c.title)}</b></div><button class="vx" data-vclose aria-label="Close">${ic('x')}</button></div></div>
       <div class="vstage"><img src="${esc(safeUrl(c.image))}" alt="${esc(c.title)}"><button class="vnav l" data-vstep="-1" aria-label="Previous"></button><button class="vnav r" data-vstep="1" aria-label="Next"></button></div>
-      <div class="vbar"><button class="btn" data-sdl="${esc(c.id)}">${ic('down')}Download</button></div>`;
+      <div class="vbar"><button class="btn" data-sdl="${esc(c.id)}">${ic('down')}Download in Claude</button></div>`;
   } else {
     const c=cById(VW.id);if(!c)return vwClose();const pl=plan.find(p=>p.contentId===c.id&&p.type==='schedule');
     el.innerHTML=`<div class="vtop"><div class="vhead"><div><small>${pl?esc(pl.date)+(pl.time?' · '+esc(pl.time):''):esc(labels[c.status]||'')}</small><b>${esc(c.title)}</b></div><button class="vx" data-vclose aria-label="Close">${ic('x')}</button></div></div>
       <div class="vstage"><video src="${esc(safeUrl(c.video))}" poster="${esc(safeUrl(c.cover))}" playsinline controls autoplay preload="auto"></video></div>
       <div class="vcap"><div class="igh"><span class="av">T</span><b>thebian.oils</b></div><div class="ctext">${esc(c.caption)}</div></div>
-      <div class="vbar">${c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download</button>`:''}<button class="btn g dark" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>${pl&&!pl.done?`<button class="btn g dark" data-tick="${esc(pl.id)}">${ic('check')}Posted</button>`:''}</div>`;
+      <div class="vbar">${c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download in Claude</button>`:''}<button class="btn g dark" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>${pl&&!pl.done?`<button class="btn g dark" data-tick="${esc(pl.id)}">${ic('check')}Posted</button>`:''}</div>`;
   }
 }
 function vwStep(d){if(!VW||VW.kind!=='story')return;const n=VW.i+d;if(n<0)return;if(n>=VW.list.length)return vwClose();VW.i=n;vwDraw()}
@@ -332,7 +334,7 @@ function post(c){
   const last=(c.notes||[]).slice(-1)[0];
   const acts=c.status==='posted'?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:
    `${c.status!=='approved'?`<button class="btn" data-a="approve" data-id="${esc(c.id)}">${ic('check')}Approve</button>`:`<button class="btn" data-a="posted" data-id="${esc(c.id)}">${ic('check')}Mark as posted</button>`}
-    ${c&&c.download?`<button class="btn g" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button><button class="btn r" data-a="revise" data-id="${esc(c.id)}">Request changes</button>`;
+    ${c&&c.download?`<button class="btn g" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download in Claude</button>`:''}<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button><button class="btn r" data-a="revise" data-id="${esc(c.id)}">Request changes</button>`;
   return `<article class="box post">${v?reelThumb(c):'<div class="thumb"></div>'}<div>
    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><h3>${esc(c.title)}</h3><span class="pill s-${esc(c.status)}">${esc(labels[c.status]||c.status)}</span></div>
    <div class="rt"><small>${esc(c.format)} · ${esc(c.length)} · ${esc(c.platforms)}</small></div>
@@ -392,7 +394,7 @@ function openSheet(id){
    <span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span><span class="st">${esc(p.date)}${p.time?' · '+esc(p.time):''}</span>
    <h3 style="font-size:20px;margin:8px 0 4px">${esc(p.title)}</h3>
    ${c?`<div class="igbar"><div class="mark">T</div><b>thebian.oils</b></div><div class="cap">${esc(c.caption)}</div>`:`<div class="rt"><small>${esc(p.footage||p.detail||'')}</small></div>`}
-   <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download video</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}${p.done?'':`<button class="btn g" data-tick="${esc(p.id)}">${ic('check')}Mark as posted</button>`}<button class="btn g" data-close="1">Close</button></div>`;
+   <div class="btns">${c&&c.download?`<button class="btn" data-a="dl" data-id="${esc(c.id)}">${ic('down')}Download in Claude</button>`:''}${c?`<button class="btn g" data-a="copy" data-id="${esc(c.id)}">${ic('copy')}Copy caption</button>`:''}${p.done?'':`<button class="btn g" data-tick="${esc(p.id)}">${ic('check')}Mark as posted</button>`}<button class="btn g" data-close="1">Close</button></div>`;
   $('#sheet').classList.add('on');$('#scrim').classList.add('on');
 }
 const CH={ig:{n:'Instagram',h:'@thebian.oils',u:'https://www.instagram.com/thebian.oils/'},tt:{n:'TikTok',h:'@thebian.oils',u:'https://www.tiktok.com/@thebian.oils'}};
@@ -420,7 +422,7 @@ document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-tick]');if(t){upd('plan/'+t.dataset.tick,{done:true,updated:now()});closeSheet();if(VW)vwClose();return}
   const o=e.target.closest('[data-open]');if(o&&!e.target.closest('input')){const pp=plan.find(x=>x.id===o.dataset.open);if(pp&&pp.contentId&&cById(pp.contentId)){vwOpen({kind:'reel',id:pp.contentId});return}openSheet(o.dataset.open);return}
   const d=e.target.closest('button[data-d]');if(d){upd('plan/'+d.dataset.p,{decision:d.dataset.d,updated:now()});return}
-  const sd=e.target.closest('[data-sdl]');if(sd){const it=plan.find(x=>x.id===sd.dataset.sdl);if(it){const u=safeUrl(it.download||it.image);try{const dl=await claude.use('downloads');const blob=await (await fetch(u)).blob();await dl.save({filename:it.file,data:blob});toast('Saved')}catch(err){toast('Could not download, try again')}}return}
+  const sd=e.target.closest('[data-sdl]');if(sd){toast('Opening Claude for the full-quality file');openClaude();return}
   const b=e.target.closest('button[data-a]');if(!b)return;
   const id=b.dataset.id,a=b.dataset.a,c=cById(id);
   const note=txt=>({notes:[...((c&&c.notes)||[]),{at:now(),text:txt}],updated:now()});
@@ -429,10 +431,7 @@ document.addEventListener('click',async e=>{
   if(a==='revise'){$('#rv-'+id).hidden=false;$('#tx-'+id).focus()}
   if(a==='cancel')$('#rv-'+id).hidden=true;
   if(a==='send'&&c){const v=$('#tx-'+id).value.trim();if(!v){toast('Write what should change');return}upd('content/'+id,{...note('Changes: '+v),status:'revision'})}
-  if(a==='dl'&&c){const u=safeUrl(c.download);if(!u)return;const b=e.target.closest('button');b.disabled=true;const t0=b.innerHTML;b.innerHTML='Preparing video…';
-    try{const dl=await claude.use('downloads');if(!dl)throw{code:'unavailable'};const blob=await (await fetch(u)).blob();await dl.save({filename:c.file||(c.id+'.mp4'),data:blob});toast('Video saved')}
-    catch(err){const k=err&&err.code;if(k==='declined')toast('Download cancelled');else if(k==='host_unavailable'||k==='unavailable'){toast('Opening the video');const l=document.createElement('a');l.href=u;l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove()}else toast('Could not download, try again')}
-    finally{b.disabled=false;b.innerHTML=t0}return}
+  if(a==='dl'&&c){toast('Opening Claude for the full-quality file');openClaude();return}
   if(a==='copy'&&c){try{await navigator.clipboard.writeText(c.caption||'');toast('Caption copied')}catch{toast('Copy not allowed here')}}
 });
 addEventListener('hashchange',()=>{closeSheet();render();scrollTo(0,0)});
