@@ -307,7 +307,7 @@ function openDl(kind,id){
 }
 async function saveLow(kind,id){
   const isV=kind==='video',c=isV?cById(id):plan.find(x=>x.id===id);if(!c)return;
-  const u=safeUrl(isV?c.video:c.image),fn=(isV?c.id+'-app-quality.mp4':c.file);
+  const u=safeUrl(isV?c.video:(c.download||c.image)),fn=(isV?c.id+'-app-quality.mp4':c.file);
   try{const dl=await claude.use('downloads');const blob=await (await fetch(u)).blob();await dl.save({filename:fn,data:blob});toast('Saved')}catch(e){toast('Could not download, try again')}
 }
 let storyFilter='All';
@@ -437,7 +437,7 @@ document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-tick]');if(t){upd('plan/'+t.dataset.tick,{done:true,updated:now()});closeSheet();if(VW)vwClose();return}
   const o=e.target.closest('[data-open]');if(o&&!e.target.closest('input')){const pp=plan.find(x=>x.id===o.dataset.open);if(pp&&pp.contentId&&cById(pp.contentId)){vwOpen({kind:'reel',id:pp.contentId});return}openSheet(o.dataset.open);return}
   const d=e.target.closest('button[data-d]');if(d){upd('plan/'+d.dataset.p,{decision:d.dataset.d,updated:now()});return}
-  const sd=e.target.closest('[data-sdl]');if(sd){openDl('story',sd.dataset.sdl);return}
+  const sd=e.target.closest('[data-sdl]');if(sd){saveLow('story',sd.dataset.sdl);return}
   const lq=e.target.closest('[data-lq]');if(lq){closeSheet();saveLow(lq.dataset.lq,lq.dataset.id);return}
   if(e.target.closest('.dlopt[href]')){setTimeout(closeSheet,300)}
   const b=e.target.closest('button[data-a]');if(!b)return;
@@ -448,7 +448,7 @@ document.addEventListener('click',async e=>{
   if(a==='revise'){$('#rv-'+id).hidden=false;$('#tx-'+id).focus()}
   if(a==='cancel')$('#rv-'+id).hidden=true;
   if(a==='send'&&c){const v=$('#tx-'+id).value.trim();if(!v){toast('Write what should change');return}upd('content/'+id,{...note('Changes: '+v),status:'revision'})}
-  if(a==='dl'&&c){openDl('video',c.id);return}
+  if(a==='dl'&&c){saveLow('video',c.id);return}
   if(a==='copy'&&c){try{await navigator.clipboard.writeText(c.caption||'');toast('Caption copied')}catch{toast('Copy not allowed here')}}
 });
 addEventListener('hashchange',()=>{closeSheet();render();scrollTo(0,0)});
