@@ -221,7 +221,7 @@ function schedRow(p){
   const [wd,dd]=String(p.date||'').split(' ');
   const st=p.done?'<span class="st ok">Posted</span>':(p.footage?`<span class="st warn">${esc(p.footage)}</span>`:(p.contentId?'<span class="st ok">Ready</span>':'<span class="st">Planned</span>'));
   return `<div class="row ${p.done?'done':''}" data-open="${esc(p.id)}"><div class="date"><b>${esc(dd||'')}</b><small>${esc(wd||'')}</small></div><div class="mini ${p.footage&&!p.contentId?'need':''}">${thumbOf(p)}</div>
-   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${p.time?`<span class="st" style="color:var(--mute);margin-right:8px">${esc(p.time)}</span>`:''}${st}</small></div>
+   <div class="rt"><b>${esc(p.title)}</b><small><span class="chip k-${esc(p.kind||'client')}">${esc(KIND[p.kind]||'Post')}</span>${p.time?`<span class="st" style="color:var(--mute);margin-right:8px;white-space:nowrap">${esc(p.time)}</span>`:''}${st}</small></div>
    <input type="checkbox" class="chk" data-p="${esc(p.id)}" ${p.done?'checked':''} aria-label="Posted"></div>`;
 }
 function weekOf(p){const n=parseInt(String(p.date||'').split(' ')[1])||0;const m=String(p.date||'').split(' ')[2]||'';return m==='Nov'?'30 Nov':(n<=6?'30 Nov':n<=13?'7 Dec':n<=20?'14 Dec':n<=27?'21 Dec':'28 Dec')}
@@ -250,7 +250,7 @@ function home(){
 function calendar(){
   const sch=by('schedule');const weeks=[...new Set(sch.map(weekOf))];
   return `<div class="box list">${weeks.map(w=>`<div class="wk">Week of ${esc(w)}</div>`+sch.filter(p=>weekOf(p)===w).map(schedRow).join('')).join('')}</div>
-   <div class="sect">Stories: every day</div><div class="box list">${by('story').map(p=>`<div class="row"><span class="st" style="min-width:64px;color:var(--mute)">${esc(p.time)}</span><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div></div>`).join('')}</div>
+   <div class="sect">Stories: every day</div><div class="box list">${by('story').map(p=>`<div class="row"><span class="st" style="min-width:64px;color:var(--mute);white-space:nowrap">${esc(p.time)}</span><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div></div>`).join('')}</div>
    <div class="sect">Story highlights</div><div class="box list">${by('highlight').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div></div>`).join('')}</div>
    <div class="sect">Content mix</div><div class="box list">${by('mix').map(p=>`<div class="row"><div class="rt"><b>${esc(p.title)}</b><small>${esc(p.detail)}</small></div><b>${esc(p.share)}</b></div>`).join('')}</div>`;
 }
