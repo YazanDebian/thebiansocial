@@ -348,7 +348,7 @@
    "notes": [
     {
      "at": "2026-12-01 01:20",
-     "text": "Approved by you after 14 previews; scheduled for Mon 7 Dec"
+     "text": "Approved by you; scheduled for Wed 9 Dec"
     }
    ],
    "video": "media/e92-his-words.mp4",
@@ -447,24 +447,24 @@
    "type": "schedule",
    "order": 2,
    "date": "Wed 2 Dec",
-   "detail": "Ask Thebian · Reel",
-   "kind": "ask",
-   "title": "Ask Thebian 02: Fuel System Cleaner",
+   "detail": "Client car · Reel · Power Boost",
+   "kind": "client",
+   "title": "C43 AMG",
    "done": false,
-   "contentId": "ask-03-fuelsystemcleaner",
-   "time": "3:00 PM"
+   "time": "6:00 PM",
+   "contentId": "c43-powerboost"
   },
   {
    "id": "d03",
    "type": "schedule",
    "order": 3,
    "date": "Fri 4 Dec",
-   "detail": "Client car · Reel · Power Boost",
-   "kind": "client",
-   "title": "C43 AMG",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 02: Fuel System Cleaner",
    "done": false,
-   "contentId": "c43-powerboost",
-   "time": "6:00 PM"
+   "time": "3:00 PM",
+   "contentId": "ask-03-fuelsystemcleaner"
   },
   {
    "id": "d04",
@@ -483,24 +483,24 @@
    "type": "schedule",
    "order": 5,
    "date": "Mon 7 Dec",
-   "detail": "Customer proof · Reel · E92",
-   "kind": "proof",
-   "title": "His words. Not ours.",
+   "detail": "Ask Thebian · check label road-use wording",
+   "kind": "ask",
+   "title": "Ask Thebian 03: Octanium",
    "done": false,
-   "time": "6:00 PM",
-   "contentId": "e92-his-words"
+   "time": "3:00 PM",
+   "contentId": "ask-04-octanium"
   },
   {
    "id": "d06",
    "type": "schedule",
    "order": 6,
    "date": "Wed 9 Dec",
-   "detail": "Ask Thebian · check label road-use wording",
-   "kind": "ask",
-   "title": "Ask Thebian 03: Octanium",
+   "detail": "Customer proof · Reel · E92",
+   "kind": "proof",
+   "title": "His words. Not ours.",
    "done": false,
-   "contentId": "ask-04-octanium",
-   "time": "3:00 PM"
+   "time": "6:00 PM",
+   "contentId": "e92-his-words"
   },
   {
    "id": "d07",
