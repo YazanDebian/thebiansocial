@@ -393,6 +393,63 @@
    "title": "G37S oil change (VP Racing Street Legal)",
    "viewers": 2872,
    "views": 3704
+  },
+  {
+   "id": "velar-oil-change",
+   "title": "Velar oil change (Meets manufacturer standards)",
+   "short": "Velar oil change",
+   "posted": "2026-11-27",
+   "views": 909,
+   "viewers": 714,
+   "avg_watch": 3,
+   "skip": 79.0,
+   "share_rate": 0.3,
+   "likes": 12,
+   "comments": 2,
+   "shares": 2,
+   "saves": 1,
+   "reposts": 1,
+   "follows": 0,
+   "length": 14
+  },
+  {
+   "id": "ask-01-sevenin1",
+   "title": "Ask Thebian 01: 7-in-1",
+   "short": "Ask 01 7-in-1",
+   "posted": "2026-11-29",
+   "views": 519,
+   "viewers": 387,
+   "avg_watch": 3,
+   "skip": 71.5,
+   "share_rate": 0.0,
+   "likes": 15,
+   "comments": 4,
+   "shares": 0,
+   "saves": 0,
+   "reposts": 2,
+   "follows": 0,
+   "nonfollowers": 83.1,
+   "length": 14.6
+  },
+  {
+   "id": "clients-montage",
+   "title": "Every car here runs on VP",
+   "short": "Clients montage",
+   "posted": "2026-11-30",
+   "views": 2853,
+   "viewers": 2163,
+   "avg_watch": 6,
+   "skip": 51.1,
+   "share_rate": 0.2,
+   "likes": 55,
+   "comments": 5,
+   "shares": 5,
+   "saves": 2,
+   "reposts": 0,
+   "follows": 3,
+   "profile_visits": 41,
+   "nonfollowers": 77.4,
+   "length": 16.9
   }
  ],
  "tests": [
@@ -409,8 +466,9 @@
    "hypothesis": "Opening on motion with one short line keeps more viewers than a static frame with several lines of text.",
    "method": "Compare skip rate of the M5 and C43 reels with G37S (44.6%) and E30 (64.2%).",
    "metric": "Skip rate, average watch time",
-   "status": "Running: waiting for M5 and C43 results",
-   "title": "Moving detail opener vs title over still car"
+   "status": "Lead (3 posts)",
+   "title": "Moving detail opener vs title over still car",
+   "result": "Moving real-car opener: skip 51% (clients montage). Still car + text (Velar): 79%. Studio bottle episode (Ask 01): 71.5%. Lead, not proof yet: motion-first openers hold viewers."
   },
   {
    "id": "send-line",
@@ -1475,6 +1533,24 @@
    "order": 10,
    "source": "Dash Social, ContentStudio (2026)",
    "text": "Stories are for quick lessons too small for a reel: one educational story a day, saved into highlights. 3-5 stories a day, spread out."
+  },
+  {
+   "id": "i11",
+   "order": 11,
+   "source": "Reel insights, 1 Dec",
+   "text": "Moving client car openers keep viewers: montage skip 51%, 6s watch, 2,853 views, 3 follows. Still or studio openers lose 7-8 of 10 viewers in 3 seconds."
+  },
+  {
+   "id": "i12",
+   "order": 12,
+   "source": "Reel insights, 1 Dec",
+   "text": "Ask Thebian gets the best likes and comments per viewer (3.6% / 1.0%) but low reach (519 views) and zero shares: good for trust, weak for growth."
+  },
+  {
+   "id": "i13",
+   "order": 13,
+   "source": "Reel insights, 1 Dec",
+   "text": "Shares are near zero on all three (0-0.3%): captions' send lines are not working. 18-24 is now the biggest group (39-48%)."
   }
  ]
 }
