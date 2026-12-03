@@ -362,19 +362,22 @@
    "status": "approved",
    "created": "2026-12-03 02:25",
    "format": "Reel 9:16, 4K 60fps",
-   "length": "16.0s",
+   "length": "17.9s",
    "platforms": "Instagram + TikTok",
    "objective": "Availability: the new delivery arriving, every product in stock, delivery all over Lebanon.",
    "caption": "New stock just landed.\n\nStreet Legal motor oils, Fuel System Cleaner, 7-in-1 Fuel Treatment and Power Boost, all back in stock.\n\nDM us your car model and we will tell you exactly what it needs.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
    "qc": [
     {
-     "text": "4K 2160x3840 60fps, 16.0s, -13.7 LUFS, peak -2.4 dB, no frozen frames"
+     "text": "4K 2160x3840 60fps, 17.9s, -13.6 LUFS, peak -2.4 dB, no frozen frames"
     },
     {
      "text": "Opens on the van reversing; every cut on the beat, drop on the first product shot"
     },
     {
      "text": "Camera locked on the van doors, front jug, bottles and case; packaging untouched"
+    },
+    {
+     "text": "Thebian logo end card at the end; music fades out with it"
     }
    ],
    "notes": [
@@ -385,6 +388,10 @@
     {
      "at": "2026-12-03 02:40",
      "text": "Van photo replaced with the van reversing clip; 4K60 final sent in chat"
+    },
+    {
+     "at": "2026-12-03 09:15",
+     "text": "Logo end card added; 4K60 final sent in chat"
     }
    ],
    "video": "media/new-stock.mp4",
