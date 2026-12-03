@@ -355,6 +355,38 @@
    "download": "media/e92-his-words.mp4",
    "cover": "media/e92-his-words.jpg",
    "file": "thebian-e92-his-words.mp4"
+  },
+  {
+   "id": "new-stock",
+   "title": "New stock just landed",
+   "status": "approved",
+   "created": "2026-12-03 02:25",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "17.5s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Availability: the new delivery arriving, every product in stock, delivery all over Lebanon.",
+   "caption": "New stock just landed.\n\nStreet Legal motor oils, Fuel System Cleaner, 7-in-1 Fuel Treatment and Power Boost, all back in stock.\n\nDM us your car model and we will tell you exactly what it needs.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 17.5s, -13.9 LUFS, peak -2.2 dB, no frozen frames"
+    },
+    {
+     "text": "Cuts on the beat: 4.22s, 6.83s (drop), 9.48s, 12.17s, 14.83s; music fades with the picture"
+    },
+    {
+     "text": "Camera locked on the front bottle, jug and case in each product shot; packaging untouched"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-03 02:25",
+     "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    }
+   ],
+   "video": "media/new-stock.mp4",
+   "download": "media/new-stock.mp4",
+   "cover": "media/new-stock.jpg",
+   "file": "thebian-new-stock-4K60.mp4"
   }
  ],
  "metrics": [
