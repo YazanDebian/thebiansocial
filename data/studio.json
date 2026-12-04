@@ -199,7 +199,7 @@
   {
    "id": "c43-powerboost",
    "title": "C43 AMG runs on Power Boost",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-11-29 12:50",
    "format": "Reel 9:16, 4K 60fps",
    "length": "12.8s",
@@ -359,7 +359,7 @@
   {
    "id": "new-stock",
    "title": "New stock just landed",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-12-03 02:25",
    "format": "Reel 9:16, 4K 60fps",
    "length": "17.9s",
@@ -501,6 +501,53 @@
    "profile_visits": 41,
    "nonfollowers": 77.4,
    "length": 16.9
+  },
+  {
+   "id": "c43-powerboost",
+   "title": "C43 AMG runs on Power Boost",
+   "short": "C43 Power Boost",
+   "posted": "2026-12-02",
+   "views": 2386,
+   "viewers": 1820,
+   "avg_watch": 4,
+   "skip": 60.6,
+   "share_rate": 0.2,
+   "likes": 28,
+   "comments": 4,
+   "shares": 5,
+   "saves": 1,
+   "reposts": 2,
+   "follows": 0,
+   "nonfollowers": 67.4,
+   "from_stories": 42.1,
+   "from_reels_tab": 49.1,
+   "age_18_24": 44.8,
+   "age_25_44": 41.1,
+   "length": 12.8
+  },
+  {
+   "id": "new-stock",
+   "title": "New stock just landed",
+   "short": "New stock",
+   "posted": "2026-12-03",
+   "views": 984,
+   "viewers": 788,
+   "avg_watch": 3,
+   "skip": 71.7,
+   "share_rate": 0.4,
+   "likes": 15,
+   "comments": 5,
+   "shares": 3,
+   "saves": 0,
+   "reposts": 1,
+   "follows": 1,
+   "nonfollowers": 56.7,
+   "from_stories": 59.5,
+   "from_reels_tab": 30.5,
+   "age_18_24": 23.6,
+   "age_25_44": 65.3,
+   "length": 17.9,
+   "note": "first ~20 hours"
   }
  ],
  "tests": [
@@ -517,9 +564,9 @@
    "hypothesis": "Opening on motion with one short line keeps more viewers than a static frame with several lines of text.",
    "method": "Compare skip rate of the M5 and C43 reels with G37S (44.6%) and E30 (64.2%).",
    "metric": "Skip rate, average watch time",
-   "status": "Lead (3 posts)",
+   "status": "Lead (5 posts)",
    "title": "Moving detail opener vs title over still car",
-   "result": "Moving real-car opener: skip 51% (clients montage). Still car + text (Velar): 79%. Studio bottle episode (Ask 01): 71.5%. Lead, not proof yet: motion-first openers hold viewers."
+   "result": "Skip rate by opener: client-car montage 51%, C43 bottle in the fuel neck 61%, Ask 01 studio bottle 71.5%, van reversing 72%, Velar still 79%. Car-in-action openers keep the most viewers."
   },
   {
    "id": "send-line",
@@ -1614,6 +1661,24 @@
    "order": 13,
    "source": "Reel insights, 1 Dec",
    "text": "Shares are not a goal: this audience doesn't share oil content. 18-24 is now the biggest group (39-48%). Judge reach posts by skip rate, watch time and follows."
+  },
+  {
+   "id": "i14",
+   "order": 14,
+   "source": "Reel insights, 4 Dec",
+   "text": "Car reels reach the young (C43: 18-24 45%, 13-17 10%); stock and business reels reach buyer age (New stock: 25-44 65%). Mix both every week."
+  },
+  {
+   "id": "i15",
+   "order": 15,
+   "source": "Reel insights, 4 Dec",
+   "text": "Stories bring 42-60% of views: reach mostly comes from our own followers, not the Reels tab. The opener decides whether Instagram pushes it further."
+  },
+  {
+   "id": "i16",
+   "order": 16,
+   "source": "Reel insights, 4 Dec",
+   "text": "Follows are near zero across 5 reels (about 9,000 views, 4 follows): the profile gives no reason to follow. Fix bio and pinned posts."
   }
  ]
 }
