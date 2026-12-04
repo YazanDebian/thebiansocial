@@ -396,6 +396,10 @@
     {
      "at": "2026-12-03 10:50",
      "text": "Scheduled for Sat 5 Dec, 6:00 PM"
+    },
+    {
+     "at": "2026-12-04 12:55",
+     "text": "Moved to today, Fri 4 Dec, 6:00 PM; Ask 02 moved to Sat 5 Dec, 3:00 PM"
     }
    ],
    "video": "media/new-stock.mp4",
@@ -1137,8 +1141,8 @@
   {
    "id": "d03",
    "type": "schedule",
-   "order": 3,
-   "date": "Fri 4 Dec",
+   "order": 4,
+   "date": "Sat 5 Dec",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 02: Fuel System Cleaner",
@@ -1149,8 +1153,8 @@
   {
    "id": "d03b",
    "type": "schedule",
-   "order": 4,
-   "date": "Sat 5 Dec",
+   "order": 3,
+   "date": "Fri 4 Dec",
    "detail": "New stock · Reel",
    "kind": "stock",
    "title": "New stock just landed",
