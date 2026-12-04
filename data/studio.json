@@ -1228,8 +1228,8 @@
   {
    "id": "d04",
    "type": "schedule",
-   "order": 5,
-   "date": "Sun 6 Dec",
+   "order": 7,
+   "date": "Wed 9 Dec",
    "detail": "Customer review · Reel · 10W-40",
    "kind": "proof",
    "title": "His BMW. His words.",
@@ -1252,8 +1252,8 @@
   {
    "id": "d06",
    "type": "schedule",
-   "order": 7,
-   "date": "Wed 9 Dec",
+   "order": 5,
+   "date": "Sun 6 Dec",
    "detail": "Customer proof · Reel · E92",
    "kind": "proof",
    "title": "His words. Not ours.",
