@@ -599,7 +599,7 @@
    "type": "concept",
    "order": 1,
    "title": "Lebanese Traffic Test (3 parts)",
-   "detail": "Proof VP holds up in Beirut traffic; each part ends with 'DM us your car model'",
+   "detail": "Proof VP holds up in Beirut traffic; each part ends with 'Your next oil change: VP'",
    "decision": ""
   },
   {
@@ -1170,6 +1170,14 @@
    "download": "media/stories/ask-template.png"
   },
   {
+   "id": "c5",
+   "type": "concept",
+   "order": 5,
+   "title": "Mechanic's take (series)",
+   "detail": "Many drivers in Lebanon let their mechanic choose the oil, so the mechanic is the real decision maker. Film a trusted local garage doing an oil change with VP: the mechanic in frame, the car on the lift, the bottle and grade clearly shown, his own words on why he uses it. Goals: credibility with drivers, and a reason for other garages to stock VP. Only real quotes from the mechanic; no specs he doesn't say.",
+   "decision": ""
+  },
+  {
    "id": "d01",
    "type": "schedule",
    "order": 1,
@@ -1194,18 +1202,6 @@
    "contentId": "c43-powerboost"
   },
   {
-   "id": "d03",
-   "type": "schedule",
-   "order": 4,
-   "date": "Sat 5 Dec",
-   "detail": "Ask Thebian · Reel",
-   "kind": "ask",
-   "title": "Ask Thebian 02: Fuel System Cleaner",
-   "done": false,
-   "time": "3:00 PM",
-   "contentId": "ask-03-fuelsystemcleaner"
-  },
-  {
    "id": "d03b",
    "type": "schedule",
    "order": 3,
@@ -1216,6 +1212,18 @@
    "done": false,
    "contentId": "new-stock",
    "time": "6:00 PM"
+  },
+  {
+   "id": "d03",
+   "type": "schedule",
+   "order": 4,
+   "date": "Sat 5 Dec",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 02: Fuel System Cleaner",
+   "done": false,
+   "time": "3:00 PM",
+   "contentId": "ask-03-fuelsystemcleaner"
   },
   {
    "id": "d04",
@@ -1230,16 +1238,16 @@
    "contentId": "customer-review-bmw"
   },
   {
-   "id": "d05",
+   "id": "d07",
    "type": "schedule",
    "order": 6,
    "date": "Mon 7 Dec",
-   "detail": "Ask Thebian · check label road-use wording",
-   "kind": "ask",
-   "title": "Ask Thebian 03: Octanium",
+   "detail": "Client car · Reel · Power Boost",
+   "kind": "client",
+   "title": "M5",
    "done": false,
-   "time": "3:00 PM",
-   "contentId": "ask-04-octanium"
+   "contentId": "m5-powerboost",
+   "time": "6:00 PM"
   },
   {
    "id": "d06",
@@ -1254,21 +1262,33 @@
    "contentId": "e92-his-words"
   },
   {
-   "id": "d07",
+   "id": "d09",
    "type": "schedule",
    "order": 8,
    "date": "Fri 11 Dec",
-   "detail": "Client car · Reel · Power Boost",
+   "detail": "Client car · open on the car moving",
    "kind": "client",
-   "title": "M5",
+   "title": "New client car",
    "done": false,
-   "contentId": "m5-powerboost",
+   "footage": "Needs a client car shoot by Thu 10 Dec",
    "time": "6:00 PM"
+  },
+  {
+   "id": "d05",
+   "type": "schedule",
+   "order": 9,
+   "date": "Sat 12 Dec",
+   "detail": "Ask Thebian · check label road-use wording",
+   "kind": "ask",
+   "title": "Ask Thebian 03: Octanium",
+   "done": false,
+   "time": "3:00 PM",
+   "contentId": "ask-04-octanium"
   },
   {
    "id": "d08",
    "type": "schedule",
-   "order": 9,
+   "order": 10,
    "date": "Sun 13 Dec",
    "detail": "Photo/carousel · needs product + delivery photos",
    "kind": "sales",
@@ -1278,28 +1298,16 @@
    "time": "6:00 PM"
   },
   {
-   "id": "d09",
+   "id": "d19",
    "type": "schedule",
-   "order": 10,
-   "date": "Mon 14 Dec",
-   "detail": "Client car · from Sat 12 Dec shoot",
-   "kind": "client",
-   "title": "New client car",
-   "done": false,
-   "footage": "Needs Sat 12 Dec shoot",
-   "time": "6:00 PM"
-  },
-  {
-   "id": "d10",
-   "type": "schedule",
-   "order": 11,
    "date": "Wed 16 Dec",
-   "detail": "Ask Thebian · Reel",
-   "kind": "ask",
-   "title": "Ask Thebian 04: 10W-40",
+   "time": "6:00 PM",
+   "kind": "mechanic",
+   "title": "Mechanic's take 01",
+   "detail": "A garage that uses VP · filmed with the mechanic",
+   "footage": "Needs a garage shoot",
    "done": false,
-   "contentId": "ask-05-10w40",
-   "time": "3:00 PM"
+   "order": 11
   },
   {
    "id": "d11",
@@ -1314,9 +1322,21 @@
    "time": "6:00 PM"
   },
   {
-   "id": "d12",
+   "id": "d10",
    "type": "schedule",
    "order": 13,
+   "date": "Sat 19 Dec",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 04: 10W-40",
+   "done": false,
+   "contentId": "ask-05-10w40",
+   "time": "3:00 PM"
+  },
+  {
+   "id": "d12",
+   "type": "schedule",
+   "order": 14,
    "date": "Sun 20 Dec",
    "detail": "Proof · Reel",
    "kind": "proof",
@@ -1328,8 +1348,32 @@
   {
    "id": "d13",
    "type": "schedule",
-   "order": 14,
+   "order": 15,
    "date": "Mon 21 Dec",
+   "detail": "Client car · from Sat 19 Dec shoot",
+   "kind": "client",
+   "title": "New client car",
+   "done": false,
+   "footage": "Needs Sat 19 Dec shoot",
+   "time": "6:00 PM"
+  },
+  {
+   "id": "d20",
+   "type": "schedule",
+   "date": "Wed 23 Dec",
+   "time": "6:00 PM",
+   "kind": "mechanic",
+   "title": "Mechanic's take 02",
+   "detail": "Second garage, or the same mechanic on a different car",
+   "footage": "Needs a garage shoot",
+   "done": false,
+   "order": 16
+  },
+  {
+   "id": "d15",
+   "type": "schedule",
+   "order": 17,
+   "date": "Fri 25 Dec",
    "detail": "Client car · from Sat 19 Dec shoot",
    "kind": "client",
    "title": "New client car",
@@ -1340,8 +1384,8 @@
   {
    "id": "d14",
    "type": "schedule",
-   "order": 15,
-   "date": "Wed 23 Dec",
+   "order": 18,
+   "date": "Sat 26 Dec",
    "detail": "Ask Thebian · 12 days after the M5",
    "kind": "ask",
    "title": "Ask Thebian 05: Power Boost",
@@ -1350,21 +1394,9 @@
    "time": "3:00 PM"
   },
   {
-   "id": "d15",
-   "type": "schedule",
-   "order": 16,
-   "date": "Fri 25 Dec",
-   "detail": "Client car · from Sat 19 Dec shoot",
-   "kind": "client",
-   "title": "New client car",
-   "done": false,
-   "footage": "Needs Sat 19 Dec shoot",
-   "time": "6:00 PM"
-  },
-  {
    "id": "d16",
    "type": "schedule",
-   "order": 17,
+   "order": 19,
    "date": "Sun 27 Dec",
    "detail": "Photo/carousel",
    "kind": "sales",
@@ -1374,21 +1406,21 @@
    "time": "6:00 PM"
   },
   {
-   "id": "d17",
+   "id": "d21",
    "type": "schedule",
-   "order": 18,
    "date": "Mon 28 Dec",
-   "detail": "Ask Thebian · Reel",
-   "kind": "ask",
-   "title": "Ask Thebian 06: 5W-40",
+   "time": "6:00 PM",
+   "kind": "client",
+   "title": "New client car",
+   "detail": "Client car · open on the car moving",
+   "footage": "Needs a client car shoot",
    "done": false,
-   "contentId": "ask-06-5w40",
-   "time": "3:00 PM"
+   "order": 20
   },
   {
    "id": "d18",
    "type": "schedule",
-   "order": 19,
+   "order": 21,
    "date": "Wed 30 Dec",
    "detail": "Client cars · uses existing footage",
    "kind": "client",
@@ -1396,6 +1428,18 @@
    "done": false,
    "footage": "Edit from existing footage",
    "time": "6:00 PM"
+  },
+  {
+   "id": "d17",
+   "type": "schedule",
+   "order": 22,
+   "date": "Sat 2 Jan",
+   "detail": "Ask Thebian · Reel",
+   "kind": "ask",
+   "title": "Ask Thebian 06: 5W-40",
+   "done": false,
+   "contentId": "ask-06-5w40",
+   "time": "3:00 PM"
   }
  ],
  "research": [
