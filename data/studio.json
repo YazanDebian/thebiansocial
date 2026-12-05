@@ -414,6 +414,38 @@
    "download": "media/new-stock.mp4",
    "cover": "media/new-stock.jpg",
    "file": "thebian-new-stock-4K60.mp4"
+  },
+  {
+   "id": "garage-tarek",
+   "title": "Delivered: Garage Tarek AbouHamzeh",
+   "status": "approved",
+   "created": "2026-12-05 20:25",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "19.2s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Buyers and garages: a Land Rover technician in Semqanieh stocks VP Racing.",
+   "caption": "Delivery day: Garage Tarek AbouHamzeh, Land Rover technician in Semqanieh, now stocked with VP Racing Street Legal.\n\nYour next oil change: make it VP. Delivered anywhere in Lebanon.\n\n71 740 899 / 03 040 090\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 19.2s, -13.9 LUFS, peak -4.3 dB, no frozen frames"
+    },
+    {
+     "text": "Every cut on a loud hit in the song (within 7 ms); the drop lands on the garage shot"
+    },
+    {
+     "text": "Range Rover licence plate blurred; confirm Tarek is happy to be featured before posting"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-05 20:25",
+     "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    }
+   ],
+   "video": "media/garage-tarek.mp4",
+   "download": "media/garage-tarek.mp4",
+   "cover": "media/garage-tarek.jpg",
+   "file": "thebian-garage-tarek-4K60.mp4"
   }
  ],
  "metrics": [
