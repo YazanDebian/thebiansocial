@@ -440,6 +440,10 @@
     {
      "at": "2026-12-05 20:25",
      "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    },
+    {
+     "at": "2026-12-05 20:45",
+     "text": "Scheduled for Sun 13 Dec, 6:00 PM"
     }
    ],
    "video": "media/garage-tarek.mp4",
@@ -1322,12 +1326,13 @@
    "type": "schedule",
    "order": 10,
    "date": "Sun 13 Dec",
-   "detail": "Photo/carousel · needs product + delivery photos",
-   "kind": "sales",
-   "title": "How to order",
+   "detail": "Delivery to a Land Rover technician in Semqanieh",
+   "kind": "delivery",
+   "title": "Delivered: Garage Tarek AbouHamzeh",
    "done": false,
-   "footage": "Needs photos",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "contentId": "garage-tarek",
+   "schedAt": "2026-12-05T18:45:00Z"
   },
   {
    "id": "d19",

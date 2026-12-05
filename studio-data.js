@@ -42,7 +42,8 @@
 
   // Content (posts, captions, videos, plan) comes from data/studio.json in the repo.
   // Supabase only keeps what you do on the site: approvals, ticks, decisions and notes.
-  const STATE = ['status', 'done', 'decision', 'updated', 'notes'];
+  const STATE = ['status', 'done', 'decision', 'updated', 'notes', 'date', 'time', 'dateISO', 'schedAt'];
+  const SCHED = ['date', 'time', 'dateISO', 'schedAt'];
   let base = null;
   async function getBase() {
     if (!base) base = fetch('data/studio.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.json());
@@ -59,7 +60,8 @@
     const state = {}; res.data.forEach(r => { state[r.id] = r.data || {}; });
     const docs = (b[col] || []).map(d => {
       const st = state[d.id] || {}, out = Object.assign({}, d);
-      STATE.forEach(k => { if (k === 'notes') { if (st.notes) out.notes = mergeNotes(d.notes, st.notes); } else if (k in st) out[k] = st[k]; });
+      const siteNewer = (st.schedAt || '') >= (d.schedAt || '');   // a later change wins, from the site or from Claude
+      STATE.forEach(k => { if (k === 'notes') { if (st.notes) out.notes = mergeNotes(d.notes, st.notes); } else if (SCHED.includes(k)) { if (siteNewer && k in st) out[k] = st[k]; } else if (k in st) out[k] = st[k]; });
       return out;
     });
     cache[col] = docs.map(d => { const { id, ...rest } = d; return { id, data: () => rest }; });
