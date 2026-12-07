@@ -473,13 +473,13 @@
    "status": "approved",
    "created": "2026-12-07 17:45",
    "format": "Reel 9:16, 4K 60fps",
-   "length": "15.4s",
+   "length": "19.2s",
    "platforms": "Instagram + TikTok",
    "objective": "Trust: a second real customer's voice note, VP Street Legal 5W-40 in his BMW 1M.",
-   "caption": "His BMW 1M. His words.\n\nA real customer's voice note on VP Street Legal 5W-40. No script.\n\nYour next oil change: make it VP.\n\nDelivery all over Lebanon. Call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "caption": "“VP oil doesn't protect your engine,” they said.\n\nHear what he says. His BMW 1M on VP Street Legal 5W-40, in his own words.\n\nYour next oil change: make it VP.\n\nDelivery all over Lebanon. Call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
    "qc": [
     {
-     "text": "4K 2160x3840 60fps, 15.4s, -13.8 LUFS, peak -4.2 dB; voice cleaned and clarified"
+     "text": "4K 2160x3840 60fps, 19.2s, -14.0 LUFS, peak -3.6 dB; night drive hook, voice note at 1.5x, no frozen frames"
     },
     {
      "text": "No VP bottle in shot; the photo looks AI-smoothed (original or a bottle shot would be stronger)",
@@ -498,6 +498,10 @@
     {
      "at": "2026-12-07 17:51",
      "text": "Scheduled for Mon 14 Dec, 6:00 PM"
+    },
+    {
+     "at": "2026-12-07 23:55",
+     "text": "Night drive hook added, voice note at 1.5x; 4K60 final sent in chat"
     }
    ],
    "video": "media/customer-review-1m.mp4",
