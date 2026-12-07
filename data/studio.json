@@ -58,6 +58,10 @@
     {
      "at": "2026-11-29 18:50",
      "text": "Renumbered to episode 02 to match the posting order"
+    },
+    {
+     "at": "2026-12-07 18:00",
+     "text": "Moved to Mon 7 Dec, 6:00 PM"
     }
    ],
    "status": "approved",
@@ -280,6 +284,10 @@
     {
      "at": "2026-11-29 11:39",
      "text": "Approved for publishing"
+    },
+    {
+     "at": "2026-12-07 18:00",
+     "text": "Moved to Fri 11 Dec, 6:00 PM (takes the client-car slot)"
     }
    ],
    "video": "media/m5-powerboost.mp4",
@@ -331,7 +339,7 @@
   {
    "id": "e92-his-words",
    "title": "His words. Not ours. (E92 customer chat)",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-12-01 01:20",
    "format": "Reel 9:16, 4K 60fps",
    "length": "16.0s",
@@ -361,6 +369,10 @@
     {
      "at": "2026-12-04 14:35",
      "text": "Call to action changed to trying VP on the next oil change (buyers already know their oil)"
+    },
+    {
+     "at": "2026-12-07 18:00",
+     "text": "Posted Sun 6 Dec"
     }
    ],
    "video": "media/e92-his-words.mp4",
@@ -1295,13 +1307,15 @@
    "id": "d03",
    "type": "schedule",
    "order": 4,
-   "date": "Sat 5 Dec",
+   "date": "Mon 7 Dec",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 02: Fuel System Cleaner",
    "done": false,
-   "time": "3:00 PM",
-   "contentId": "ask-03-fuelsystemcleaner"
+   "time": "6:00 PM",
+   "contentId": "ask-03-fuelsystemcleaner",
+   "dateISO": "2026-12-07",
+   "schedAt": "2026-12-07T16:00:00Z"
   },
   {
    "id": "d04",
@@ -1319,13 +1333,15 @@
    "id": "d07",
    "type": "schedule",
    "order": 6,
-   "date": "Mon 7 Dec",
+   "date": "Fri 11 Dec",
    "detail": "Client car · Reel · Power Boost",
    "kind": "client",
    "title": "M5",
    "done": false,
    "contentId": "m5-powerboost",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "dateISO": "2026-12-11",
+   "schedAt": "2026-12-07T16:00:00Z"
   },
   {
    "id": "d06",
@@ -1335,21 +1351,9 @@
    "detail": "Customer proof · Reel · E92",
    "kind": "proof",
    "title": "His words. Not ours.",
-   "done": false,
+   "done": true,
    "time": "6:00 PM",
    "contentId": "e92-his-words"
-  },
-  {
-   "id": "d09",
-   "type": "schedule",
-   "order": 8,
-   "date": "Fri 11 Dec",
-   "detail": "Client car · open on the car moving",
-   "kind": "client",
-   "title": "New client car",
-   "done": false,
-   "footage": "Needs a client car shoot by Thu 10 Dec",
-   "time": "6:00 PM"
   },
   {
    "id": "d05",
