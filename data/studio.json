@@ -454,6 +454,40 @@
    "download": "media/garage-tarek.mp4",
    "cover": "media/garage-tarek.jpg",
    "file": "thebian-garage-tarek-4K60.mp4"
+  },
+  {
+   "id": "customer-review-1m",
+   "title": "His BMW 1M. His words. (customer review)",
+   "status": "approved",
+   "created": "2026-12-07 17:45",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "15.4s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Trust: a second real customer's voice note, VP Street Legal 5W-40 in his BMW 1M.",
+   "caption": "His BMW 1M. His words.\n\nA real customer's voice note on VP Street Legal 5W-40. No script.\n\nYour next oil change: make it VP.\n\nDelivery all over Lebanon. Call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 15.4s, -13.8 LUFS, peak -4.2 dB; voice cleaned and clarified"
+    },
+    {
+     "text": "No VP bottle in shot; the photo looks AI-smoothed (original or a bottle shot would be stronger)",
+     "warn": true
+    },
+    {
+     "text": "Confirm the customer is happy for his voice note to be posted",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-07 17:45",
+     "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    }
+   ],
+   "video": "media/customer-review-1m.mp4",
+   "download": "media/customer-review-1m.mp4",
+   "cover": "media/customer-review-1m.jpg",
+   "file": "thebian-1m-his-words-4K60.mp4"
   }
  ],
  "metrics": [
