@@ -646,6 +646,52 @@
    "age_25_44": 65.3,
    "length": 17.9,
    "note": "first ~20 hours"
+  },
+  {
+   "id": "grey-m3-what-vp-does",
+   "title": "Here's what VP oil does to your car (grey M3)",
+   "short": "Grey M3 hook",
+   "posted": "2026-12-05",
+   "views": 1576,
+   "viewers": 1258,
+   "avg_watch": 5,
+   "skip": 63.0,
+   "share_rate": 0.1,
+   "likes": 44,
+   "comments": 3,
+   "shares": 1,
+   "saves": 4,
+   "reposts": 3,
+   "follows": 1,
+   "nonfollowers": 92.8,
+   "from_reels_tab": 81.2,
+   "from_stories": 2.3,
+   "age_18_24": 38.2,
+   "age_25_44": 50.6,
+   "length": 15
+  },
+  {
+   "id": "e92-his-words",
+   "title": "His words. Not ours. (yellow E92)",
+   "short": "Yellow E92 chat",
+   "posted": "2026-12-06",
+   "views": 2800,
+   "viewers": 1978,
+   "avg_watch": 6,
+   "skip": 71.2,
+   "share_rate": 0.4,
+   "likes": 64,
+   "comments": 7,
+   "shares": 10,
+   "saves": 1,
+   "reposts": 4,
+   "follows": 3,
+   "nonfollowers": 71.8,
+   "from_reels_tab": 53.8,
+   "from_stories": 31.5,
+   "age_18_24": 40.1,
+   "age_25_44": 48.9,
+   "length": 16
   }
  ],
  "tests": [
@@ -1828,6 +1874,24 @@
    "order": 16,
    "source": "Reel insights, 4 Dec",
    "text": "Follows are near zero across 5 reels (about 9,000 views, 4 follows): the profile gives no reason to follow. Fix bio and pinned posts."
+  },
+  {
+   "id": "i17",
+   "order": 17,
+   "source": "Reel insights, 7 Dec",
+   "text": "Customer proof is our strongest format so far: yellow E92 chat reel got 2,800 views in 1.5 days, 10 shares (most ever), 64 likes, 3 follows."
+  },
+  {
+   "id": "i18",
+   "order": 18,
+   "source": "Reel insights, 7 Dec",
+   "text": "A curiosity hook gets pushed to strangers: grey M3 'Here's what VP oil does to your car' - 93% non-followers, 81% from the Reels tab, skip 63% (better than typical)."
+  },
+  {
+   "id": "i19",
+   "order": 19,
+   "source": "Reel insights, 7 Dec",
+   "text": "People do share customer proof (10 shares on the E92). Shares are not a goal for Ask Thebian, but they are a sign the proof reels work."
   }
  ]
 }
