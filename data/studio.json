@@ -482,6 +482,10 @@
     {
      "at": "2026-12-07 17:45",
      "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    },
+    {
+     "at": "2026-12-07 17:51",
+     "text": "Scheduled for Mon 14 Dec, 6:00 PM"
     }
    ],
    "video": "media/customer-review-1m.mp4",
@@ -1515,6 +1519,20 @@
    "done": false,
    "contentId": "ask-06-5w40",
    "time": "3:00 PM"
+  },
+  {
+   "id": "d22",
+   "type": "schedule",
+   "order": 0,
+   "date": "Mon 14 Dec",
+   "dateISO": "2026-12-14",
+   "time": "6:00 PM",
+   "kind": "proof",
+   "title": "His BMW 1M. His words.",
+   "detail": "Customer voice note · VP Street Legal 5W-40",
+   "contentId": "customer-review-1m",
+   "done": false,
+   "schedAt": "2026-12-07T15:51:00Z"
   }
  ],
  "research": [
