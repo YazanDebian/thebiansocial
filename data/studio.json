@@ -289,23 +289,23 @@
   },
   {
    "id": "customer-review-bmw",
-   "title": "His BMW. His words. (customer review)",
+   "title": "His BMW. His words. (Day 1 + 1,000 km)",
    "status": "approved",
    "created": "2026-11-30 18:30",
    "format": "Reel 9:16, 4K 60fps",
-   "length": "12.2s",
+   "length": "13.9s",
    "platforms": "Instagram + TikTok",
    "objective": "Trust: a real customer's own voice note about VP Street Legal 10W-40, over his BMW.",
-   "caption": "His BMW. His words.\n\nA real customer's voice note after running VP Street Legal 10W-40 in his BMW. No script, just his own review.\n\nRunning a BMW? Try VP on your next oil change.\n\nSend this to the friend with an E36.\n\nDelivery all over Lebanon. DM us or call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "caption": "His BMW. His words.\n\nDay 1: his voice note right after switching to VP Street Legal 10W-40.\n1,000 km later: 9.5/10.\n\nRunning a BMW? Try VP on your next oil change.\n\nSend this to the friend with an E36.\n\nDelivery all over Lebanon. Call 71 740 899 / 03 040 090.\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
    "qc": [
     {
-     "text": "4K 2160x3840, 60fps, 12.2s; -15 LUFS; no audio gaps, no frozen frames"
+     "text": "4K 2160x3840 60fps, 13.9s, -14.4 LUFS, peak -1.4 dB; voice note cleaned and clarified"
     },
     {
-     "text": "Your edit, kept as it is"
+     "text": "Full chat shown as sent, customer name and photo removed"
     },
     {
-     "text": "Confirm the customer is happy to have his voice note posted",
+     "text": "Confirm the customer is happy for his voice note and chat to be posted",
      "warn": true
     }
    ],
@@ -317,12 +317,16 @@
     {
      "at": "2026-12-04 14:35",
      "text": "Call to action changed to trying VP on the next oil change (buyers already know their oil)"
+    },
+    {
+     "at": "2026-12-07 16:30",
+     "text": "New version: oil named, Day 1 voice note + chat 1,000 km later, cleaned voice, logo end card"
     }
    ],
    "video": "media/customer-review-bmw.mp4",
    "download": "media/customer-review-bmw.mp4",
    "cover": "media/customer-review-bmw.jpg",
-   "file": "thebian-customer-review-bmw.mp4"
+   "file": "thebian-e36-his-words-4K60.mp4"
   },
   {
    "id": "e92-his-words",
