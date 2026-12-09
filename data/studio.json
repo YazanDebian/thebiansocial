@@ -290,8 +290,8 @@
      "text": "Moved to Fri 11 Dec, 6:00 PM (takes the client-car slot)"
     },
     {
-     "at": "2026-12-09 19:10",
-     "text": "Posted (seen on the grid 9 Dec)"
+     "at": "2026-12-09 19:25",
+     "text": "Posted tonight, Wed 9 Dec"
     }
    ],
    "video": "media/m5-powerboost.mp4",
@@ -337,6 +337,10 @@
     {
      "at": "2026-12-09 18:20",
      "text": "Chat cut after 'W swt buswarat rah m feee'; title moved down; 4K60 sent in chat"
+    },
+    {
+     "at": "2026-12-09 19:25",
+     "text": "Moved to Fri 11 Dec, 6:00 PM (M5 took tonight)"
     }
    ],
    "video": "media/customer-review-bmw.mp4",
@@ -780,7 +784,8 @@
    "title": "M5 runs on Power Boost",
    "short": "M5 runs on Power Boost",
    "views": 170,
-   "views_note": "grid, 9 Dec (early, full insights not sent yet)"
+   "views_note": "first hour, 9 Dec",
+   "posted": "2026-12-09"
   },
   {
    "id": "cclass-golden-hour",
@@ -1463,27 +1468,29 @@
    "id": "d04",
    "type": "schedule",
    "order": 7,
-   "date": "Wed 9 Dec",
+   "date": "Fri 11 Dec",
    "detail": "Customer review · Reel · 10W-40",
    "kind": "proof",
    "title": "His BMW. His words.",
    "done": false,
    "time": "6:00 PM",
-   "contentId": "customer-review-bmw"
+   "contentId": "customer-review-bmw",
+   "dateISO": "2026-12-11",
+   "schedAt": "2026-12-09T17:25:00Z"
   },
   {
    "id": "d07",
    "type": "schedule",
    "order": 6,
-   "date": "Fri 11 Dec",
+   "date": "Wed 9 Dec",
    "detail": "Client car · Reel · Power Boost",
    "kind": "client",
    "title": "M5",
    "done": true,
    "contentId": "m5-powerboost",
    "time": "6:00 PM",
-   "dateISO": "2026-12-11",
-   "schedAt": "2026-12-07T16:00:00Z"
+   "dateISO": "2026-12-09",
+   "schedAt": "2026-12-09T17:25:00Z"
   },
   {
    "id": "d06",
