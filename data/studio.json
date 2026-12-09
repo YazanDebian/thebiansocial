@@ -508,6 +508,39 @@
    "download": "media/customer-review-1m.mp4",
    "cover": "media/customer-review-1m.jpg",
    "file": "thebian-1m-his-words-4K60.mp4"
+  },
+  {
+   "id": "garage-nassim",
+   "title": "Delivered: Garage Nassim Ammatoury (Barouk)",
+   "status": "approved",
+   "created": "2026-12-09 18:10",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "15.9s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Buyers and garages: another garage stocked with VP Racing, second in the delivery series.",
+   "caption": "Delivery day: Garage Nassim Ammatoury in Barouk, now stocked with VP Racing Street Legal.\n\nYour next oil change: make it VP. Delivered anywhere in Lebanon.\n\n71 740 899 / 03 040 090\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 15.9s, -14.1 LUFS, peak -3.1 dB, no frozen frames"
+    },
+    {
+     "text": "Every cut within 25 ms of a hit in his song; each shot colour-corrected and matched"
+    },
+    {
+     "text": "X6 plate blurred in all shots, Liqui Moly sign blurred; confirm Nassim is happy to be featured",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-09 18:10",
+     "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    }
+   ],
+   "video": "media/garage-nassim.mp4",
+   "download": "media/garage-nassim.mp4",
+   "cover": "media/garage-nassim.jpg",
+   "file": "thebian-garage-nassim-4K60.mp4"
   }
  ],
  "metrics": [
