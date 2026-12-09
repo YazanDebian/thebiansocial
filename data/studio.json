@@ -543,6 +543,10 @@
     {
      "at": "2026-12-09 18:30",
      "text": "Trunk shot shortened; all cuts re-timed to the song; 4K60 sent in chat"
+    },
+    {
+     "at": "2026-12-09 19:07",
+     "text": "Scheduled for Sun 20 Dec, 6:00 PM"
     }
    ],
    "video": "media/garage-nassim.mp4",
@@ -1512,12 +1516,14 @@
    "type": "schedule",
    "order": 14,
    "date": "Sun 20 Dec",
-   "detail": "Proof · Reel",
-   "kind": "proof",
-   "title": "Traffic test: day 0",
+   "detail": "Delivery to a garage in Barouk",
+   "kind": "delivery",
+   "title": "Delivered: Garage Nassim Ammatoury",
    "done": false,
-   "footage": "Needs traffic test day 0",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "contentId": "garage-nassim",
+   "dateISO": "2026-12-20",
+   "schedAt": "2026-12-09T17:07:00Z"
   },
   {
    "id": "d13",
