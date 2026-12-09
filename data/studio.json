@@ -236,7 +236,7 @@
   {
    "id": "clients-montage",
    "title": "Every car here runs on VP (clients montage)",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-11-26 16:00",
    "format": "Reel 9:16, 1080p 60fps",
    "length": "16.9s",
@@ -265,7 +265,7 @@
   {
    "id": "m5-powerboost",
    "title": "M5 runs on Power Boost",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-11-27 10:00",
    "format": "Reel 9:16, 1080p 60fps",
    "length": "16.8s",
@@ -288,6 +288,10 @@
     {
      "at": "2026-12-07 18:00",
      "text": "Moved to Fri 11 Dec, 6:00 PM (takes the client-car slot)"
+    },
+    {
+     "at": "2026-12-09 19:10",
+     "text": "Posted (seen on the grid 9 Dec)"
     }
    ],
    "video": "media/m5-powerboost.mp4",
@@ -438,7 +442,7 @@
   {
    "id": "garage-tarek",
    "title": "Delivered: Garage Tarek AbouHamzeh",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-12-05 20:25",
    "format": "Reel 9:16, 4K 60fps",
    "length": "19.2s",
@@ -464,6 +468,10 @@
     {
      "at": "2026-12-05 20:45",
      "text": "Scheduled for Sun 13 Dec, 6:00 PM"
+    },
+    {
+     "at": "2026-12-09 19:10",
+     "text": "Posted (seen on the grid 9 Dec)"
     }
    ],
    "video": "media/garage-tarek.mp4",
@@ -553,6 +561,18 @@
    "download": "media/garage-nassim.mp4",
    "cover": "media/garage-nassim.jpg",
    "file": "thebian-garage-nassim-4K60.mp4"
+  },
+  {
+   "id": "cclass-golden-hour",
+   "title": "C43 + C63 golden hour reel",
+   "status": "posted",
+   "format": "Reel 9:16",
+   "notes": [
+    {
+     "at": "2026-12-09 19:10",
+     "text": "Posted around 7 Dec; added from the grid"
+    }
+   ]
   }
  ],
  "metrics": [
@@ -615,7 +635,7 @@
    "title": "Ask Thebian 01: 7-in-1",
    "short": "Ask 01 7-in-1",
    "posted": "2026-11-29",
-   "views": 519,
+   "views": 561,
    "viewers": 387,
    "avg_watch": 3,
    "skip": 71.5,
@@ -627,14 +647,15 @@
    "reposts": 2,
    "follows": 0,
    "nonfollowers": 83.1,
-   "length": 14.6
+   "length": 14.6,
+   "views_note": "grid, 9 Dec"
   },
   {
    "id": "clients-montage",
    "title": "Every car here runs on VP",
    "short": "Clients montage",
    "posted": "2026-11-30",
-   "views": 2853,
+   "views": 3208,
    "viewers": 2163,
    "avg_watch": 6,
    "skip": 51.1,
@@ -647,14 +668,15 @@
    "follows": 3,
    "profile_visits": 41,
    "nonfollowers": 77.4,
-   "length": 16.9
+   "length": 16.9,
+   "views_note": "grid, 9 Dec"
   },
   {
    "id": "c43-powerboost",
    "title": "C43 AMG runs on Power Boost",
    "short": "C43 Power Boost",
    "posted": "2026-12-02",
-   "views": 2386,
+   "views": 2430,
    "viewers": 1820,
    "avg_watch": 4,
    "skip": 60.6,
@@ -670,14 +692,15 @@
    "from_reels_tab": 49.1,
    "age_18_24": 44.8,
    "age_25_44": 41.1,
-   "length": 12.8
+   "length": 12.8,
+   "views_note": "grid, 9 Dec"
   },
   {
    "id": "new-stock",
    "title": "New stock just landed",
    "short": "New stock",
    "posted": "2026-12-03",
-   "views": 984,
+   "views": 1186,
    "viewers": 788,
    "avg_watch": 3,
    "skip": 71.7,
@@ -694,14 +717,15 @@
    "age_18_24": 23.6,
    "age_25_44": 65.3,
    "length": 17.9,
-   "note": "first ~20 hours"
+   "note": "first ~20 hours",
+   "views_note": "grid, 9 Dec"
   },
   {
    "id": "grey-m3-what-vp-does",
    "title": "Here's what VP oil does to your car (grey M3)",
    "short": "Grey M3 hook",
    "posted": "2026-12-05",
-   "views": 1576,
+   "views": 1589,
    "viewers": 1258,
    "avg_watch": 5,
    "skip": 63.0,
@@ -717,14 +741,15 @@
    "from_stories": 2.3,
    "age_18_24": 38.2,
    "age_25_44": 50.6,
-   "length": 15
+   "length": 15,
+   "views_note": "grid, 9 Dec"
   },
   {
    "id": "e92-his-words",
    "title": "His words. Not ours. (yellow E92)",
    "short": "Yellow E92 chat",
    "posted": "2026-12-06",
-   "views": 2800,
+   "views": 2865,
    "viewers": 1978,
    "avg_watch": 6,
    "skip": 71.2,
@@ -740,7 +765,29 @@
    "from_stories": 31.5,
    "age_18_24": 40.1,
    "age_25_44": 48.9,
-   "length": 16
+   "length": 16,
+   "views_note": "grid, 9 Dec"
+  },
+  {
+   "id": "garage-tarek",
+   "title": "Delivered: Garage Tarek AbouHamzeh",
+   "short": "Delivered: Garage Tarek AbouHamzeh",
+   "views": 188,
+   "views_note": "grid, 9 Dec (early, full insights not sent yet)"
+  },
+  {
+   "id": "m5-powerboost",
+   "title": "M5 runs on Power Boost",
+   "short": "M5 runs on Power Boost",
+   "views": 170,
+   "views_note": "grid, 9 Dec (early, full insights not sent yet)"
+  },
+  {
+   "id": "cclass-golden-hour",
+   "title": "C43 + C63 golden hour",
+   "short": "C43 + C63 golden hour",
+   "views": 427,
+   "views_note": "grid, 9 Dec (early, full insights not sent yet)"
   }
  ],
  "tests": [
@@ -1370,7 +1417,7 @@
    "detail": "Client cars · Reel",
    "kind": "client",
    "title": "Every car here runs on VP",
-   "done": false,
+   "done": true,
    "contentId": "clients-montage",
    "time": "6:00 PM"
   },
@@ -1382,7 +1429,7 @@
    "detail": "Client car · Reel · Power Boost",
    "kind": "client",
    "title": "C43 AMG",
-   "done": false,
+   "done": true,
    "time": "6:00 PM",
    "contentId": "c43-powerboost"
   },
@@ -1394,7 +1441,7 @@
    "detail": "New stock · Reel",
    "kind": "stock",
    "title": "New stock just landed",
-   "done": false,
+   "done": true,
    "contentId": "new-stock",
    "time": "6:00 PM"
   },
@@ -1402,15 +1449,15 @@
    "id": "d03",
    "type": "schedule",
    "order": 4,
-   "date": "Mon 7 Dec",
+   "date": "Sat 12 Dec",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 02: Fuel System Cleaner",
    "done": false,
-   "time": "6:00 PM",
+   "time": "3:00 PM",
    "contentId": "ask-03-fuelsystemcleaner",
-   "dateISO": "2026-12-07",
-   "schedAt": "2026-12-07T16:00:00Z"
+   "dateISO": "2026-12-12",
+   "schedAt": "2026-12-09T17:10:00Z"
   },
   {
    "id": "d04",
@@ -1432,7 +1479,7 @@
    "detail": "Client car · Reel · Power Boost",
    "kind": "client",
    "title": "M5",
-   "done": false,
+   "done": true,
    "contentId": "m5-powerboost",
    "time": "6:00 PM",
    "dateISO": "2026-12-11",
@@ -1454,13 +1501,15 @@
    "id": "d05",
    "type": "schedule",
    "order": 9,
-   "date": "Sat 12 Dec",
+   "date": "Sat 19 Dec",
    "detail": "Ask Thebian · check label road-use wording",
    "kind": "ask",
    "title": "Ask Thebian 03: Octanium",
    "done": false,
    "time": "3:00 PM",
-   "contentId": "ask-04-octanium"
+   "contentId": "ask-04-octanium",
+   "dateISO": "2026-12-19",
+   "schedAt": "2026-12-09T17:10:00Z"
   },
   {
    "id": "d08",
@@ -1470,7 +1519,7 @@
    "detail": "Delivery to a Land Rover technician in Semqanieh",
    "kind": "delivery",
    "title": "Delivered: Garage Tarek AbouHamzeh",
-   "done": false,
+   "done": true,
    "time": "6:00 PM",
    "contentId": "garage-tarek",
    "schedAt": "2026-12-05T18:45:00Z"
@@ -1503,13 +1552,15 @@
    "id": "d10",
    "type": "schedule",
    "order": 13,
-   "date": "Sat 19 Dec",
+   "date": "Sat 26 Dec",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 04: 10W-40",
    "done": false,
    "contentId": "ask-05-10w40",
-   "time": "3:00 PM"
+   "time": "3:00 PM",
+   "dateISO": "2026-12-26",
+   "schedAt": "2026-12-09T17:10:00Z"
   },
   {
    "id": "d12",
@@ -1565,13 +1616,15 @@
    "id": "d14",
    "type": "schedule",
    "order": 18,
-   "date": "Sat 26 Dec",
+   "date": "Sat 2 Jan",
    "detail": "Ask Thebian · 12 days after the M5",
    "kind": "ask",
    "title": "Ask Thebian 05: Power Boost",
    "done": false,
    "contentId": "ask-02-powerboost",
-   "time": "3:00 PM"
+   "time": "3:00 PM",
+   "dateISO": "2027-01-02",
+   "schedAt": "2026-12-09T17:10:00Z"
   },
   {
    "id": "d16",
@@ -1613,13 +1666,15 @@
    "id": "d17",
    "type": "schedule",
    "order": 22,
-   "date": "Sat 2 Jan",
+   "date": "Sat 9 Jan",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 06: 5W-40",
    "done": false,
    "contentId": "ask-06-5w40",
-   "time": "3:00 PM"
+   "time": "3:00 PM",
+   "dateISO": "2027-01-09",
+   "schedAt": "2026-12-09T17:10:00Z"
   },
   {
    "id": "d22",
