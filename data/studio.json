@@ -519,13 +519,13 @@
    "status": "approved",
    "created": "2026-12-09 18:10",
    "format": "Reel 9:16, 4K 60fps",
-   "length": "15.9s",
+   "length": "14.5s",
    "platforms": "Instagram + TikTok",
    "objective": "Buyers and garages: another garage stocked with VP Racing, second in the delivery series.",
    "caption": "Delivery day: Garage Nassim Ammatoury in Barouk, now stocked with VP Racing Street Legal.\n\nYour next oil change: make it VP. Delivered anywhere in Lebanon.\n\n71 740 899 / 03 040 090\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
    "qc": [
     {
-     "text": "4K 2160x3840 60fps, 15.9s, -14.1 LUFS, peak -3.1 dB, no frozen frames"
+     "text": "4K 2160x3840 60fps, 14.5s, -14.0 LUFS, peak -3.1 dB, no frozen frames"
     },
     {
      "text": "Every cut within 25 ms of a hit in his song; each shot colour-corrected and matched"
@@ -539,6 +539,10 @@
     {
      "at": "2026-12-09 18:10",
      "text": "Approved by you (4K60 final sent in chat); not scheduled yet"
+    },
+    {
+     "at": "2026-12-09 18:30",
+     "text": "Trunk shot shortened; all cuts re-timed to the song; 4K60 sent in chat"
     }
    ],
    "video": "media/garage-nassim.mp4",
