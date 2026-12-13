@@ -894,7 +894,9 @@
    "shares": 14,
    "reposts": 4,
    "length": 15,
-   "views_note": "his count about 4 h after posting, 14 Dec (full insights not sent yet)"
+   "views_note": "his count about 4 h after posting, 14 Dec (full insights not sent yet)",
+   "from_feed": 48,
+   "from_reels_tab": 43
   }
  ],
  "tests": [
@@ -2144,7 +2146,7 @@
    "id": "i23",
    "order": 23,
    "source": "His numbers, 14 Dec",
-   "text": "The 435i passed 6.5k views in about 4 hours, beating the 1M's total, despite a plain statement hook (I predicted it would do more like the M5 — wrong). Likely drivers: collab with the owner, who runs a garage that stocks VP and owns the M5 too, so his followers already know the cars; plus a steady cinematic edit. Check the full insights (skip rate, Reels tab vs Feed/Stories) to see whether the collab audience or new people drove it."
+   "text": "The 435i passed 6.5k views in about 4 hours, beating the 1M's total, despite a plain statement hook (I predicted it would do more like the M5 — wrong). Likely drivers: collab with the owner, who runs a garage that stocks VP and owns the M5 too, so his followers already know the cars; plus a steady cinematic edit. Check the full insights (skip rate, Reels tab vs Feed/Stories) to see whether the collab audience or new people drove it. Update: views came 48% from Feed and 43% from the Reels tab, so both mattered: the collab put it in front of both accounts' followers (~3.1k Feed views) and Instagram still pushed it to new people (~2.8k from the Reels tab)."
   }
  ]
 }
