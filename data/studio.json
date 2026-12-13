@@ -1,6 +1,43 @@
 {
  "content": [
   {
+   "id": "bmw-435i",
+   "title": "500 hp BMW 435i on VP",
+   "status": "approved",
+   "created": "2026-12-11 20:22",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "14.7s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Reach car people: a 500 hp customer car that runs on VP Street Legal 5W-40 and Power Boost.",
+   "caption": "500 hp BMW 435i. Running on VP Racing Street Legal 5W-40 + Power Boost.\n\nYour car deserves the same. Delivered anywhere in Lebanon.\n\n71 740 899 / 03 040 090\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 14.7s, -14.9 LUFS, peak -2.0 dB, no frozen frames"
+    },
+    {
+     "text": "Every cut on a hit in his song; clip 1 car sound only, music fades in at its end"
+    },
+    {
+     "text": "Plates visible (no blur, as you asked); confirm the owner is fine being featured",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-11 20:22",
+     "text": "Approved by you (4K60 final sent in chat)"
+    },
+    {
+     "at": "2026-12-13 17:35",
+     "text": "Scheduled for today, Sun 13 Dec, 6:00 PM"
+    }
+   ],
+   "video": "media/bmw-435i.mp4",
+   "download": "media/bmw-435i.mp4",
+   "cover": "media/bmw-435i.jpg",
+   "file": "thebian-435i-4K60.mp4"
+  },
+  {
    "id": "ask-01-sevenin1",
    "title": "Ask Thebian 01: VP 7-in-1",
    "objective": "Education: open the Ask Thebian series and invite car questions in the comments.",
@@ -1696,6 +1733,20 @@
    "contentId": "customer-review-1m",
    "done": false,
    "schedAt": "2026-12-07T15:51:00Z"
+  },
+  {
+   "id": "d23",
+   "type": "schedule",
+   "order": 1,
+   "date": "Sun 13 Dec",
+   "dateISO": "2026-12-13",
+   "time": "6:00 PM",
+   "kind": "proof",
+   "title": "500 hp BMW 435i on VP",
+   "detail": "Customer car · Street Legal 5W-40 + Power Boost",
+   "contentId": "bmw-435i",
+   "done": false,
+   "schedAt": "2026-12-13T15:35:00Z"
   }
  ],
  "research": [
