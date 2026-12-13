@@ -527,7 +527,7 @@
   {
    "id": "customer-review-1m",
    "title": "His BMW 1M. His words. (customer review)",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-12-07 17:45",
    "format": "Reel 9:16, 4K 60fps",
    "length": "19.2s",
@@ -559,6 +559,10 @@
     {
      "at": "2026-12-07 23:55",
      "text": "Night drive hook added, voice note at 1.5x; 4K60 final sent in chat"
+    },
+    {
+     "at": "2026-12-13 21:55",
+     "text": "Posted. 5,269 views, 20 shares, 16 saves, skip 38% (insights, 13 Dec)"
     }
    ],
    "video": "media/customer-review-1m.mp4",
@@ -822,11 +826,28 @@
   },
   {
    "id": "m5-powerboost",
-   "title": "M5 runs on Power Boost",
-   "short": "M5 runs on Power Boost",
-   "views": 170,
-   "views_note": "first hour, 9 Dec",
-   "posted": "2026-12-09"
+   "title": "M5 on Power Boost (collab with rabih_kamal_deen)",
+   "short": "M5 collab",
+   "views": 3173,
+   "views_note": "insights, 13 Dec",
+   "posted": "2026-12-09",
+   "viewers": 2159,
+   "avg_watch": 5,
+   "skip": 70.8,
+   "share_rate": 0.3,
+   "like_rate": 5.1,
+   "save_rate": 0.2,
+   "likes": 119,
+   "comments": 4,
+   "shares": 7,
+   "saves": 5,
+   "reposts": 2,
+   "follows": 2,
+   "profile_visits": 17,
+   "from_reels_tab": 40.5,
+   "from_feed": 35.9,
+   "from_stories": 15.2,
+   "length": 16
   },
   {
    "id": "cclass-golden-hour",
@@ -834,6 +855,30 @@
    "short": "C43 + C63 golden hour",
    "views": 427,
    "views_note": "grid, 9 Dec (early, full insights not sent yet)"
+  },
+  {
+   "id": "customer-review-1m",
+   "title": "His BMW 1M. His words.",
+   "short": "1M voice note",
+   "views": 5269,
+   "viewers": 3991,
+   "avg_watch": 9,
+   "skip": 38.0,
+   "share_rate": 0.5,
+   "like_rate": 3.8,
+   "save_rate": 0.4,
+   "likes": 154,
+   "comments": 1,
+   "shares": 20,
+   "saves": 16,
+   "reposts": 0,
+   "follows": 6,
+   "profile_visits": 79,
+   "from_reels_tab": 82.6,
+   "from_feed": 9.3,
+   "from_explore": 5.9,
+   "length": 19,
+   "views_note": "insights, 13 Dec (best reel so far)"
   }
  ],
  "tests": [
@@ -1735,7 +1780,7 @@
    "title": "His BMW 1M. His words.",
    "detail": "Customer voice note · VP Street Legal 5W-40",
    "contentId": "customer-review-1m",
-   "done": false,
+   "done": true,
    "schedAt": "2026-12-07T15:51:00Z"
   },
   {
@@ -2060,6 +2105,24 @@
    "order": 19,
    "source": "Reel insights, 7 Dec",
    "text": "People do share customer proof (10 shares on the E92). Shares are not a goal for Ask Thebian, but they are a sign the proof reels work."
+  },
+  {
+   "id": "i20",
+   "order": 20,
+   "source": "Reel insights, 13 Dec",
+   "text": "The 1M review is the best reel so far: 5,269 views, 20 shares, 16 saves, 6 follows, 79 profile visits. Its skip rate (38%) is about half the usual (~71%): the “VP oil doesn’t protect your engine,” they said hook makes people stay to hear the answer."
+  },
+  {
+   "id": "i21",
+   "order": 21,
+   "source": "Reel insights, 13 Dec",
+   "text": "Hooks that open a question beat hooks that state a fact. The M5 opened on a parked car with a statement and lost half its viewers in the first 2 s (skip 70.8%). Next customer reels: open on the doubt or the claim people argue about, then let the customer answer it."
+  },
+  {
+   "id": "i22",
+   "order": 22,
+   "source": "Reel insights, 13 Dec",
+   "text": "The M5 collab with the owner pulled 36% of views from Feed and 15% from Stories (his followers), versus 83% Reels tab on the 1M. Inviting the car owner as a collaborator is a cheap way to add a second audience."
   }
  ]
 }
