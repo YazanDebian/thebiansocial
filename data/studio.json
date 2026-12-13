@@ -3,7 +3,7 @@
   {
    "id": "bmw-435i",
    "title": "500 hp BMW 435i on VP",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-12-11 20:22",
    "format": "Reel 9:16, 4K 60fps",
    "length": "14.7s",
@@ -34,6 +34,10 @@
     {
      "at": "2026-12-13 18:15",
      "text": "Opening text moved down to a quarter of the way from the top; new 4K60 sent in chat"
+    },
+    {
+     "at": "2026-12-14 01:20",
+     "text": "Posted Sun 13 Dec as a collab with the owner (also owns the M5 and the garage that buys VP from us). About 4 h in: ~6.5k views, 211 likes, 14 shares, 4 reposts"
     }
    ],
    "video": "media/bmw-435i.mp4",
@@ -879,6 +883,18 @@
    "from_explore": 5.9,
    "length": 19,
    "views_note": "insights, 13 Dec (best reel so far)"
+  },
+  {
+   "id": "bmw-435i",
+   "title": "500 hp BMW 435i on VP (collab with the owner)",
+   "short": "435i collab",
+   "posted": "2026-12-13",
+   "views": 6500,
+   "likes": 211,
+   "shares": 14,
+   "reposts": 4,
+   "length": 15,
+   "views_note": "his count about 4 h after posting, 14 Dec (full insights not sent yet)"
   }
  ],
  "tests": [
@@ -1794,7 +1810,7 @@
    "title": "500 hp BMW 435i on VP",
    "detail": "Customer car · Street Legal 5W-40 + Power Boost",
    "contentId": "bmw-435i",
-   "done": false,
+   "done": true,
    "schedAt": "2026-12-13T15:35:00Z"
   }
  ],
@@ -2123,6 +2139,12 @@
    "order": 22,
    "source": "Reel insights, 13 Dec",
    "text": "The M5 collab with the owner pulled 36% of views from Feed and 15% from Stories (his followers), versus 83% Reels tab on the 1M. Inviting the car owner as a collaborator is a cheap way to add a second audience."
+  },
+  {
+   "id": "i23",
+   "order": 23,
+   "source": "His numbers, 14 Dec",
+   "text": "The 435i passed 6.5k views in about 4 hours, beating the 1M's total, despite a plain statement hook (I predicted it would do more like the M5 — wrong). Likely drivers: collab with the owner, who runs a garage that stocks VP and owns the M5 too, so his followers already know the cars; plus a steady cinematic edit. Check the full insights (skip rate, Reels tab vs Feed/Stories) to see whether the collab audience or new people drove it."
   }
  ]
 }
