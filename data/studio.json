@@ -592,7 +592,10 @@
      "text": "Every cut within 25 ms of a hit in his song; each shot colour-corrected and matched"
     },
     {
-     "text": "X6 plate blurred in all shots, Liqui Moly sign blurred; confirm Nassim is happy to be featured",
+     "text": "Plates shown (blur removed at your request); Liqui Moly sign not in the final shots"
+    },
+    {
+     "text": "Confirm Nassim is happy to be featured; add him as collaborator",
      "warn": true
     }
    ],
@@ -608,12 +611,16 @@
     {
      "at": "2026-12-09 19:07",
      "text": "Scheduled for Sun 20 Dec, 6:00 PM"
+    },
+    {
+     "at": "2026-12-14 15:30",
+     "text": "Opening: logos + Delivery day a quarter down, CHOUF, BAROUK centred in yellow, dark tint top and bottom; plate blur removed; new 4K60 sent in chat"
     }
    ],
    "video": "media/garage-nassim.mp4",
    "download": "media/garage-nassim.mp4",
    "cover": "media/garage-nassim.jpg",
-   "file": "thebian-garage-nassim-4K60.mp4"
+   "file": "thebian-garage-nassim-4K60-v2.mp4"
   },
   {
    "id": "cclass-golden-hour",
