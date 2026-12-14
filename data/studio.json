@@ -346,7 +346,7 @@
   },
   {
    "id": "customer-review-bmw",
-   "title": "His BMW. His words. (Day 1 + 1,000 km)",
+   "title": "Why you shouldn’t use VP Racing oil (E36 review)",
    "status": "approved",
    "created": "2026-11-30 18:30",
    "format": "Reel 9:16, 4K 60fps",
@@ -386,12 +386,16 @@
     {
      "at": "2026-12-09 19:25",
      "text": "Moved to Fri 11 Dec, 6:00 PM (M5 took tonight)"
+    },
+    {
+     "at": "2026-12-14 20:40",
+     "text": "New hook: “Why you shouldn’t use VP Racing oil.” with the payoff “The only reason: you’ll get messages like this.” 4K60 sent in chat"
     }
    ],
    "video": "media/customer-review-bmw.mp4",
    "download": "media/customer-review-bmw.mp4",
    "cover": "media/customer-review-bmw.jpg",
-   "file": "thebian-e36-his-words-4K60.mp4"
+   "file": "thebian-e36-shouldnt-use-vp-4K60.mp4"
   },
   {
    "id": "e92-his-words",
