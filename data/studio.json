@@ -1,6 +1,36 @@
 {
  "content": [
   {
+   "id": "oil-filters-restock",
+   "title": "Original oil filters restocked",
+   "status": "approved",
+   "created": "2026-12-15 21:45",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "11.7s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Tell buyers and garages we stock original BMW, Mercedes-Benz, Land Rover, Korean and Japanese oil filters, in bulk or per piece.",
+   "caption": "Original oil filters, back in stock.\n\nBMW · Mercedes-Benz · Land Rover · Korean & Japanese.\nIn bulk or per piece. Delivered anywhere in Lebanon.\n\n71 740 899 / 03 040 090\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 11.7s, -14.2 LUFS, no frozen frames"
+    },
+    {
+     "text": "No Japanese boxes on camera; label rides on the Hyundai/Kia shot",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-15 21:45",
+     "text": "Approved; 4K60 sent in chat. Not scheduled yet"
+    }
+   ],
+   "video": "media/oil-filters-restock.mp4",
+   "download": "media/oil-filters-restock.mp4",
+   "cover": "media/oil-filters-restock.jpg",
+   "file": "thebian-oil-filters-restock-4K60.mp4"
+  },
+  {
    "id": "bmw-435i",
    "title": "500 hp BMW 435i on VP",
    "status": "posted",
