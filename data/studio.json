@@ -1,6 +1,35 @@
 {
  "content": [
   {
+   "id": "vp-additives",
+   "title": "VP additives: Octanium, Power Boost, Fuel System Cleaner",
+   "status": "approved",
+   "created": "2026-12-17 15:58",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "13.9s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Car hook (yellow E92 pull), then real pours of the three VP additives with label benefits, ending on the stock.",
+   "caption": "Treat your tank right.\n\nOctanium: boosts octane up to 8 numbers.\nPower Boost: boosts horsepower.\nFuel System Cleaner: increases fuel economy.\n\nAll in stock, delivered anywhere in Lebanon.\n71 740 899\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 13.9s, -15.1 LUFS, peak -1.7 dB, every cut within 15 ms of a hit, no frozen frames"
+    },
+    {
+     "text": "Claims taken from each can's label"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-17 15:58",
+     "text": "Approved; 4K60 sent in chat. Not scheduled yet"
+    }
+   ],
+   "video": "media/vp-additives.mp4",
+   "download": "media/vp-additives.mp4",
+   "cover": "media/vp-additives.jpg",
+   "file": "thebian-vp-additives-4K60.mp4"
+  },
+  {
    "id": "oil-filters-restock",
    "title": "Original oil filters restocked",
    "status": "approved",
