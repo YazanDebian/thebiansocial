@@ -23,6 +23,10 @@
     {
      "at": "2026-12-15 21:45",
      "text": "Approved; 4K60 sent in chat. Not scheduled yet"
+    },
+    {
+     "at": "2026-12-17 13:55",
+     "text": "Posted as a photo carousel of the 4 Stories (270 views, 17 Dec); the reel itself is unposted"
     }
    ],
    "video": "media/oil-filters-restock.mp4",
@@ -377,7 +381,7 @@
   {
    "id": "customer-review-bmw",
    "title": "Why you shouldn’t use VP Racing oil (E36 review)",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-11-30 18:30",
    "format": "Reel 9:16, 4K 60fps",
    "length": "13.9s",
@@ -420,6 +424,10 @@
     {
      "at": "2026-12-14 20:40",
      "text": "New hook: “Why you shouldn’t use VP Racing oil.” with the payoff “The only reason: you’ll get messages like this.” 4K60 sent in chat"
+    },
+    {
+     "at": "2026-12-17 13:55",
+     "text": "Posted (grid, 17 Dec): 593 views"
     }
    ],
    "video": "media/customer-review-bmw.mp4",
@@ -611,7 +619,7 @@
   {
    "id": "garage-nassim",
    "title": "Delivered: Garage Nassim Ammatoury (Barouk)",
-   "status": "approved",
+   "status": "posted",
    "created": "2026-12-09 18:10",
    "format": "Reel 9:16, 4K 60fps",
    "length": "14.5s",
@@ -649,6 +657,10 @@
     {
      "at": "2026-12-14 15:30",
      "text": "Opening: logos + Delivery day a quarter down, CHOUF, BAROUK centred in yellow, dark tint top and bottom; plate blur removed; new 4K60 sent in chat"
+    },
+    {
+     "at": "2026-12-17 13:55",
+     "text": "Posted (grid, 17 Dec): 542 views"
     }
    ],
    "video": "media/garage-nassim.mp4",
@@ -938,6 +950,27 @@
    "views_note": "his count about 4 h after posting, 14 Dec (full insights not sent yet)",
    "from_feed": 48,
    "from_reels_tab": 43
+  },
+  {
+   "id": "customer-review-bmw",
+   "title": "Why you shouldn’t use VP Racing oil (E36 review)",
+   "short": "E36 review",
+   "views": 593,
+   "views_note": "grid, 17 Dec"
+  },
+  {
+   "id": "garage-nassim",
+   "title": "Delivered: Garage Nassim Ammatoury (Barouk)",
+   "short": "Nassim delivery",
+   "views": 542,
+   "views_note": "grid, 17 Dec"
+  },
+  {
+   "id": "oil-filters-restock",
+   "title": "Original oil filters restocked",
+   "short": "Filter carousel",
+   "views": 270,
+   "views_note": "grid, 17 Dec"
   }
  ],
  "tests": [
@@ -1599,15 +1632,15 @@
    "id": "d03",
    "type": "schedule",
    "order": 4,
-   "date": "Sat 12 Dec",
+   "date": "Sat 19 Dec",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 02: Fuel System Cleaner",
    "done": false,
    "time": "3:00 PM",
    "contentId": "ask-03-fuelsystemcleaner",
-   "dateISO": "2026-12-12",
-   "schedAt": "2026-12-09T17:10:00Z"
+   "dateISO": "2026-12-19",
+   "schedAt": "2026-12-17T11:55:00Z"
   },
   {
    "id": "d04",
@@ -1617,7 +1650,7 @@
    "detail": "Customer review · Reel · 10W-40",
    "kind": "proof",
    "title": "His BMW. His words.",
-   "done": false,
+   "done": true,
    "time": "6:00 PM",
    "contentId": "customer-review-bmw",
    "dateISO": "2026-12-11",
@@ -1653,15 +1686,15 @@
    "id": "d05",
    "type": "schedule",
    "order": 9,
-   "date": "Sat 19 Dec",
+   "date": "Sat 26 Dec",
    "detail": "Ask Thebian · check label road-use wording",
    "kind": "ask",
    "title": "Ask Thebian 03: Octanium",
    "done": false,
    "time": "3:00 PM",
    "contentId": "ask-04-octanium",
-   "dateISO": "2026-12-19",
-   "schedAt": "2026-12-09T17:10:00Z"
+   "dateISO": "2026-12-26",
+   "schedAt": "2026-12-17T11:55:00Z"
   },
   {
    "id": "d08",
@@ -1704,15 +1737,15 @@
    "id": "d10",
    "type": "schedule",
    "order": 13,
-   "date": "Sat 26 Dec",
+   "date": "Sat 2 Jan",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 04: 10W-40",
    "done": false,
    "contentId": "ask-05-10w40",
    "time": "3:00 PM",
-   "dateISO": "2026-12-26",
-   "schedAt": "2026-12-09T17:10:00Z"
+   "dateISO": "2027-01-02",
+   "schedAt": "2026-12-17T11:55:00Z"
   },
   {
    "id": "d12",
@@ -1722,7 +1755,7 @@
    "detail": "Delivery to a garage in Barouk",
    "kind": "delivery",
    "title": "Delivered: Garage Nassim Ammatoury",
-   "done": false,
+   "done": true,
    "time": "6:00 PM",
    "contentId": "garage-nassim",
    "dateISO": "2026-12-20",
@@ -1768,15 +1801,15 @@
    "id": "d14",
    "type": "schedule",
    "order": 18,
-   "date": "Sat 2 Jan",
+   "date": "Sat 9 Jan",
    "detail": "Ask Thebian · 12 days after the M5",
    "kind": "ask",
    "title": "Ask Thebian 05: Power Boost",
    "done": false,
    "contentId": "ask-02-powerboost",
    "time": "3:00 PM",
-   "dateISO": "2027-01-02",
-   "schedAt": "2026-12-09T17:10:00Z"
+   "dateISO": "2027-01-09",
+   "schedAt": "2026-12-17T11:55:00Z"
   },
   {
    "id": "d16",
@@ -1818,15 +1851,15 @@
    "id": "d17",
    "type": "schedule",
    "order": 22,
-   "date": "Sat 9 Jan",
+   "date": "Sat 16 Jan",
    "detail": "Ask Thebian · Reel",
    "kind": "ask",
    "title": "Ask Thebian 06: 5W-40",
    "done": false,
    "contentId": "ask-06-5w40",
    "time": "3:00 PM",
-   "dateISO": "2027-01-09",
-   "schedAt": "2026-12-09T17:10:00Z"
+   "dateISO": "2027-01-16",
+   "schedAt": "2026-12-17T11:55:00Z"
   },
   {
    "id": "d22",
