@@ -1,6 +1,39 @@
 {
  "content": [
   {
+   "id": "garage-roudy",
+   "title": "Garage Roudy Jarjoura (Chouf, Kfarhim)",
+   "status": "approved",
+   "created": "2026-12-18 18:05",
+   "format": "Reel 9:16, 4K 60fps",
+   "length": "15.2s",
+   "platforms": "Instagram + TikTok",
+   "objective": "Garage that stocks VP: door opens, Mini reveal, VP shelf, Power Boost, VP sign — his own edit, copied and polished.",
+   "caption": "Garage Roudy Jarjoura, Chouf – Kfarhim. Stocked with VP Racing.\n\nOils and additives available at Thebian Oils, delivered anywhere in Lebanon.\n71 740 899\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "qc": [
+    {
+     "text": "4K 2160x3840 60fps, 15.2s, -14.2 LUFS, no frozen frames; his cut times kept"
+    },
+    {
+     "text": "Motul sign blurred in the side shot"
+    },
+    {
+     "text": "Post as a collab with the garage",
+     "warn": true
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-18 18:05",
+     "text": "Approved; 4K60 sent in chat. Not scheduled yet"
+    }
+   ],
+   "video": "media/garage-roudy.mp4",
+   "download": "media/garage-roudy.mp4",
+   "cover": "media/garage-roudy.jpg",
+   "file": "thebian-garage-roudy-jarjoura-4K60.mp4"
+  },
+  {
    "id": "vp-lineup",
    "title": "VP product line-up: 3 oils + 3 additives",
    "status": "approved",
