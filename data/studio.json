@@ -1895,12 +1895,13 @@
    "type": "schedule",
    "order": 15,
    "date": "Mon 21 Dec",
-   "detail": "Client car · from Sat 19 Dec shoot",
+   "detail": "Garage reel · Chouf, Kfarhim · post as a collab with the garage",
    "kind": "client",
-   "title": "New client car",
+   "title": "Garage Roudy Jarjoura",
    "done": false,
-   "footage": "Needs Sat 19 Dec shoot",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "contentId": "garage-roudy",
+   "dateISO": "2026-12-21"
   },
   {
    "id": "d20",
@@ -1919,12 +1920,13 @@
    "type": "schedule",
    "order": 17,
    "date": "Fri 25 Dec",
-   "detail": "Client car · from Sat 19 Dec shoot",
+   "detail": "Customer car · Mini Cooper S · shares 3 clips with the Roudy reel",
    "kind": "client",
-   "title": "New client car",
+   "title": "This BMW B48 runs on VP",
    "done": false,
-   "footage": "Needs Sat 19 Dec shoot",
-   "time": "6:00 PM"
+   "time": "6:00 PM",
+   "contentId": "mini-b48",
+   "dateISO": "2026-12-25"
   },
   {
    "id": "d14",
