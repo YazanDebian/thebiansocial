@@ -6,20 +6,22 @@
    "status": "approved",
    "created": "2026-12-18 19:40",
    "format": "Reel 9:16, 4K 60fps",
-   "length": "12.2s",
+   "length": "14.0s",
    "platforms": "Instagram + TikTok",
    "objective": "Customer car proof: pull-away hook, VP bottles on the engine, Power Boost, shelf, drive-off.",
-   "caption": "This BMW B48 runs on VP.\n\nMini Cooper S, serviced with VP Racing oil and topped up with Power Boost.\nAvailable at Thebian Oils, delivered anywhere in Lebanon.\n71 740 899\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
+   "caption": "Mini Cooper S with the BMW B48 engine, serviced with VP Racing oil and topped up with VP Power Boost.\n\nVP Racing oils and additives from Thebian Performance, delivered anywhere in Lebanon.\nOrder: 71 740 899\n\n#foryou #fyp #lebanon #foryouシ #vpracing",
    "qc": [
     {
-     "text": "4K 2160x3840 60fps, 12.2s, -13.7 LUFS, no frozen frames, every cut on the beat"
+     "text": "4K 2160x3840 60fps, 14.0s, -13.8 LUFS, no frozen frames"
+    },
+    {
+     "text": "Clip 2 starts on the drop at 3.0s; every other cut on a drop or beat"
+    },
+    {
+     "text": "Thebian Performance logo, corner mark and end card"
     },
     {
      "text": "Pull-away clip is 720p source, softer than the rest",
-     "warn": true
-    },
-    {
-     "text": "Shares 3 clips with the Roudy reel: post 3-4 days apart",
      "warn": true
     }
    ],
@@ -27,12 +29,16 @@
     {
      "at": "2026-12-18 19:40",
      "text": "Approved; 4K60 sent in chat. Not scheduled yet"
+    },
+    {
+     "at": "2026-12-22 13:45",
+     "text": "Re-edited: Thebian Performance branding, clip 2 on the drop at 3.0s"
     }
    ],
    "video": "media/mini-b48.mp4",
    "download": "media/mini-b48.mp4",
    "cover": "media/mini-b48.jpg",
-   "file": "thebian-mini-b48-4K60.mp4"
+   "file": "thebian-performance-mini-b48-4K60.mp4"
   },
   {
    "id": "garage-roudy",
